@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Rosa turned her four hundred orange trees into giant popsicles. On purpose. — O3 S2 V3 = 8/9
+Rosa hosed down every orange tree she owned, in a deep freeze. — O3 S2 V2 = 7/9
+The whole town laughed at Popsicle Rosa and her frozen trees. — O2 S1 V2 = 5/9
+At midnight, Rosa sprayed ice water on four hundred orange trees. — O3 S2 V2 = 7/9
+Uncle Gus tucked his orange trees into wool blankets. — O2 S1 V2 = 5/9
+Rosa's oranges were covered in ice, and still worth a fortune. — O2 S3 V2 = 7/9
+Four hundred frozen oranges fell on Uncle Gus's truck. — O1 S2 V3 = 6/9
+A pig only wanted to lick one icicle. Rosa made four hundred. — O2 S1 V2 = 5/9
+Her thermometer said zero all night. The air said minus six. — O3 S2 V1 = 6/9
+Rosa froze her whole orange harvest the night before payday. — O3 S3 V1 = 7/9

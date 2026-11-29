@@ -1,0 +1,12 @@
+L0 visual: four hundred orange trees turned into giant popsicles, on purpose
+L2 character: Uncle Gus yells "You're drowning them!" and Rosa keeps spraying without a word
+L3 comparison: Gus tucks his trees into wool blankets, like sleepy grandmas
+L4 character: the town's nickname "Popsicle Rosa"; Noodle the pig only wants to lick an icicle
+L5 misdirection: something weird — under the ice the thermometer says zero
+L6 escalation: the air hits minus six and her thermometer still says zero
+L7 deadpan: "Broken. Popsicle Rosa bought a cheap one." (the boss misreads the proof)
+L8 comparison: frost crawls under the blankets crackling like a hungry animal
+L9 explanation: freezing water gives off a little heat
+L10 explanation: cold oranges, not frozen ones
+L11 callback: the pig finally licks his icicle; Popsicle Rosa sells every orange
+L12 comparison: Gus's oranges drop like bowling balls, right onto his truck

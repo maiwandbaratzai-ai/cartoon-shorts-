@@ -1,0 +1,11 @@
+# Topic lab 2026-11-29 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 10 The Weird Choice That Was Right
+* Why orange farmers spray their trees with water on freezing nights (freezing water gives off heat, so the ice coat stays at zero while the air is far colder; citrus only freezes a few degrees below zero) — S3 $3 X3 = 9/9
+Why farmers light fires/heaters in orchards (warm air under the frost) — S2 $3 X2 = 7/9
+Why vineyards have giant fans on poles (mix warm air from above) — S3 $2 X2 = 7/9
+Why bakers slash bread before baking (steam bursts it) — S2 $1 X2 = 5/9
+Why ships take on seawater as ballast when empty — S2 $3 X2 = 7/9
+Why snow is good for crops (it's a blanket) — S2 $1 X1 = 4/9
+Why bees shiver in winter — S2 $1 X1 = 4/9
+Why farmers burn their own fields (new growth) — S2 $2 X2 = 6/9
+Why pipes are left dripping on freezing nights — S2 $2 X1 = 5/9
+Why igloos stay warm — S1 $1 X1 = 3/9
