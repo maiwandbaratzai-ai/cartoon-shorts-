@@ -1,0 +1,48 @@
+# Author: Maiwand (github.com/maiwandbaratzai-ai) — cartoon-shorts
+# Little bank at night: sneaky pizzicato bed, coin clinks, monkey chatter, the box, the safe slam, snores, tickles, the vault door.
+import sys, os; KIT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, KIT + '/tools')
+from audiolib import *
+TM = init(os.path.dirname(os.path.abspath(__file__)))
+D = TM['dur'] if 'dur' in TM else TM['frames'] / 30
+FR = lambda f: f / 30.0
+ROBS, DROP = WS(0, 'robs'), WS(1, 'dropping')
+BOX, P1, CARRY, PICNIC = WS(2, 'box'), WS(2, 'perfect'), WS(3, 'carry'), WS(3, 'picnic')
+BOLT, SAFE, FLOOR, P2 = WS(4, 'bolt'), WS(4, 'safe'), WS(4, 'floor'), WS(4, 'perfect')
+STEAL, KEY, SNORE = WS(5, 'steal'), WS(5, 'key'), WS(5, 'snore')
+DIAL, BETTER, MIDNIGHT, TICKLE, SHOUT = WS(6, 'dial'), WS(6, 'better'), WS(7, 'midnight'), WS(7, 'tickle'), WS(7, 'shout')
+PRETZEL, SLEEPS, NAP, STOPS, MAKE = WS(8, 'pretzel'), WS(8, 'sleeps'), WS(8, 'nap'), WS(9, 'stops'), WS(9, 'make')
+DOOR, CANT, CLOCK, NINE = WS(10, 'door'), WS(10, 'cant'), WS(10, 'clock'), WS(10, 'nine')
+TICK2, LAUGH, NOTHING, FINALLY = WS(11, 'tickle'), WS(11, 'laugh'), WS(11, 'nothing'), WS(11, 'finally')
+CONG, VAULT, MONKEYS, OPENED, OWN = WS(12, 'congratulations'), WS(12, 'vault'), WS(12, 'monkeys'), WS(12, 'opened'), WS(12, 'own')
+END = FR(TM['frames'] - 1)
+bed(0, STOPS - 0.1, 'quirky', 0.9, 120)
+bed(STOPS - 0.1, DOOR - 0.6, 'tension', 0.9, 110)              # the question; music out ~18 f before the answer
+bed(DOOR - 0.05, CONG - 0.1, 'march', 1.0, 124)
+bed(CONG - 0.1, D, 'quirky', 1.05, 128)
+place(sfx, hum(D) * 0.12, 0, 0.1)                                 # room tone
+for t in np.arange(0.2, FR(214), 0.42): place(sfx, clink(1) * 0.35, t, 0.25)   # coins hand to hand
+gag(monkey(), 0.5, 0.5); gag(monkey(), ROBS + 0.3, 0.45)
+gag(slide(False, 0.6), DROP, 0.45)
+gag(thunk(140, 0.25, 0.5), BOX, 0.6); gag(ting(), P1, 0.4)
+place(sfx, footsteps(2.5, 7, 800) * 0.5, CARRY, 0.4); gag(monkey(), CARRY + 0.4, 0.5); gag(whoosh(0.4), PICNIC, 0.35)
+place(sfx, sub(0.6, 46), SAFE + 0.13, 0.6); gag(stomp(1.2), SAFE + 0.13, 0.7)
+for k in range(4): place(sfx, clink(1), FLOOR - 0.1 + k * 0.12, 0.35)
+gag(ting(), P2, 0.45)
+gag(snore(1.1), STEAL - 0.4, 0.5); place(sfx, swish(), KEY, 0.35); gag(clink(2), KEY + 0.25, 0.4); gag(creak(0.6, 180), SNORE + 0.2, 0.5)
+gag(tick(), DIAL, 0.5)
+for k in range(5): place(sfx, tick() * 0.6, DIAL + 0.15 + k * 0.1, 0.3)
+gag(ting(), BETTER, 0.4)
+place(sfx, scratch(), MIDNIGHT - 0.1, 0.4); gag(monkey(), TICKLE, 0.6); gag(boing(300, 0.4), SHOUT, 0.4); place(sfx, creak(0.6, 160), SHOUT + 0.6, 0.4)
+gag(snore(1.4), SLEEPS, 0.6); gag(bark() * 0.4, NAP + 0.2, 0.3)
+place(sfx, riser(0.9), DOOR - 0.9, 0.45); place(sfx, drop(), DOOR, 0.6)
+place(sfx, rumble(0.9) * 0.6, DOOR + 0.1, 0.5); gag(boom(1.2), CANT, 0.7); place(sfx, sub(0.8, 40), CANT, 0.6)
+for k in range(8): place(sfx, tick(), CLOCK + k * 0.25, 0.35)
+gag(bell(660), NINE, 0.5)
+gag(monkey(), TICK2, 0.6); place(sfx, scrape(0.6), NOTHING - 0.2, 0.4); gag(bonk(260), NOTHING, 0.45)
+gag(snore(1.2), FINALLY, 0.55)
+gag(sting(), VAULT, 0.5)
+place(sfx, whoosh(0.6), FR(1230), 0.4)
+gag(monkey(), MONKEYS + 0.1, 0.6)
+gag(stamp(), FR(round(OPENED * 30) - 3), 0.7)
+gag(stamp(), END - 0.02, 0.8, dip=0.5); place(sfx, thunk(120, 0.25, 0.6), END - 0.02, 0.6)
+mixdown()

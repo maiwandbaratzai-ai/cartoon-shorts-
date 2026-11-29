@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* A gang of monkeys robs your little bank every single night. — O3 S3 V2 = 8/9
+You lock the town's gold in a box. Monkeys carry it off. — O2 S3 V3 = 8/9
+Three monkeys just tickled you until you opened your own safe. — O3 S2 V2 = 7/9
+Your bank vault won't open for you. That's the whole point. — O3 S2 V1 = 6/9
+The monkeys stole your safe key from under your pillow. — O2 S2 V2 = 6/9
+You built a door that even you can't open. — O3 S1 V1 = 5/9
+Nine hundred coins left, and the monkeys are back. — O2 S3 V1 = 6/9
+A clock decides when you're allowed into your own bank. — O3 S2 V1 = 6/9
+Monkeys carried a box of gold out the window like a picnic. — O2 S3 V2 = 7/9
+Your guard dog slept through three robberies. — O2 S2 V1 = 5/9

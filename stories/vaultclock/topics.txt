@@ -1,0 +1,11 @@
+# Topic lab 2026-11-29 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 9 The Ladder tonight
+* Why bank vaults have a clock inside the door (a time lock: if even the manager can't open it at night, robbers gain nothing by grabbing him and forcing him) — S3 $3 X2 = 8/9
+Why safes are so heavy (so you can't carry them off) — S1 $3 X2 = 6/9
+Why banks have tiny pens on chains — S1 $1 X1 = 3/9
+Why armored trucks have no windows in back — S2 $3 X1 = 6/9
+Why money has tiny printing (counterfeiters) — S2 $3 X1 = 6/9
+Why museum guards stand by the doors — S1 $2 X1 = 4/9
+Why padlocks have a hidden shackle — S1 $2 X1 = 4/9
+Why bank doors open outward (crowds push) — S2 $2 X2 = 6/9
+Why vault doors are round (pressure/fit) — S2 $2 X2 = 6/9
+Why bike locks are U-shaped — S1 $2 X1 = 4/9

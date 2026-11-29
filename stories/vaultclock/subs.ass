@@ -1,0 +1,116 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,11,4,2,43,173,520,1
+Style: Key,Poppins,168,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,14,5,2,43,173,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.58,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A GANG OF
+Dialogue: 0,0:00:00.58,0:00:00.92,Key,,0,0,0,,{\fs149}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MONKEYS
+Dialogue: 0,0:00:00.92,0:00:01.14,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ROBS
+Dialogue: 0,0:00:01.14,0:00:01.67,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOUR LITTLE
+Dialogue: 0,0:00:01.67,0:00:02.26,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BANK EVERY
+Dialogue: 0,0:00:02.26,0:00:02.56,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SINGLE
+Dialogue: 0,0:00:02.56,0:00:03.07,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NIGHT.
+Dialogue: 0,0:00:03.07,0:00:03.53,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE WHOLE
+Dialogue: 0,0:00:03.53,0:00:03.80,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TOWN'S
+Dialogue: 0,0:00:03.80,0:00:04.35,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SAVINGS ARE
+Dialogue: 0,0:00:04.35,0:00:04.95,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN THERE.
+Dialogue: 0,0:00:04.95,0:00:05.18,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}NINE
+Dialogue: 0,0:00:05.18,0:00:05.54,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HUNDRED
+Dialogue: 0,0:00:05.54,0:00:06.04,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GOLD COINS,
+Dialogue: 0,0:00:06.04,0:00:06.23,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AND
+Dialogue: 0,0:00:06.23,0:00:06.78,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DROPPING
+Dialogue: 0,0:00:06.78,0:00:07.28,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FAST.
+Dialogue: 0,0:00:07.33,0:00:07.96,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO YOU LOCK
+Dialogue: 0,0:00:07.96,0:00:08.34,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE GOLD
+Dialogue: 0,0:00:08.34,0:00:08.86,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN A WOODEN
+Dialogue: 0,0:00:08.86,0:00:09.20,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}BOX.
+Dialogue: 0,0:00:09.20,0:00:09.90,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PERFECT.
+Dialogue: 0,0:00:09.91,0:00:10.24,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BUT THE
+Dialogue: 0,0:00:10.24,0:00:10.56,Key,,0,0,0,,{\fs149}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MONKEYS
+Dialogue: 0,0:00:10.56,0:00:10.80,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CARRY
+Dialogue: 0,0:00:10.80,0:00:11.22,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE WHOLE
+Dialogue: 0,0:00:11.22,0:00:11.39,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}BOX
+Dialogue: 0,0:00:11.39,0:00:11.55,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OUT
+Dialogue: 0,0:00:11.55,0:00:12.00,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE WINDOW,
+Dialogue: 0,0:00:12.00,0:00:13.01,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LIKE A PICNIC.
+Dialogue: 0,0:00:13.10,0:00:13.62,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO YOU BOLT
+Dialogue: 0,0:00:13.62,0:00:13.97,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A STEEL
+Dialogue: 0,0:00:13.97,0:00:14.26,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SAFE
+Dialogue: 0,0:00:14.26,0:00:14.39,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TO
+Dialogue: 0,0:00:14.39,0:00:14.91,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE FLOOR.
+Dialogue: 0,0:00:14.91,0:00:15.35,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THIS IS A
+Dialogue: 0,0:00:15.35,0:00:15.57,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SAFE.
+Dialogue: 0,0:00:15.57,0:00:16.44,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PERFECT.
+Dialogue: 0,0:00:16.58,0:00:17.08,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}EXCEPT THEY
+Dialogue: 0,0:00:17.08,0:00:17.50,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}STEAL THE
+Dialogue: 0,0:00:17.50,0:00:17.73,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}KEY
+Dialogue: 0,0:00:17.73,0:00:18.19,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FROM UNDER
+Dialogue: 0,0:00:18.19,0:00:18.62,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOUR PILLOW
+Dialogue: 0,0:00:18.62,0:00:18.98,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WHILE YOU
+Dialogue: 0,0:00:18.98,0:00:19.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SNORE.
+Dialogue: 0,0:00:19.47,0:00:20.06,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO YOU SWAP
+Dialogue: 0,0:00:20.06,0:00:20.23,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:20.23,0:00:20.48,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}KEY
+Dialogue: 0,0:00:20.48,0:00:20.74,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FOR A
+Dialogue: 0,0:00:20.74,0:00:20.95,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}DIAL
+Dialogue: 0,0:00:20.95,0:00:21.52,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WITH SECRET
+Dialogue: 0,0:00:21.52,0:00:22.03,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NUMBERS.
+Dialogue: 0,0:00:22.03,0:00:22.23,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MUCH
+Dialogue: 0,0:00:22.23,0:00:22.84,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BETTER.
+Dialogue: 0,0:00:22.84,0:00:22.99,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BUT
+Dialogue: 0,0:00:22.99,0:00:23.49,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AT MIDNIGHT,
+Dialogue: 0,0:00:23.49,0:00:23.68,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEY
+Dialogue: 0,0:00:23.68,0:00:23.94,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TICKLE
+Dialogue: 0,0:00:23.94,0:00:24.39,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOUR FEET
+Dialogue: 0,0:00:24.39,0:00:24.77,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}UNTIL YOU
+Dialogue: 0,0:00:24.77,0:00:25.06,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SHOUT
+Dialogue: 0,0:00:25.06,0:00:25.76,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE NUMBERS.
+Dialogue: 0,0:00:25.76,0:00:26.10,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PRETZEL
+Dialogue: 0,0:00:26.10,0:00:26.54,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE GUARD
+Dialogue: 0,0:00:26.54,0:00:27.03,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DOG SLEEPS
+Dialogue: 0,0:00:27.03,0:00:27.56,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THROUGH ALL
+Dialogue: 0,0:00:27.56,0:00:28.08,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OF IT.
+Dialogue: 0,0:00:28.08,0:00:28.44,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HE ONLY
+Dialogue: 0,0:00:28.44,0:00:28.89,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WANTS ONE
+Dialogue: 0,0:00:28.89,0:00:29.70,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}QUIET NAP.
+Dialogue: 0,0:00:29.70,0:00:30.01,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO WHAT
+Dialogue: 0,0:00:30.01,0:00:30.23,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}STOPS
+Dialogue: 0,0:00:30.23,0:00:30.58,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A ROBBER
+Dialogue: 0,0:00:30.58,0:00:30.89,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WHO CAN
+Dialogue: 0,0:00:30.89,0:00:31.31,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MAKE YOU
+Dialogue: 0,0:00:31.31,0:00:31.89,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OPEN IT?
+Dialogue: 0,0:00:32.19,0:00:32.87,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A DOOR EVEN
+Dialogue: 0,0:00:32.87,0:00:33.44,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOU CAN'T
+Dialogue: 0,0:00:33.44,0:00:33.89,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OPEN.
+Dialogue: 0,0:00:33.89,0:00:34.02,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A
+Dialogue: 0,0:00:34.02,0:00:34.35,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CLOCK
+Dialogue: 0,0:00:34.35,0:00:35.01,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}INSIDE SAYS:
+Dialogue: 0,0:00:35.01,0:00:35.68,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NOT BEFORE
+Dialogue: 0,0:00:35.68,0:00:36.34,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}NINE.
+Dialogue: 0,0:00:36.38,0:00:36.56,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEY
+Dialogue: 0,0:00:36.56,0:00:36.82,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TICKLE
+Dialogue: 0,0:00:36.82,0:00:37.12,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOU ALL
+Dialogue: 0,0:00:37.12,0:00:37.34,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NIGHT.
+Dialogue: 0,0:00:37.34,0:00:37.88,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOU LAUGH.
+Dialogue: 0,0:00:37.88,0:00:38.17,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NOTHING
+Dialogue: 0,0:00:38.17,0:00:38.47,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OPENS.
+Dialogue: 0,0:00:38.47,0:00:38.84,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PRETZEL
+Dialogue: 0,0:00:38.84,0:00:39.13,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FINALLY
+Dialogue: 0,0:00:39.13,0:00:39.63,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NAPS.
+Dialogue: 0,0:00:39.63,0:00:40.26,Cap,,0,0,0,,{\fs82}{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CONGRATULATIONS,
+Dialogue: 0,0:00:40.26,0:00:40.82,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOU'VE BUILT
+Dialogue: 0,0:00:40.82,0:00:41.12,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A BANK
+Dialogue: 0,0:00:41.12,0:00:41.49,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}VAULT.
+Dialogue: 0,0:00:41.49,0:00:41.90,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:41.90,0:00:42.22,Key,,0,0,0,,{\fs135}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MONKEYS?
+Dialogue: 0,0:00:42.22,0:00:42.83,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEY OPENED
+Dialogue: 0,0:00:42.83,0:00:43.25,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEIR OWN
+Dialogue: 0,0:00:43.25,0:00:43.73,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BANK.
