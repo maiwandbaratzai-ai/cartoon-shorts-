@@ -103,6 +103,18 @@ All in frames at 30 fps. These are the rules a pro animator keeps; check them pe
   out/watch_beats.jpg: one frame per narration line with the line under it — do the SOUND-OFF test on it (does each
   picture show its line, on time, no spoilers; can you read who and what they feel without sound; is the gag there).
 
+## THE CHARACTER LOOK (Maiwand 2026-11-28: "I want the characters and everything to be like the pictures I sent")
+The reference frames Maiwand sent are the target for EVERY character and set. K.stick now builds this by default:
+- **Head:** big, round, flat WHITE (#fbf9f4), no gloss, the brightest thing in the frame. Simple ink face: small
+  dark eyes, line brows, small mouth (deadpan by default; big expressions only on reactions).
+- **Body:** a flat-colour PEAR/bean (wider at the bottom), matte, no shine; clothes are flat colours + details.
+- **Limbs:** thin dark-brown noodle lines (arms #3a2418, legs #2b2230); WHITE mitten hands; small dark shoes.
+- **Outline:** bold dark-brown ink (#2a1612) around every part; the sets also get ink edges (light presets ink 0.45).
+- **Sets like the pictures:** rich interiors and night scenes with warm practical light (lamps, windows, fire),
+  saturated painted colours, props with readable words, deep darks around light pools. Frame brightness ~0.4–0.5,
+  heads brightest. Test: put a still next to the reference frames — if it doesn't look like the same show, fix it.
+- Don't override this look per story (no style: 'classic', no skin colours other than white unless the story needs it).
+
 ## The measured reference look (2026-11-28, from 20 top cartoon Shorts measured in mromidev/claude-animated-shorts)
 Numbers to hit (tools/colorcheck.py prints them for every still; tools/stills.sh runs it):
 - **Light** (mean luminance) 0.35–0.55 — not washed out; **contrast** (std) 0.21–0.29; **deep darks** (2nd percentile)

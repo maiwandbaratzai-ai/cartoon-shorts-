@@ -11,6 +11,8 @@ Never break these (Maiwand's own rules):
 - Only the narrator speaks: no character voices, gasps or crowd voices.
 - An animal co-star with a funny want; a laugh about every 5 s; a hook that opens a question.
 - Camera pulled back: wide/full shots by default; close-ups only when the narrator talks about a reacting character.
-- Very detailed worlds (K.nature + K.set), warm movie light, stylised outlined characters.
+- Characters and sets look like Maiwand's reference pictures (LOOK.md "THE CHARACTER LOOK"): white round heads,
+  flat pear bodies, thin dark noodle limbs, white mitten hands, bold brown ink outlines, warm lamp-lit sets.
+- Very detailed worlds (K.nature + K.set), warm movie light.
 - Checks before delivery: tools/script_check.py, tools/stills.sh (DETAIL, CUT, SUMMARY), tools/watch.sh, tools/teardown.sh.
 - Commits as "Maiwand <maiwandbaratzai@gmail.com>"; never commit frames, wav, mp4 or jpg.

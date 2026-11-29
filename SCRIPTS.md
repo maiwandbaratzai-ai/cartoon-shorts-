@@ -85,6 +85,20 @@ repeated skeletons, too few jokes, and a missing originality note.
    works, the rival's fails with a vivid simile, and the video **ends on the impact frame** (loops).
    Never name the science word (viewers name it in the comments — free engagement).
 
+11. **The Loophole** (fake origin story of an everyday invention — the same format as Maiwand's reference
+   pictures; structure measured in codewithsiddique-04/3d-video-studio, never their lines). A smug SCHEMER games a
+   loophole and gets rich; we follow him and want him caught. Beats: hook = the misdeed + a visible result, no
+   explanation ("He slammed the brakes, and the car behind smashed into his bumper.") → the loophole, with
+   "because" (by ~10 s) → it works: a list of rewards, funniest last → "So the next week, he does it again" → three
+   targets, each a quick gag → a helper scales it up → greed gets absurd → the authority pushes back and fails
+   (one dry line with a number, one deadpan excuse) → "But" #1: why he thinks he can't lose → mood shift ("Then,
+   one rainy morning…"): he does the trick in full on a QUIET victim → "But" #2: the victim doesn't react, just
+   points — the everyday invention does its job → tag: "And that's how the ___ was invented." The winner never
+   speaks; the invention's real name only in the last line; the trick is shown in full twice (hook + downfall);
+   it ends on justice, never a moral. Keep the scheme cartoonish — what he does and why it works in one line,
+   never a how-to. Title: "Why [people] started [doing X]" / "Why [things] have [feature]" (4–7 words, never
+   names the invention). The animal co-star can be the schemer's sidekick or the quiet victim's pet.
+
 ### Retention tricks from the same study (use in every engine)
 - **Never say the science term** ("thermal expansion", "friction"): SHOW it; viewers name it in the comments.
 - **The hero never explains himself** until ~75 %: the unanswered "why is he doing that?" is the open loop.

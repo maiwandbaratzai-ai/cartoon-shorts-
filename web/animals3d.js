@@ -19,6 +19,7 @@ function ik2(S, Tg, a, b, pole) {
 // size: body [length, height, width], legLen, head radius, snout [len, radius], neck [up, forward]
 const SPEC = {
   dog:     { body: [0.62, 0.3, 0.28], leg: 0.26, head: 0.16, snout: [0.13, 0.065], neck: [0.16, 0.12], ears: 'floppy', tail: 'up', color: '#c8874a', belly: '#f2e2c8', nose: '#2a1a14' },
+  lion:    { body: [1.0, 0.44, 0.42], leg: 0.42, head: 0.21, snout: [0.08, 0.1], neck: [0.14, 0.16], ears: 'round', tail: 'tuft', color: '#d4a04e', belly: '#ecd4a2', nose: '#4a2e22', whiskers: true, mane: '#8a4a1e' },
   cat:     { body: [0.48, 0.22, 0.2], leg: 0.19, head: 0.13, snout: [0.04, 0.05], neck: [0.12, 0.08], ears: 'pointy', tail: 'long', color: '#e08a3a', belly: '#f6e2c8', nose: '#d86a7a', stripes: '#b8642a', whiskers: true },
   pig:     { body: [0.7, 0.42, 0.42], leg: 0.2, head: 0.19, snout: [0.08, 0.085], neck: [0.06, 0.16], ears: 'flop', tail: 'curl', color: '#f2a7b0', nose: '#e57f8f', snoutDisc: true },
   cow:     { body: [0.95, 0.48, 0.45], leg: 0.38, head: 0.19, snout: [0.12, 0.11], neck: [0.12, 0.2], ears: 'side', tail: 'tuft', color: '#f4f1ea', spots: '#2a2622', nose: '#e8a3a8', horns: true, udder: true },
@@ -50,6 +51,11 @@ export function animal(K, type, opts = {}) {
   if (S.spots) for (let i = 0; i < 6; i++) { const sp = add(new THREE.SphereGeometry(0.5, 16, 12), plain(S.spots, 0.8), (i % 2 ? 1 : -1) * BW * 0.42, BHt * (0.1 - (i % 3) * 0.12), (i / 5 - 0.5) * BL * 0.7); sp.scale.set(0.05, BHt * 0.42, BL * 0.22); }
   if (S.stripes) for (let i = 0; i < 4; i++) { const st = add(new THREE.TorusGeometry(0.5, 0.012, 6, 30, Math.PI), plain(S.stripes, 0.8), 0, 0, (i / 3 - 0.5) * BL * 0.5); st.scale.set(BW * 1.0, BHt * 1.02, 1); }
   if (S.udder) { const u = add(new THREE.SphereGeometry(0.09, 16, 12), plain('#f2a8b0'), 0, -BHt * 0.45, -BL * 0.25); u.scale.y = 0.7; }
+  if (opts.rumpEyes) for (const sx of [-1, 1]) {   // big cartoon eyes painted on the rump (the eye-cow trick)
+    const w = add(new THREE.SphereGeometry(0.5, 24, 16), plain('#ffffff', 0.5), sx * BW * 0.17, BHt * 0.12, -BL * 0.47); w.scale.set(BW * 0.26, BHt * 0.32, 0.04);
+    const p = add(new THREE.SphereGeometry(0.5, 20, 14), plain('#141018', 0.4), sx * BW * 0.16, BHt * 0.1, -BL * 0.49); p.scale.set(BW * 0.13, BHt * 0.17, 0.03);
+    const g2 = add(new THREE.SphereGeometry(0.5, 12, 8), plain('#ffffff', 0.3), sx * BW * 0.14, BHt * 0.16, -BL * 0.5); g2.scale.set(BW * 0.04, BHt * 0.05, 0.02);
+    const br = add(new THREE.BoxGeometry(BW * 0.24, 0.03, 0.02), plain('#141018', 0.5), sx * BW * 0.18, BHt * 0.33, -BL * 0.47); br.rotation.z = sx * 0.35; }
   const bodyY = legL + BHt * 0.42;
   // neck + head
   const neck = new THREE.Group(); neck.position.set(0, BHt * 0.25, BL * 0.42); body.add(neck);
@@ -74,6 +80,9 @@ export function animal(K, type, opts = {}) {
     else add(new THREE.SphereGeometry(sr * 0.42, 14, 10), plain(S.nose || '#1a1210', 0.3), 0, -hr * 0.12, hr * 0.78 + sl + sr * 0.75, head);
     if (S.whiskers) for (const sx of [-1, 1]) for (const dy of [-0.01, 0.015]) { const w = add(new THREE.CylinderGeometry(0.002, 0.002, 0.14, 4), plain('#f6f2ea'), sx * 0.08, -hr * 0.28 + dy, hr * 0.95, head); w.rotation.z = Math.PI / 2 + sx * 0.15; }
     if (S.teeth) for (const sx of [-1, 1]) add(new THREE.BoxGeometry(sr * 0.42, sr * 0.7, sr * 0.14), plain('#fbf6ea', 0.3), sx * sr * 0.23, -hr * 0.25 - sr * 0.75, hr * 0.78 + sl * 0.5 + sr * 0.95, head);
+    if (S.mane) { const mm = K.toon({ color: S.mane, kind: 'fabric', amt: 0.5, bump: 0.004, detail: 0.3 });   // lion mane: two rings of tufts behind the face
+      for (const [ring, rr, zz, n] of [[0, 1.35, -0.25, 16], [1, 1.05, -0.55, 12]]) for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2 + ring * 0.2;
+        const t = add(new THREE.SphereGeometry(hr * 0.42, 14, 10), mm, Math.cos(a) * hr * rr, Math.sin(a) * hr * rr * 0.95, hr * zz, head); t.scale.set(1, 1, 1.5); } }
     if (S.horns) for (const sx of [-1, 1]) { const h = add(new THREE.ConeGeometry(0.03, 0.14, 10), plain('#f2e8cc', 0.4), sx * hr * 0.6, hr * 0.85, -hr * 0.1, head); h.rotation.z = -sx * 0.7; }
     if (S.mane) for (let i = 0; i < 7; i++) { const m = add(new THREE.BoxGeometry(0.04, 0.12, 0.1), plain(S.mane, 0.8), 0, nUp * (1 - i / 7) + 0.04, nFw * (1 - i / 7) - 0.03, neck); m.rotation.x = 0.4; }
   }

@@ -24,7 +24,7 @@ export default {
   frame(f, K) {
     const T = K.T; W.update(f); SEA.update(f);
     FARMER.set(T.act(f, [[0, 'point', { expr: 'excited' }], [70, 'shrug', { expr: 'smile' }]], { seed: 1, blink: blinkAt(f, 1) }), { x: 1, z: 1, yaw: 0.6, y: TER.h(1, 1) });
-    COW.set({ mode: 'eat', t: f / 30 }, { x: -2.2, z: 0.5, yaw: 1.2, y: TER.h(-2.2, 0.5) });
+    COW.set(f, { mode: 'eat', x: -2.2, z: 0.5, yaw: 1.2, y: TER.h(-2.2, 0.5) });
     K.emote(f, 4, 'bang', FARMER); K.emote(f, 30, 'bulb', FARMER, { dur: 30 }); K.emote(f, 8, 'heart', [-2.2, TER.h(-2.2, 0.5) + 1.9, 0.5]);
     K.nature.fire(f, [3.2, TER.h(3.2, -1.5), -1.5], { size: 0.9 });
     let cam, u; const sh = (a, b) => (u = clamp((f - a) / (b - a), 0, 1), f >= a && f < b);

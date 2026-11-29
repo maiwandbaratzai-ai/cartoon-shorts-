@@ -55,6 +55,10 @@ function buildItems(K, hand) {
     const bone = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.08, 8), M('#f5ecd8')); bone.position.y = -0.0; m.add(bone); add('food', m); }
   { const m = grp(); const h = new THREE.Mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.42, 8), K.mat('wood', '#8a5a34')); h.position.y = 0.12; m.add(h);
     const hd = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.06, 0.06), K.mat('metal', '#6b7078')); hd.position.y = 0.32; m.add(hd); add('hammer', m); }
+  { const m = grp(); const h = new THREE.Mesh(new THREE.CylinderGeometry(0.014, 0.018, 0.34, 10), M('#c8843a')); h.position.y = 0.12; m.add(h);   // paint brush (red paint on the tip)
+    const fer = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.022, 0.06, 12), K.mat('metal', '#c8ccd2')); fer.position.y = 0.31; m.add(fer);
+    const br = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.08, 0.03), M('#3a2a1e')); br.position.y = 0.37; m.add(br);
+    const tip = new THREE.Mesh(new THREE.BoxGeometry(0.072, 0.035, 0.032), M('#f4f4f0', { roughness: 0.25 })); tip.position.y = 0.415; m.add(tip); add('brush', m); }
   { const m = grp(); const h = new THREE.Mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.6, 8), K.mat('wood', '#8a5a34')); h.position.y = 0.2; m.add(h);
     const b = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.26, 0.02), M('#fbf6ea')); b.position.y = 0.55; m.add(b); add('sign', m); }
   { const m = grp(); const h = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.016, 0.3, 8), K.mat('wood', '#6a4428')); h.position.y = 0.08; m.add(h);
@@ -72,23 +76,25 @@ function buildItems(K, hand) {
 
 // ---------- the character ----------
 export function stick(K, o, opts = {}) {
+  if (opts.style !== 'classic') o = { skin: '#fbf9f4', ...o };   // reference look (Maiwand 2026-11-28): white round heads
   const jig = [];   // secondary motion: loose parts (ponytail, tie, scarf, pom-pom) swing and settle after the body moves
   const root = new THREE.Group(); (opts.parent || K.scene).add(root); root.userData.actor = opts.name || opts.key || 'stick';
   const stout = o.build === 'stout', kid = o.build === 'kid', sc = kid ? 0.72 : 1;
   root.userData.base = sc;
   const jacket = opts.style !== 'classic' ? K.toon({ color: o.jacket || '#4f7fb8', plain: true, roughness: 0.75 }) : K.toon({ color: o.jacket || '#4f7fb8', kind: 'fabric', amt: 0.25, bump: 0.002 });
   const STY = opts.style !== 'classic';   // 'ref' style (2026-11-21): dark stick limbs, bigger head, bold outlines, flatter cartoon shading
-  const limbMat = K.toon({ color: T.mix(o.jacket || '#4f7fb8', T.INK, STY ? 0.82 : 0.5), plain: true, roughness: 0.6 });
-  const legMat = K.toon({ color: T.mix(o.pants || '#333', T.INK, STY ? 0.85 : 0.55), plain: true, roughness: 0.6 });
+  const limbMat = K.toon({ color: STY ? (o.limbs || '#3a2418') : T.mix(o.jacket || '#4f7fb8', T.INK, 0.5), plain: true, roughness: 0.9 });
+  const legMat = K.toon({ color: STY ? (o.legs || '#2b2230') : T.mix(o.pants || '#333', T.INK, 0.55), plain: true, roughness: 0.9 });
   const shoeMat = K.toon({ color: o.boots || '#2a2018', plain: true, roughness: 0.45 });
-  const handMat = K.toon({ color: o.gloves || T.INK, plain: true, roughness: 0.5 });
-  const skinMat = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.62 });
+  const handMat = K.toon({ color: o.gloves || (opts.style !== 'classic' ? '#f6f3ec' : T.INK), plain: true, roughness: 0.9 });   // reference look: white mitten hands
+  const skinMat = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: opts.style !== 'classic' ? 1 : 0.62, envMapIntensity: opts.style !== 'classic' ? 0.1 : 1 });   // flat white head, no gloss
   const body = new THREE.Group(); root.add(body);              // pivot at the hips
   const hipY = LEG;
   body.position.y = hipY;
   // bean torso (lathe of an egg profile)
   const R = stout ? 0.25 : 0.2, BH = 0.6, prof = [];
-  for (let i = 0; i <= 24; i++) { const t = i / 24, y = t * BH, r = R * Math.pow(Math.sin(Math.PI * Math.min(0.999, t * 0.98 + 0.01)), 0.62) * (1 + 0.1 * (0.5 - t)); prof.push(new THREE.Vector2(Math.max(0.001, r), y)); }
+  const PW = opts.style !== 'classic' ? 0.34 : 0.62;
+  for (let i = 0; i <= 24; i++) { const t = i / 24, y = t * BH, r = R * Math.pow(Math.sin(Math.PI * Math.min(0.999, t * 0.98 + 0.01)), PW) * (1 + (PW < 0.5 ? 0.24 : 0.06) * (0.5 - t)); prof.push(new THREE.Vector2(Math.max(0.001, r), y)); }
   const torso = new THREE.Mesh(new THREE.LatheGeometry(prof, 40), jacket); torso.position.y = -0.06; torso.scale.z = 0.86; body.add(torso);
   for (let i = 0; i < 3; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.014, 10, 8), K.toon({ color: T.shade(o.jacket || '#4f7fb8', 0.55), plain: true })); b.position.set(0, 0.16 + i * 0.11, R * 0.86 * 0.98); body.add(b); }
   // head
@@ -138,7 +144,7 @@ export function stick(K, o, opts = {}) {
   for (const j of jig) j[3] = j[0].rotation[j[1]];
   // clothing details on the torso: collar, tie/bowtie, buttons, belt, pockets, vest, apron, dress, scarf, badge
   const det = (c) => K.toon({ color: c, plain: true, roughness: 0.6 });
-  const bodyZ = (y) => { const t = (y + 0.06) / BH; return R * 0.86 * Math.pow(Math.sin(Math.PI * Math.min(0.999, t * 0.98 + 0.01)), 0.62) * (1 + 0.1 * (0.5 - t)); };
+  const bodyZ = (y) => { const t = (y + 0.06) / BH; return R * 0.86 * Math.pow(Math.sin(Math.PI * Math.min(0.999, t * 0.98 + 0.01)), PW) * (1 + (PW < 0.5 ? 0.24 : 0.06) * (0.5 - t)); };
   if (o.collar !== false) { const cm = det(o.collar || '#f5f2ea'); for (const sx of [-1, 1]) { const c = new THREE.Mesh(new THREE.ConeGeometry(0.05, 0.09, 3), cm); c.position.set(sx * 0.05, BH - 0.17, bodyZ(BH - 0.17) * 0.88); c.rotation.set(0.3, 0, sx * 2.5); c.scale.z = 0.35; body.add(c); } }
   if (o.tie) { const tm = det(o.tie); const knot = new THREE.Mesh(new THREE.SphereGeometry(0.025, 10, 8), tm); knot.position.set(0, BH - 0.2, bodyZ(BH - 0.2) * 0.93); body.add(knot);
     const blade = new THREE.Mesh(new THREE.ConeGeometry(0.04, 0.24, 4), tm); blade.rotation.set(Math.PI, Math.PI / 4, 0); blade.scale.z = 0.3; blade.position.set(0, BH - 0.34, bodyZ(BH - 0.34) * 0.99); body.add(blade); jig.push([blade, 'z', 0.12]); }
@@ -160,18 +166,20 @@ export function stick(K, o, opts = {}) {
   const seg = (mat, r) => { const m = new THREE.Mesh(unitCyl, mat); m.userData.r = r; root.add(m); return m; };
   const ball = (mat, r) => { const m = new THREE.Mesh(new THREE.SphereGeometry(r, 14, 10), mat); root.add(m); return m; };
   const place = (m, a, b) => { const d = b.clone().sub(a), L = d.length(); m.position.copy(a).addScaledVector(d, 0.5); m.quaternion.setFromUnitVectors(UP, d.normalize()); m.scale.set(m.userData.r, L, m.userData.r); };
-  const arm = { L: { up: seg(limbMat, LIMB_R), lo: seg(limbMat, LIMB_R), el: ball(limbMat, LIMB_R), hand: ball(handMat, 0.045), finger: seg(handMat, 0.014) },
-    R: { up: seg(limbMat, LIMB_R), lo: seg(limbMat, LIMB_R), el: ball(limbMat, LIMB_R), hand: ball(handMat, 0.045), finger: seg(handMat, 0.014) } };
-  const leg = { L: { up: seg(legMat, LIMB_R * 1.1), lo: seg(legMat, LIMB_R * 1.1), kn: ball(legMat, LIMB_R * 1.1), shoe: ball(shoeMat, 0.06) },
-    R: { up: seg(legMat, LIMB_R * 1.1), lo: seg(legMat, LIMB_R * 1.1), kn: ball(legMat, LIMB_R * 1.1), shoe: ball(shoeMat, 0.06) } };
+  const LR = STY ? LIMB_R * 0.62 : LIMB_R, HR = STY ? 0.042 : 0.045;   // reference look: thin ink-line limbs, small hands
+  const arm = { L: { up: seg(limbMat, LR), lo: seg(limbMat, LR), el: ball(limbMat, LR), hand: ball(handMat, HR), finger: seg(handMat, 0.012) },
+    R: { up: seg(limbMat, LR), lo: seg(limbMat, LR), el: ball(limbMat, LR), hand: ball(handMat, HR), finger: seg(handMat, 0.012) } };
+  const leg = { L: { up: seg(legMat, LR * 1.1), lo: seg(legMat, LR * 1.1), kn: ball(legMat, LR * 1.1), shoe: ball(shoeMat, STY ? 0.042 : 0.06) },
+    R: { up: seg(legMat, LR * 1.1), lo: seg(legMat, LR * 1.1), kn: ball(legMat, LR * 1.1), shoe: ball(shoeMat, STY ? 0.042 : 0.06) } };
   for (const s of ['L', 'R']) leg[s].shoe.scale.set(0.95, 0.7, 1.75);
   const itemHolder = new THREE.Group(); root.add(itemHolder);
   const items = buildItems(K, itemHolder);
   // cartoon readability: a little self-light so characters never sink into dark sets (opts.glow, default 0.22)
-  const glow = opts.glow ?? (STY ? 0.3 : 0.22);
+  const glow = opts.glow ?? (STY ? 0.2 : 0.22);
   root.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true;
     if (m.material && m.material.emissive && m.material !== skinMat && !m.material.userData.lit) { m.material.emissive.copy(m.material.color).multiplyScalar(glow); m.material.userData.lit = true; } } });
-  skinMat.emissive.set('#ffffff'); skinMat.emissiveIntensity = glow * 1.1;
+  skinMat.emissive.set('#ffffff'); skinMat.emissiveIntensity = glow * (STY ? 1.6 : 1.1);
+  if (STY) root.traverse((m) => { if (m.isMesh && m.material && m.material.isMeshStandardMaterial && !m.material.transparent && m.material.metalness < 0.5) { m.material.roughness = Math.max(m.material.roughness, 0.92); m.material.envMapIntensity = 0.15; } });
   // rim light: a soft glowing edge so characters pop off the background (opts.rim colour/strength)
   const rimCol = new THREE.Color(opts.rimColor || '#fff1d6'), rimK = opts.rim ?? (STY ? 0.12 : 0.55);
   root.traverse((m) => { if (!m.isMesh || !m.material || m.material.userData.rim) return; const mt = m.material; mt.userData.rim = true;
@@ -184,7 +192,7 @@ export function stick(K, o, opts = {}) {
   root.traverse((m) => { if (m.isMesh) m.userData.rigPart = true; });
   // bold cartoon outline (inverted hull, constant thickness on screen) on every solid part of the character
   if (STY && opts.outline !== false) {
-    const om = new THREE.ShaderMaterial({ side: THREE.BackSide, uniforms: { c: { value: new THREE.Color(opts.outlineColor || '#16110e') }, w: { value: opts.outlineW ?? 0.0016 } },
+    const om = new THREE.ShaderMaterial({ side: THREE.BackSide, uniforms: { c: { value: new THREE.Color(opts.outlineColor || '#2a1612') }, w: { value: opts.outlineW ?? 0.0026 } },
       vertexShader: 'uniform float w; void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.); vec3 n = normalize(normalMatrix * normal); mv.xyz += n * w * max(-mv.z, .5); gl_Position = projectionMatrix * mv; }',
       fragmentShader: 'uniform vec3 c; void main(){ gl_FragColor = vec4(c, 1.); }' });
     const list = []; root.traverse((m) => { if (m.isMesh && !m.userData.outline && m.material && !m.material.transparent && !sweat.includes(m)) list.push(m); });
