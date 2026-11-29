@@ -1,0 +1,11 @@
+L0 misdirection: the truck stopped at a red light — the milk didn't
+L1 escalation: eight tons of milk shove the truck across the crossing
+L3 character: catchphrase "More milk, less wall!" — nine hundred extra gallons
+L4 character: Margo the cow only wants to see the city
+L5 comparison: the truck rides on two wheels, like a skateboarder
+L6 failed-fix: Pratt brakes gently and the milk punches the truck forward like a giant fist
+L7 comparison: down Cheese Hill it rocks like a rocking horse, nine times
+L8 escalation: one giant wave rolls the whole truck into the fountain
+L11 explanation: the milk squeezes through the holes in little splashes instead of one giant wave
+L12 callback: "More wall, less fountain."
+L13 callback: Margo finally sees the city — upside down

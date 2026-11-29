@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Mr. Pratt's milk truck stopped at a red light. The milk didn't. — O3 S3 V3 = 9/9
+Mr. Pratt sawed every wall out of his milk truck's tank. — O3 S2 V2 = 7/9
+A milk truck rolled into the town fountain, pushed by its own milk. — O2 S3 V3 = 8/9
+Eight tons of milk drove a truck through a red light. — O3 S3 V2 = 8/9
+A milk truck crossed town on two wheels, like a skateboarder. — O2 S2 V3 = 7/9
+Pratt's truck held nine hundred extra gallons, and one cow. — O2 S1 V2 = 5/9
+Every time Pratt braked, his truck went faster. — O3 S2 V2 = 7/9
+A cow rode a milk truck upside down into the city. — O2 S1 V2 = 5/9
+The milk punched the truck like a giant fist. — O2 S2 V2 = 6/9
+"More milk, less wall!" said Mr. Pratt, holding a saw. — O2 S1 V2 = 5/9
