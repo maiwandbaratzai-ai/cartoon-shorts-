@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Vinnie sold Mabel's pie all night, and his socks started jingling. — O3 S2 V3 = 8/9
+Every pie Vinnie sold paid for his new gold tooth. — O2 S2 V2 = 6/9
+Mabel's diner sold three hundred pies a week and still went broke. — O3 S3 V1 = 7/9
+Vinnie bought a pony with money from a pie jar. — O2 S2 V2 = 6/9
+Every coin in Mabel's diner went into a waiter's sock. — O2 S2 V2 = 6/9
+A waiter rode a pony to work. Mabel paid for it. — O3 S2 V2 = 7/9
+Three hundred pies gone, two dollars in the jar. — O2 S2 V1 = 5/9
+Vinnie's cousin wore socks up to his knees, full of coins. — O2 S2 V2 = 6/9
+A silent old man ended Vinnie's pie scam with one finger. — O3 S2 V1 = 6/9
+The diner's chairs were sold while customers were still sitting. — O2 S1 V2 = 5/9

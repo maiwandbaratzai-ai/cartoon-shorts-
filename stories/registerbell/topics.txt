@@ -1,0 +1,11 @@
+# Topic lab 2026-11-29 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 11 The Loophole tonight
+* Why shops started ringing a bell on every sale (the bell let the owner hear every sale from the back room, and the price popped up for customers to see, so the till couldn't be skipped) — S3 $3 X2 = 8/9
+Why theatre ushers tear your ticket in half (so nobody resells it) — S2 $2 X1 = 5/9
+Why coins have a picture on both sides (counterfeiters) — S1 $2 X1 = 4/9
+Why receipts exist at all (proof the sale was rung up) — S2 $2 X1 = 5/9
+Why taxis have meters (drivers made up prices) — S2 $2 X2 = 6/9
+Why gas pumps show the price while you pump — S1 $2 X1 = 4/9
+Why mail has postmarks (stamps were reused) — S2 $2 X1 = 5/9
+Why bus drivers have a fare box they can't open — S2 $2 X1 = 5/9
+Why banknotes have a metal thread — S2 $3 X1 = 6/9
+Why parking garages give you a timed ticket — S1 $1 X1 = 3/9

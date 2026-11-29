@@ -1,0 +1,12 @@
+L0 visual: the waiter's socks jingle with stolen pie money as he walks
+L1 misdirection: three hundred pies a week, and the diner still goes broke
+L2 character: Muffin the cat only wants the cream
+L3 rule-of-three: a gold tooth, a velvet hat, and a pony
+L4 escalation: coffee, pie, even the mayor's birthday cake into the sock
+L5 visual: cousin Rico's socks go up to his knees
+L6 escalation: they sell the chairs, customers eat standing up
+L7 deadpan: three hundred pies, two dollars — "Mice. With forks."
+L10 callback: the catchphrase whispered to the one quiet customer
+L11 character: the old man never speaks, he points
+L12 explanation: the bell rings into the kitchen and the price pops up for everyone
+L13 callback: Vinnie washes dishes, Muffin finally gets the cream
