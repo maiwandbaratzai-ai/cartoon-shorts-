@@ -411,7 +411,7 @@ LOOK = QS.get('look') || S.look || 'rich';
 FX = initFX(K); K.fx = FX;
 K.set = initSet(K);
 K.nature = initNature(K);   // terrain, mountains, rocks, bushes, scatter, water, seabed, fire (web/nature3d.js)   // detailed set dressing: K.set.building/street/car/tree/trafficLight/sign/... (web/set3d.js)
-for (const n of ['paint', 'gold', 'chrome', 'glass', 'rbox', 'sparks', 'rain', 'steam', 'leaves', 'leafLitter', 'holo', 'holoBox', 'trace', 'badge', 'hud', 'mist']) K[n] = FX[n];
+for (const n of ['paint', 'gold', 'chrome', 'glass', 'rbox', 'sparks', 'rain', 'steam', 'leaves', 'leafLitter', 'holo', 'holoBox', 'trace', 'badge', 'emote', 'hud', 'mist']) K[n] = FX[n];
 await S.build(K);
 
 /** Detail meter (Maiwand 2026-11-28 "very very detailed"): how many distinct visible things are in this frame.

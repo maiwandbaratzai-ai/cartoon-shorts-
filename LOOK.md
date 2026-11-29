@@ -103,6 +103,16 @@ All in frames at 30 fps. These are the rules a pro animator keeps; check them pe
   out/watch_beats.jpg: one frame per narration line with the line under it — do the SOUND-OFF test on it (does each
   picture show its line, on time, no spoilers; can you read who and what they feel without sound; is the gag there).
 
+## Comic reaction icons + measuring references (2026-11-28)
+- **K.emote(f, f0, kind, who, { dur, size })** pops a comic icon above a character's head ON the reaction word:
+  'bang' (!), 'q' (?), 'qbang' (?!), 'heart', 'zzz', 'bulb' (idea), 'anger' (red vein), 'stars' (dizzy), 'note',
+  'sweat', 'dots'. `who` = the K.stick api (its head is found) or a point for animals. It makes reactions read with
+  the sound off (from the /stick-figure skill). Use 3–6 per video, one at a time per character, never on every line.
+  Example in web/s/naturedemo.js.
+- **tools/teardown.sh <video.mp4>** measures any video — a reference Maiwand sends or one of ours: cuts, average shot
+  length, cuts per 10 s, cuts in the first 3 s, loudness, longest silent gap, and a 1 fps contact sheet. Measure a
+  reference before copying its "feel", and take only format numbers (pace, cut rate, shot sizes), never its story.
+
 ## VERY VERY DETAILED (Maiwand 2026-11-28) — K.nature + the detail meter
 Our recent frames still had bare flat ground, plain blue water, blocky mountains, cone "fire" and empty underwater
 boxes. Never again — use `K.nature` (web/nature3d.js; demo: web/s/naturedemo.js):

@@ -336,3 +336,12 @@ science word, the hero never explains, end on the impact frame); measured camera
 shot-size label in stills.sh; the sound-off beat sheet (watch.sh -> watch_beats.jpg). Not taken: Remotion,
 paid voices, its 2D-card characters (ours are 3D) and its no-captions rule (our captions perform).
 
+### Animation skill packs shared by Maiwand (2026-11-28 evening)
+Studied: maverickmaltin/claude-animate-skills (six skills incl. /stick-figure and /zachdfilms) + its PDF guide,
+davidalfasunarna/3d-engineering-video-claude-skills, qualixar/brief2mp4, iart-ai/explainer-video-skills.
+Taken: comic reaction icons over heads (K.emote, from /stick-figure); a measuring tool for reference videos
+(tools/teardown.sh, from reference-short-teardown); confirmed our loudness (-14 LUFS) and SFX-peak-on-contact rules
+(brief2mp4). Not taken: /zachdfilms and the 3D engineering kit need a paid Higgsfield account (AI-generated clips and
+voices, ~80 credits per 5 s shot); the other skills make 5–7 s silent 2D clips, charts, maps or whiteboard/
+motion-graphics explainers — a different, simpler format than our narrated 3D story Shorts.
+

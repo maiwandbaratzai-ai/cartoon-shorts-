@@ -73,7 +73,7 @@ function buildItems(K, hand) {
 // ---------- the character ----------
 export function stick(K, o, opts = {}) {
   const jig = [];   // secondary motion: loose parts (ponytail, tie, scarf, pom-pom) swing and settle after the body moves
-  const root = new THREE.Group(); (opts.parent || K.scene).add(root); root.userData.actor = opts.name || (o && o.name) || 'stick';
+  const root = new THREE.Group(); (opts.parent || K.scene).add(root); root.userData.actor = opts.name || opts.key || 'stick';
   const stout = o.build === 'stout', kid = o.build === 'kid', sc = kid ? 0.72 : 1;
   root.userData.base = sc;
   const jacket = opts.style !== 'classic' ? K.toon({ color: o.jacket || '#4f7fb8', plain: true, roughness: 0.75 }) : K.toon({ color: o.jacket || '#4f7fb8', kind: 'fabric', amt: 0.25, bump: 0.002 });

@@ -166,6 +166,15 @@ export function initFX(K) {
   /** K.badge(f, f0, text, at, o): a pill label that pops in (overshoot) and floats. at = [x,y,z] world point (follows it) or { sx, sy } screen 0..1.
    *  o = { f1 (hide after), icon: 'check'|'x'|'coin'|'up'|'down'|'warn'|'weight'|'drop'|'bolt'|'clock', bg '#1d2a3a', fg '#ffffff', ring '#36e2ff', size 1, style: 'pill'|'stamp' } */
   FX.badge = (f, f0, text, atp, o = {}) => { const s = pop(f, f0, o.f1); if (s <= 0) return; ui.push({ kind: 'badge', text, at: atp, s, f, o }); };
+  /** K.emote(f, f0, kind, at, o): a comic reaction icon that pops above a head (2026-11-28, idea from the /stick-figure skill:
+   *  reactions read with the sound OFF). kind: 'bang' (!), 'q' (?), 'qbang' (?!), 'heart', 'zzz', 'bulb', 'anger' (vein),
+   *  'stars' (dizzy), 'note' (music), 'sweat' (big drop), 'dots' (...). at = a character api / Object3D (its head is found),
+   *  a [x,y,z] point or (frame)=>[x,y,z]. o = { dur: frames on screen (26), size 1, dx 0.28 (side offset, metres), dy 0.42 }.
+   *  Use it ON the reaction word, one at a time per character, ~3-6 per video (not on every line). */
+  FX.emote = (f, f0, kind, atp, o = {}) => { const dur = o.dur ?? 26; if (f < f0 || f > f0 + dur + 5) return; const s = pop(f, f0, f0 + dur); if (s <= 0) return;
+    let p; const obj = atp && (atp.isObject3D ? atp : atp.head && atp.head.isObject3D ? atp.head : null);
+    if (obj) { const v = new THREE.Vector3(); obj.getWorldPosition(v); p = [v.x + (o.dx ?? 0.28), v.y + (o.dy ?? 0.42), v.z]; } else { p = at(atp, f); p = [p[0], p[1], p[2]]; }
+    ui.push({ kind: 'emote', icon: kind, at: p, s, f, f0, o }); };
   /** K.hud(f, f0, o): a progress map at the top of the screen (route with stages and a marker). o = { stages 3, u: 0..1 progress, labels, f1, rival: 0..1 } */
   FX.hud = (f, f0, o = {}) => { const s = pop(f, f0, o.f1); if (s <= 0) return; ui.push({ kind: 'hud', s, f, o }); };
   /** K.mist(f, f0, dur): a white fog wipe between scenes/seasons (peaks halfway through dur). */
@@ -205,6 +214,25 @@ export function initFX(K) {
         og.shadowColor = 'transparent'; og.lineWidth = S * 0.12; og.strokeStyle = stamp ? '#1a1a1a' : (o.ring || '#36e2ff'); og.stroke();
         if (o.icon) icon(og, o.icon, -pw / 2 + S * 0.55 + ic / 2, 0, S * 0.42, o.fg || '#ffffff');
         og.fillStyle = stamp ? '#1a1a1a' : (o.fg || '#ffffff'); og.textAlign = 'left'; og.textBaseline = 'middle'; og.fillText(q.text, -pw / 2 + S * 0.55 + ic, S * 0.04);
+        og.restore(); }
+      else if (q.kind === 'emote') { proj.set(...q.at).project(cam); if (proj.z > 1) continue;
+        const x = (proj.x * 0.5 + 0.5) * W, y = (-proj.y * 0.5 + 0.5) * H, a = (q.f - q.f0) / 30, R = 56 * (q.o.size ?? 1);
+        og.save(); og.translate(x, y - a * 14); og.scale(q.s, q.s); og.rotate(Math.sin(a * 9) * 0.08); og.lineJoin = og.lineCap = 'round';
+        const ink = (fill, w = R * 0.22) => { og.lineWidth = w; og.strokeStyle = '#141018'; og.stroke(); og.fillStyle = fill; og.fill(); };
+        const txt = (t, col, sz = 1) => { og.font = `900 ${R * 2 * sz}px ${FONT}`; og.textAlign = 'center'; og.textBaseline = 'middle'; og.lineWidth = R * 0.34; og.strokeStyle = '#141018'; og.strokeText(t, 0, 0); og.fillStyle = col; og.fillText(t, 0, 0); };
+        const k = q.icon;
+        if (k === 'bang') txt('!', '#ffd23a', 1.25); else if (k === 'q') txt('?', '#ffffff', 1.2); else if (k === 'qbang') txt('?!', '#ffd23a', 1.1);
+        else if (k === 'dots') txt('...', '#ffffff', 0.9);
+        else if (k === 'heart') { og.beginPath(); og.moveTo(0, R * 0.8); og.bezierCurveTo(-R * 1.4, -R * 0.1, -R * 0.6, -R * 1.1, 0, -R * 0.35); og.bezierCurveTo(R * 0.6, -R * 1.1, R * 1.4, -R * 0.1, 0, R * 0.8); og.scale(1 + 0.08 * Math.sin(a * 14), 1 + 0.08 * Math.sin(a * 14)); ink('#ff4f7a'); }
+        else if (k === 'zzz') { for (let i = 0; i < 3; i++) { og.save(); og.translate(i * R * 0.7, -i * R * 0.8 - ((a * 0.6) % 1) * R * 0.3); og.font = `900 ${R * (1.1 - i * 0.2)}px ${FONT}`; og.textAlign = 'center'; og.lineWidth = R * 0.2; og.strokeStyle = '#141018'; og.strokeText('Z', 0, 0); og.fillStyle = '#e8f0ff'; og.fillText('Z', 0, 0); og.restore(); } }
+        else if (k === 'bulb') { const gl = og.createRadialGradient(0, -R * 0.2, 0, 0, -R * 0.2, R * 1.8); gl.addColorStop(0, 'rgba(255,236,140,0.7)'); gl.addColorStop(1, 'rgba(255,236,140,0)'); og.fillStyle = gl; og.fillRect(-R * 2, -R * 2.2, R * 4, R * 4);
+          og.beginPath(); og.arc(0, -R * 0.25, R * 0.72, Math.PI * 0.8, Math.PI * 2.2); og.lineTo(R * 0.3, R * 0.55); og.lineTo(-R * 0.3, R * 0.55); og.closePath(); ink('#ffe15a');
+          og.beginPath(); og.rect(-R * 0.32, R * 0.55, R * 0.64, R * 0.38); ink('#9aa3ad', R * 0.16);
+          for (let i = -2; i <= 2; i++) { const an = -Math.PI / 2 + i * 0.55; og.beginPath(); og.moveTo(Math.cos(an) * R * 1.05, -R * 0.25 + Math.sin(an) * R * 1.05); og.lineTo(Math.cos(an) * R * 1.45, -R * 0.25 + Math.sin(an) * R * 1.45); og.lineWidth = R * 0.16; og.strokeStyle = '#141018'; og.stroke(); } }
+        else if (k === 'anger') { for (let i = 0; i < 4; i++) { og.save(); og.rotate(i * Math.PI / 2); og.beginPath(); og.moveTo(R * 0.18, R * 0.18); og.quadraticCurveTo(R * 0.25, R * 0.75, R * 0.85, R * 0.3); og.quadraticCurveTo(R * 0.55, R * 0.25, R * 0.5, -R * 0.05); og.closePath(); ink('#ff3b30', R * 0.14); og.restore(); } }
+        else if (k === 'stars') { for (let i = 0; i < 3; i++) { const an = a * 5 + i * 2.09; og.save(); og.translate(Math.cos(an) * R * 1.1, Math.sin(an) * R * 0.35); og.beginPath(); for (let j = 0; j < 10; j++) { const rr2 = j % 2 ? R * 0.22 : R * 0.5, b = j * Math.PI / 5 - Math.PI / 2; og.lineTo(Math.cos(b) * rr2, Math.sin(b) * rr2); } og.closePath(); ink('#ffd23a', R * 0.12); og.restore(); } }
+        else if (k === 'note') { og.beginPath(); og.ellipse(-R * 0.25, R * 0.55, R * 0.38, R * 0.28, -0.4, 0, 7); ink('#141018', 1); og.fillRect(R * 0.06, -R * 0.9, R * 0.16, R * 1.5); og.beginPath(); og.moveTo(R * 0.14, -R * 0.9); og.quadraticCurveTo(R * 0.9, -R * 0.6, R * 0.7, 0); og.lineWidth = R * 0.18; og.strokeStyle = '#141018'; og.stroke(); }
+        else if (k === 'sweat') { og.beginPath(); og.moveTo(0, -R * 0.9); og.quadraticCurveTo(R * 0.7, R * 0.1, 0, R * 0.6); og.quadraticCurveTo(-R * 0.7, R * 0.1, 0, -R * 0.9); ink('#7fd3ff', R * 0.16); }
         og.restore(); }
       else if (q.kind === 'hud') { const o = q.o, n = o.stages ?? 3, w = W * 0.62, h = 150, x0 = (W - w) / 2, y0 = 150;
         og.save(); og.translate(W / 2, y0 + h / 2); og.scale(q.s, q.s); og.translate(-W / 2, -(y0 + h / 2));
