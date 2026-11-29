@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* The Peel Gang stole twenty thousand bananas. The bananas snitched. — O3 S3 V2 = 8/9
+A gang hid twenty thousand green bananas in a sock factory. — O2 S2 V2 = 6/9
+One brown banana ruined the biggest fruit heist in town. — O3 S3 V1 = 7/9
+Twenty thousand bananas turned to soup in four days, on purpose? No. — O2 S2 V2 = 6/9
+The police found the banana thieves by following a cloud of flies. — O2 S3 V2 = 7/9
+Lenny brought one banana for lunch. It cost the gang everything. — O3 S3 V1 = 7/9
+A horse pulled a stolen banana car through town at midnight. — O2 S2 V3 = 7/9
+Banana soup leaked out under the door of a sock factory. — O2 S1 V2 = 5/9
+Boss Louie's perfect banana heist turned yellow overnight. — O2 S2 V2 = 6/9
+The getaway horse only wanted one banana. He got twenty thousand. — O2 S1 V2 = 5/9

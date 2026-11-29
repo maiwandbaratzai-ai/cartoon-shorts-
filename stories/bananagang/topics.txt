@@ -1,0 +1,11 @@
+# Topic lab 2026-11-29 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 6 The Heist (64 s TikTok)
+* Why bananas travel green and cold, and one ripe banana can ruin a whole load (ripe fruit gives off a gas that tells the fruit around it to ripen; each ripening banana gives off more, a chain reaction) — S3 $3 X3 = 9/9
+Why apples are stored in low-oxygen rooms — S2 $2 X1 = 5/9
+Why grocery stores mist vegetables — S1 $1 X1 = 3/9
+Why ships' holds are ventilated (fruit "breathes") — S2 $2 X1 = 5/9
+Why avocados ripen faster in a paper bag — S2 $1 X1 = 4/9
+Why potatoes and onions shouldn't be stored together — S2 $1 X1 = 4/9
+Why grain silos are fumigated — S1 $2 X1 = 4/9
+Why one rotten apple spoils the barrel (same gas) — S2 $2 X2 = 6/9
+Why bread goes stale faster in the fridge — S2 $1 X1 = 4/9
+Why honey never spoils — S2 $1 X1 = 4/9

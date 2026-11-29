@@ -1,0 +1,14 @@
+Platform: TikTok
+Type: story
+Title: The Bananas That Snitched on a Gang
+Description: The Peel Gang steals 20,000 green bananas and hides them in a sock factory. One brown lunch banana ruins everything. Would you have spotted the mistake? Follow for a new silly story every day.
+Hashtags: #bananas #heist #funfacts #animation #story
+Pinned comment: Would you drink the 20,000-banana smoothie? 🍌🐴
+Hook: The Peel Gang stole twenty thousand bananas. The bananas snitched.
+Topic score: 9/9
+Hook score: 8/9
+Script score: 26/30
+Jokes: 13
+Engine: The Heist
+Detail: min 750 / wide 860
+Guidelines: pass
