@@ -111,12 +111,23 @@ with open(f'{KIT}/web/s/{name}_timing.js', 'w') as f:
 KEYS = set()
 if os.path.exists(f'{sd}/keys.txt'): KEYS = {k.strip().lower() for k in open(f'{sd}/keys.txt') if k.strip()}
 isKey = lambda w: bool(re.search(r'\d', w)) or re.sub(r'[^a-z0-9]', '', w.lower()) in KEYS
+try:   # caption width in px at the 116 px size (Shorts safe band is 864 px: x 4 %..84 %)
+    from PIL import ImageFont as _IF
+    _F = _IF.truetype('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 116)
+    capw = lambda ws: _F.getlength(' '.join(x['w'].upper() for x in ws)) + 22
+except Exception:
+    capw = lambda ws: 0.66 * 116 * len(' '.join(x['w'] for x in ws)) + 22
+GLUE = {'the','a','an','of','to','with','and','in','on','at','for','his','her','my','your','its','their','our','into','from','by','but','or','so','was','is'}
 chunks, cur = [], []
 for w in words:
     if isKey(w['w']):
         if cur: chunks.append(cur)
         chunks.append([w]); cur = []; continue
-    if cur and (w['line'] != cur[-1]['line'] or len(cur) == 3): chunks.append(cur); cur = []
+    if cur and (w['line'] != cur[-1]['line'] or len(cur) == 3 or capw(cur + [w]) > 840):
+        carry = []   # never end a caption on a glue word ("THE" | "KING'S GOLD"): carry it into the next one
+        while len(cur) > 1 and w['line'] == cur[-1]['line'] and re.sub(r'[^a-z]', '', cur[-1]['w'].lower()) in GLUE:
+            carry.insert(0, cur.pop())
+        chunks.append(cur); cur = carry
     cur.append(w)
     if re.search(r'[.,?!:;]$', w['w']): chunks.append(cur); cur = []
 if cur: chunks.append(cur)
@@ -129,8 +140,8 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,11,4,2,50,50,520,1
-Style: Key,Poppins,168,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,14,5,2,50,50,500,1
+Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,11,4,2,43,173,520,1
+Style: Key,Poppins,168,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,14,5,2,43,173,500,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

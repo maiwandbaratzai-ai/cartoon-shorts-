@@ -77,6 +77,32 @@ Our weakest point vs. top channels was not the characters, it was everything aro
   limbs, flat cartoon clothing colours (no fabric noise), soft rim. `K.stick(o, { head: 1.2 })` for an even bigger
   head, `{ outlineW: 0.002 }` for a thicker line, `{ style: 'classic' }` for the old look.
 
+## Timing craft: camera, acting, sound (2026-11-28, measured numbers from fahniazz/claude-shorts-skills)
+All in frames at 30 fps. These are the rules a pro animator keeps; check them per shot before the stills pass.
+- **Camera glides, not snaps:** ease moves over 18–40 f and START a glide half its length BEFORE the word it serves.
+  Anything bigger than half a frame width or a 40 % zoom is a hard CUT, not a glide.
+- **No dead holds:** every hold creeps (a slow push of ~0.2 %/f on one subject, ≤ 0.1 %/f on groups), so no frame
+  is ever still. About **6 camera moves or cuts per 10 s**.
+- **Impacts:** a 7-frame shake whose offset flips sign every frame, starting ON the impact frame (K.shake), + the
+  sound peak on that same frame. At most 3 snap zooms (K.punch) per video, on punchlines and the climax.
+- **Same place = hard cut; new place = K.mist / quick dip** (6–10 f out + 6–10 f in). The last shot ends on the
+  impact frame, no fade.
+- **Acting on the word:** every expression or pose change lands 0–3 f BEFORE its word. Actions: 3–4 f wind-up, hold
+  ~6 f at the top, the hit ON the word, a camera kick the same frame. Push faces further than feels natural — mild
+  faces vanish at phone size. Blinks every 0.5–2.3 s (plus one across each expression change).
+- **Walks:** 9–12 f per step, body bob lowest at foot contact, feet planted (no skating).
+- **Nobody is ever frozen**, extras included: breathe, sway, look around.
+- **Props never pop in:** they drop, slide or grow in on the word that names them.
+- **Sound:** each SFX PEAK (not the file start) lands on the contact frame; the same whoosh at most twice per video;
+  the music drops out ~15–20 f at the twist, and its last hit lands on the last frame.
+- **Shorts safe zone:** keep faces, badges and key props out of the right 16 % (buttons), bottom 25 % (title) and
+  top 8 %. Captions are kept inside it automatically (voice.py + fitsubs.py).
+- **Checks (automatic):** tools/stills.sh prints, per frame, the DETAIL number, the shot size (WIDE / MEDIUM / CLOSE
+  from the tallest character's height on screen) and CUT / EDGE / FEET-CUT flags for any character cut by the frame
+  or under the Shorts buttons, plus a SUMMARY line (close-ups max 1 in 4; fix every CUT). tools/watch.sh also makes
+  out/watch_beats.jpg: one frame per narration line with the line under it — do the SOUND-OFF test on it (does each
+  picture show its line, on time, no spoilers; can you read who and what they feel without sound; is the gag there).
+
 ## VERY VERY DETAILED (Maiwand 2026-11-28) — K.nature + the detail meter
 Our recent frames still had bare flat ground, plain blue water, blocky mountains, cone "fire" and empty underwater
 boxes. Never again — use `K.nature` (web/nature3d.js; demo: web/s/naturedemo.js):

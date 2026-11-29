@@ -67,6 +67,33 @@ repeated skeletons, too few jokes, and a missing originality note.
 6. **The Heist** — a crew plans something; the everyday "why" is the obstacle that ruins (or saves) the plan.
 7. **The Overconfident Expert** — a famous know-it-all ignores the intern; the intern's "dumb" idea is the why.
 8. **The Rivals** (§00) — max once per night, all new lines.
+9. **The Ladder** ("how you'd invent X", second person, present tense; structure measured on two ~14M-view shorts,
+   studied in fahniazz/claude-shorts-skills — never copy their lines or objects). "You" start with the dumbest
+   version of the thing; ONE pest (a goat, a raccoon gang, the wind) beats it again and again; every rung is
+   "But [the pest beats it, visibly]. So you [verb + material + where]." Name every second stage as a small reward
+   ("This is a gutter."). A false relief ("Perfect." / "Much better.") right before the next failure — viewers learn
+   to predict the disaster and stay. Connectors alternate So / But / Except, never "and then". The last fix is the
+   least obvious one = the real why. Ends: "Congratulations, you've built a [object]." + the pest's final gag, so it
+   loops. ONE set that grows (props appear on their nouns), then a big pull-back to the finished object.
+10. **The Weird Choice That Was Right** (measured on a ~22M-view short in the same study; structure only). Line 1: a
+   hero does something that LOOKS destructive with a number ("Pip drilled 400 holes in his brand-new boat."). The
+   hero is the youngest/weakest, the boss explodes with one 4–5 word quotable insult, and the hero refuses to change
+   — **never say why**. The rival's "perfect" way wins first; the crowd gives the hero a mocking nickname (a running
+   catchphrase). Then "something weird happens": a 2-step proof with everyday objects (a coin fits in May, only
+   paper by July); the boss misreads it (the viewer feels smarter = comments). "Meanwhile" cut to the rival, the
+   threat groaning like a living thing. Superlative climax ("the hottest day anyone can remember") — the hero's thing
+   works, the rival's fails with a vivid simile, and the video **ends on the impact frame** (loops).
+   Never name the science word (viewers name it in the comments — free engagement).
+
+### Retention tricks from the same study (use in every engine)
+- **Never say the science term** ("thermal expansion", "friction"): SHOW it; viewers name it in the comments.
+- **The hero never explains himself** until ~75 %: the unanswered "why is he doing that?" is the open loop.
+- **Plant the danger early** (a canyon, a cliff, the fireworks shed) and pay it off at the climax.
+- **"Then something weird happens."** — a turn line at ~55–60 % that renews curiosity.
+- **Proof with everyday objects in 2 steps** (coin → paper, shoe → whole goat): measurable, drawable, funny.
+- **Dramatic irony:** someone draws the wrong conclusion while the viewer starts to guess right.
+- **End on the payoff/impact, no outro:** the last frame is the biggest moment, so the loop starts on action.
+- One sentence ≈ one shot; sentences ≤ 12 words; present tense reads faster.
 
 ### Hook rule from our own numbers (2026-11-23)
 Line 1 = a named character + a strange thing we can SEE + a funny consequence, in plain words (no metaphors).

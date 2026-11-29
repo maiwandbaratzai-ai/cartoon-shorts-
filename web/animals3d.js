@@ -40,7 +40,7 @@ export function animal(K, type, opts = {}) {
   const S = { ...SPEC[type] || SPEC.dog, ...opts }, sc = opts.scale ?? 1;
   const fur = K.toon({ color: S.color, kind: 'fabric', amt: 0.35, bump: 0.003, detail: 0.25 });
   const plain = (c, r = 0.6) => K.toon({ color: c, plain: true, roughness: r });
-  const root = new THREE.Group(); (opts.parent || K.scene).add(root); root.scale.setScalar(sc);
+  const root = new THREE.Group(); (opts.parent || K.scene).add(root); root.scale.setScalar(sc); root.userData.actor = opts.name || type;
   const body = new THREE.Group(); root.add(body);
   const [BL, BHt, BW] = S.body, legL = S.leg;
   const add = (geo, mat, x, y, z, parent = body) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); parent.add(m); return m; };

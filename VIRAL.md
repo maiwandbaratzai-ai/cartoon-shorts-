@@ -328,3 +328,11 @@ and a DETAIL meter in tools/stills.sh (every frame 60+, wide 200+). From github.
 tools/watch.sh. github.com/zhuyansen/awesome-claude-video-skills is a list of mostly Remotion/HTML motion-graphics
 skills (kinetic type, promos); our 3D three.js pipeline already covers more than they do for story cartoons.
 
+### fahniazz/claude-shorts-skills (shared by Maiwand 2026-11-28)
+A three.js cartoon-shorts skill like ours. Taken from it: two story engines measured on 14M–22M-view shorts
+(SCRIPTS.md §000 #9 The Ladder, #10 The Weird Choice That Was Right) and their retention tricks (never name the
+science word, the hero never explains, end on the impact frame); measured camera/acting/sound timing (LOOK.md
+"Timing craft"); the Shorts safe zone for captions (voice.py/fitsubs.py); a per-frame character frame check and
+shot-size label in stills.sh; the sound-off beat sheet (watch.sh -> watch_beats.jpg). Not taken: Remotion,
+paid voices, its 2D-card characters (ours are 3D) and its no-captions rule (our captions perform).
+

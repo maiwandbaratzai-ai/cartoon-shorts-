@@ -417,6 +417,7 @@ await S.build(K);
 /** Detail meter (Maiwand 2026-11-28 "very very detailed"): how many distinct visible things are in this frame.
  *  Meshes in view count 1 each (character parts and outlines excluded), instanced ground cover counts 1 per 25. */
 if (new URLSearchParams(location.search).get('detail')) window.__DETAIL = 1;
+if (new URLSearchParams(location.search).get('fcdbg')) window.__FCDBG = 1;
 window.detailCount = () => {
   const fr = new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse));
   let n = 0; const sp = new THREE.Sphere();
@@ -425,6 +426,33 @@ window.detailCount = () => {
     sp.copy(o.geometry.boundingSphere).applyMatrix4(o.matrixWorld); if (o.isInstancedMesh) { sp.radius = 1e6; } if (!fr.intersectsSphere(sp)) return;
     n += o.isInstancedMesh ? o.count / 25 : 1; });
   return Math.round(n);
+};
+/** Frame check (2026-11-28, idea from fahniazz/claude-shorts-skills frame_check): for every character/animal in view,
+ *  is it cut by the frame edge, or under the Shorts UI (right 16 % buttons, bottom 25 % title, top 8 % bar)?
+ *  Also labels the shot size from the tallest actor's screen height: WIDE < 30 %, MEDIUM < 60 %, CLOSE above. */
+window.frameCheck = () => {
+  const out = []; let tallest = 0; const b = new THREE.Box3(), bb = new THREE.Box3(), v = new THREE.Vector3();
+  scene.traverseVisible((o) => { if (!o.userData.actor) return;
+    b.makeEmpty(); o.traverseVisible((m) => { if (!m.isMesh || m.isInstancedMesh || m.userData.outline || !m.geometry) return;
+      if (!m.geometry.boundingBox) m.geometry.computeBoundingBox(); const g = m.geometry.boundingBox; if (!g || !isFinite(g.min.x + g.max.y)) return;
+      bb.copy(g).applyMatrix4(m.matrixWorld); if (isFinite(bb.min.x + bb.max.y + bb.min.z)) b.union(bb); });
+    if (b.isEmpty()) return;
+    let x0 = 9, x1 = -9, y0 = 9, y1 = -9, behind = 0;
+    for (let i = 0; i < 8; i++) { v.set(i & 1 ? b.max.x : b.min.x, i & 2 ? b.max.y : b.min.y, i & 4 ? b.max.z : b.min.z).project(camera);
+      if (v.z > 1) behind++; x0 = Math.min(x0, v.x); x1 = Math.max(x1, v.x); y0 = Math.min(y0, v.y); y1 = Math.max(y1, v.y); }
+    if (behind > 0) return;                                                   // straddles the camera: not framed
+    if (behind === 8 || x1 < -1 || x0 > 1 || y1 < -1 || y0 > 1) return;          // not in this shot
+    const L = (x0 + 1) / 2, R = (x1 + 1) / 2, T = (1 - y1) / 2, B = (1 - y0) / 2; // 0..1 screen, T/B from the top
+    tallest = Math.max(tallest, B - T);
+    if (B - T < 0.05) return;                                                    // tiny background figure: ignore
+    const n = o.userData.actor; const p = []; if (window.__FCDBG) console.log('FC', n, behind, L.toFixed(2), R.toFixed(2), T.toFixed(2), B.toFixed(2), JSON.stringify(b.min), JSON.stringify(b.max));
+    if (L < 0 || R > 1 || T < 0) p.push('CUT');
+    else if (R > 0.84 || L < 0.04 || T < 0.08) p.push('EDGE');
+    if (B > 1.0 && B - T < 0.6) p.push('FEET-CUT');
+    if (p.length) out.push(n + ':' + p.join('+'));
+  });
+  const size = tallest === 0 ? 'NO-ACTOR' : tallest < 0.3 ? 'WIDE' : tallest < 0.6 ? 'MEDIUM' : 'CLOSE';
+  return size + (out.length ? ' ' + out.join(' ') : '');
 };
 window.renderFrame = (f) => {
   const PT = [performance.now()]; const tick = () => PT.push(performance.now());
