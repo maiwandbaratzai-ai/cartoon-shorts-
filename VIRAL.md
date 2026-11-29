@@ -320,3 +320,11 @@ close their own question + one repeated line-2 template + plain "Why X Are Y" ti
 (topics.txt and hooks.txt labs, enforced by script_check). Airplane windows went from 0 views on Monday to 1,004:
 slow starters can recover; don't judge a video before 48 hours.
 
+### "Very very detailed" + tools Maiwand shared (2026-11-28)
+Frames from the dam / copper hull / hay fire videos had bare ground, flat water, blocky mountains, cone fire and empty
+underwater shots. Added K.nature (terrain, scatter, mountains, rocks, bushes, water, seabed, fire, underwater light)
+and a DETAIL meter in tools/stills.sh (every frame 60+, wide 200+). From github.com/bradautomates/claude-video
+("Watch": sample a finished video's first seconds and scene changes to review it like a viewer) we added
+tools/watch.sh. github.com/zhuyansen/awesome-claude-video-skills is a list of mostly Remotion/HTML motion-graphics
+skills (kinetic type, promos); our 3D three.js pipeline already covers more than they do for story cartoons.
+

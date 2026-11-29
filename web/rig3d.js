@@ -181,6 +181,7 @@ export function stick(K, o, opts = {}) {
         .replace('#include <opaque_fragment>', '{ float fr = pow(1.0 - clamp(abs(dot(normalize(normal), normalize(vViewPosition))), 0.0, 1.0), 3.0); outgoingLight += uRimC * fr * uRimK; }\n#include <opaque_fragment>'); };
     mt.customProgramCacheKey = () => 'rim' + (pk ? pk() : '') + (prev ? 'p' : ''); mt.needsUpdate = true; });
 
+  root.traverse((m) => { if (m.isMesh) m.userData.rigPart = true; });
   // bold cartoon outline (inverted hull, constant thickness on screen) on every solid part of the character
   if (STY && opts.outline !== false) {
     const om = new THREE.ShaderMaterial({ side: THREE.BackSide, uniforms: { c: { value: new THREE.Color(opts.outlineColor || '#16110e') }, w: { value: opts.outlineW ?? 0.0016 } },

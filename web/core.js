@@ -12,6 +12,7 @@ import * as R3 from './rig3d.js';
 import * as AN from './animals3d.js';
 import { initFX } from './fx.js';
 import { initSet } from './set3d.js';
+import { initNature } from './nature3d.js';
 
 const W = 1080, H = 1920;
 const canvas = document.getElementById('c');
@@ -376,6 +377,8 @@ const LIGHTS = {
     exposure: 1.45, bloom: 0.7, bloomThr: 0.8, sat: 1.15, shadowT: '#8a9ac8', highT: '#fff4e6', tone: 0.3, con: 0.2, vig: 0.3, ink: 0.26, ao: 0.7, shadowExt: 20 },
   night: { az: 200, el: 30, sky: '#2a3a6a', ground: '#1a1a24', hemi: 0.55, sun: '#9ab0ff', sunI: 0.9, skyTop: '#0a1028', skyHor: '#2a3460', fog: '#1a2040', fogNear: 15, fogFar: 120,
     exposure: 1.5, bloom: 1.2, bloomThr: 0.6, sat: 1.15, shadowT: '#6a7ad8', highT: '#ffd8a0', tone: 0.45, con: 0.25, vig: 0.38, ink: 0.24, ao: 0.6, shadowExt: 20 },
+  underwater: { az: 150, el: 70, sky: '#2aa8c8', ground: '#1a5a6a', hemi: 1.3, sun: '#d8fbff', sunI: 2.2, skyTop: '#0a5a80', skyHor: '#2aa8c8', fog: '#1f8aa8', fogNear: 2, fogFar: 32,
+    exposure: 1.45, bloom: 1.0, bloomThr: 0.65, sat: 1.15, shadowT: '#5a8ad8', highT: '#e0fff8', tone: 0.35, con: 0.18, vig: 0.4, ink: 0.22, ao: 0.6, shadowExt: 16 },
   interior: { az: 120, el: 50, sky: '#f4e0c8', ground: '#8a6a50', hemi: 1.0, sun: '#ffd6a8', sunI: 2.4, skyTop: '#f4e0c8', skyHor: '#f4e0c8', fog: '#2a2018', fogNear: 30, fogFar: 90,
     exposure: 1.4, bloom: 0.95, bloomThr: 0.7, sat: 1.15, shadowT: '#8a8ad0', highT: '#ffe2c0', tone: 0.35, con: 0.2, vig: 0.34, ink: 0.24, ao: 0.75, shadowExt: 16 },
 };
@@ -406,23 +409,36 @@ const QS = new URLSearchParams(location.search), story = QS.get('s'), DBG = QS.g
 const S = (await import(`./s/${story}.js`)).default;
 LOOK = QS.get('look') || S.look || 'rich';
 FX = initFX(K); K.fx = FX;
-K.set = initSet(K);   // detailed set dressing: K.set.building/street/car/tree/trafficLight/sign/... (web/set3d.js)
+K.set = initSet(K);
+K.nature = initNature(K);   // terrain, mountains, rocks, bushes, scatter, water, seabed, fire (web/nature3d.js)   // detailed set dressing: K.set.building/street/car/tree/trafficLight/sign/... (web/set3d.js)
 for (const n of ['paint', 'gold', 'chrome', 'glass', 'rbox', 'sparks', 'rain', 'steam', 'leaves', 'leafLitter', 'holo', 'holoBox', 'trace', 'badge', 'hud', 'mist']) K[n] = FX[n];
 await S.build(K);
 
+/** Detail meter (Maiwand 2026-11-28 "very very detailed"): how many distinct visible things are in this frame.
+ *  Meshes in view count 1 each (character parts and outlines excluded), instanced ground cover counts 1 per 25. */
+if (new URLSearchParams(location.search).get('detail')) window.__DETAIL = 1;
+window.detailCount = () => {
+  const fr = new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse));
+  let n = 0; const sp = new THREE.Sphere();
+  scene.traverseVisible((o) => { if (!(o.isMesh || o.isSprite) || o.userData.outline || o.userData.rigPart || o === sky) return;
+    if (!o.geometry) return; if (!o.geometry.boundingSphere) o.geometry.computeBoundingSphere();
+    sp.copy(o.geometry.boundingSphere).applyMatrix4(o.matrixWorld); if (o.isInstancedMesh) { sp.radius = 1e6; } if (!fr.intersectsSphere(sp)) return;
+    n += o.isInstancedMesh ? o.count / 25 : 1; });
+  return Math.round(n);
+};
 window.renderFrame = (f) => {
   const PT = [performance.now()]; const tick = () => PT.push(performance.now());
   // previous frame first (for motion blur): where the camera and every object were 1 frame ago
   let mbK = 0; const pPos = new THREE.Vector3(), pDir = new THREE.Vector3(); let pFov = 0;
   if (f > 0 && QS.get('mb') !== '0') {
-    for (const sp of puffPool) sp.visible = false; puffUsed = 0; FX.resetFrame();
+    for (const sp of puffPool) sp.visible = false; puffUsed = 0; FX.resetFrame(); K.nature.resetFrame();
     const Rp = S.frame(f - 1, K); camFrom(Rp.cam); prevVP.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse);
     pPos.copy(camera.position); camera.getWorldDirection(pDir); pFov = camera.fov;
     scene.updateMatrixWorld(true); scene.traverse((o) => { if (o.isMesh) (o.userData.pmw || (o.userData.pmw = new THREE.Matrix4())).copy(o.matrixWorld); });
     mbK = Rp.cam.mb ?? 0.5;
   }
   tick();
-  for (const sp of puffPool) sp.visible = false; puffUsed = 0; FX.resetFrame();
+  for (const sp of puffPool) sp.visible = false; puffUsed = 0; FX.resetFrame(); K.nature.resetFrame();
   const R = S.frame(f, K), L = R.light, Cm = R.cam;
   applyLight(L); cardTint = L.cardTint || '#ffffff'; FX.envUpdate(L);
   camFrom(Cm); FX.flush(camera);

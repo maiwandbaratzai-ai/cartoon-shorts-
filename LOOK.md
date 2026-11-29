@@ -77,6 +77,27 @@ Our weakest point vs. top channels was not the characters, it was everything aro
   limbs, flat cartoon clothing colours (no fabric noise), soft rim. `K.stick(o, { head: 1.2 })` for an even bigger
   head, `{ outlineW: 0.002 }` for a thicker line, `{ style: 'classic' }` for the old look.
 
+## VERY VERY DETAILED (Maiwand 2026-11-28) — K.nature + the detail meter
+Our recent frames still had bare flat ground, plain blue water, blocky mountains, cone "fire" and empty underwater
+boxes. Never again — use `K.nature` (web/nature3d.js; demo: web/s/naturedemo.js):
+- `K.nature.terrain({ w, d, hills, keep: [[x0,x1,z0,z1]] })` rolling ground with colour variation; returns `h(x,z)`
+  so props, characters and scatter sit ON it. Never a flat green slab.
+- `K.nature.scatter({ x0, x1, z0, z1, h, kinds: { grass: 9000, grass2: 6000, flower: 500, pebble: 800, stone: 80,
+  twig: 200, mushroom: 60, fern: 150, ... }, avoid, clump: true })` — thousands of grass blades, flowers, pebbles,
+  twigs, leaves, shells, hay, lily pads, reeds, cattails, all instanced (cheap). Every outdoor ground gets it.
+- `K.nature.mountains({ radius, count, h, arc })` craggy peaks with rock layers and snow caps; `K.nature.rock()`
+  lumpy mossy boulders; `K.nature.bush()` shrubs (with flowers); `K.set.tree()` trees.
+- `K.nature.water({ w, d, y, waves })` animated glossy water with shallow→deep colour and foam on crests
+  (call `.update(f)` every frame); dress the edges with reeds, lily pads, rocks, a boat or ducks.
+- `K.nature.seabed({ x0, x1, z0, z1, y })` underwater world: sand ripples, mossy rocks, shells, swaying seaweed,
+  a fish school, rising bubbles (`.update(f)`), with `K.light('underwater')`.
+- `K.nature.fire(f, at, { size })` living fire: flickering flames, embers, smoke. Never cones.
+- **Detail meter:** `tools/stills.sh` now prints a DETAIL number per frame (things in view). Every frame 60+,
+  wide shots 200+. For reference: the old dam video's wide shot 86, close shot 32; the town street 155–179; the
+  nature demo 820–920. Below the bar = add set dressing, scatter, props, background life, then re-check.
+- **Watch your own video:** after finish.sh, run `tools/watch.sh <slug>` and look at out/watch_hook.jpg (first
+  3 s) and out/watch_cuts.jpg (one frame per cut) like a viewer would before delivering.
+
 ## Detail density: fill every frame (reference study 2026-11-21 #2, "Why This Town Removed Every Traffic Light")
 Top channels look rich because EVERY frame is packed with small, well-made objects, not because of one fancy model.
 Build sets from the detailed builders in `K.set` (web/set3d.js; see web/s/town.js for a whole street):
