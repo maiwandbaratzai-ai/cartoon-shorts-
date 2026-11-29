@@ -368,9 +368,9 @@ const swapForNd = (on) => {
 // ---------- cinematic light presets (2026-11-21): K.light('golden', { overrides }) -> a light object for frame() ----------
 const LIGHTS = {
   golden: { az: 112, el: 30, sky: '#b4ccee', ground: '#d09a70', hemi: 1.4, sun: '#ffc88e', sunI: 3.3, skyTop: '#4a84d4', skyHor: '#ffd6a6', fog: '#f2c9a2', fogNear: 35, fogFar: 260,
-    exposure: 1.36, bloom: 0.85, bloomThr: 0.72, sat: 1.15, shadowT: '#9aa6d0', highT: '#ffe2bc', tone: 0.3, con: 0.2, vig: 0.3, ink: 0.24, ao: 0.55, shadowExt: 24 },
+    exposure: 1.22, bloom: 0.85, bloomThr: 0.72, sat: 1.08, shadowT: '#8a90d0', highT: '#ffdcb0', tone: 0.4, con: 0.3, vig: 0.3, ink: 0.24, ao: 0.55, shadowExt: 24 },
   day: { az: 160, el: 38, sky: '#bcd8f4', ground: '#b89a78', hemi: 1.05, sun: '#fff0d6', sunI: 3.3, skyTop: '#3f7ad0', skyHor: '#f2e2c8', fog: '#e8e0d4', fogNear: 40, fogFar: 260,
-    exposure: 1.4, bloom: 0.85, bloomThr: 0.75, sat: 1.18, shadowT: '#8aa0d0', highT: '#fff0da', tone: 0.3, con: 0.18, vig: 0.26, ink: 0.26, ao: 0.6, shadowExt: 24 },
+    exposure: 1.28, bloom: 0.85, bloomThr: 0.75, sat: 1.1, shadowT: '#8090d0', highT: '#fff0da', tone: 0.36, con: 0.26, vig: 0.26, ink: 0.26, ao: 0.6, shadowExt: 24 },
   morning: { az: 100, el: 14, sky: '#c8d8f0', ground: '#a8987a', hemi: 1.1, sun: '#ffd8b0', sunI: 3.0, skyTop: '#6a98d8', skyHor: '#ffe0c8', fog: '#f0dcd0', fogNear: 20, fogFar: 180,
     exposure: 1.42, bloom: 1.0, bloomThr: 0.7, sat: 1.12, shadowT: '#8a9ad8', highT: '#ffe6cc', tone: 0.35, con: 0.18, vig: 0.28, ink: 0.24, ao: 0.6, shadowExt: 24 },
   overcast: { az: 150, el: 45, sky: '#b8c4d0', ground: '#8a8a7a', hemi: 1.3, sun: '#eef2f8', sunI: 1.4, skyTop: '#7a8aa0', skyHor: '#d4d8dc', fog: '#bcc4cc', fogNear: 30, fogFar: 180,

@@ -12,6 +12,7 @@ grep "DETAIL" $D/log.txt | awk '{ v=$4; sz=$5; fl=""; for (i=6;i<=NF;i++) fl=fl"
   END { printf "SUMMARY %d frames: %d close-ups (max 1 in 4), %d with a cut character (fix all), %d detail fails\n", n, cu, cut, bad }'
 # CUT = a character crosses the frame edge; EDGE = under the Shorts UI (right 16 % buttons, top 8 %, left 4 %);
 # FEET-CUT = a full/medium character with feet off the bottom. Fix every CUT; fix EDGE unless deliberate.
+python3 $KIT/tools/colorcheck.py $D   # colour/contrast vs the measured reference look
 n=$(ls $D/*.jpg | wc -l); cols=$(( n < 5 ? n : 5 )); rows=$(( (n + 4) / 5 ))
 ffmpeg -v error -y -pattern_type glob -i "$D/f*.jpg" -vf "scale=324:-1,tile=${cols}x${rows}:padding=4" -frames:v 1 $D/sheet.jpg
 echo $D/sheet.jpg

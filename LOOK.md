@@ -103,6 +103,20 @@ All in frames at 30 fps. These are the rules a pro animator keeps; check them pe
   out/watch_beats.jpg: one frame per narration line with the line under it — do the SOUND-OFF test on it (does each
   picture show its line, on time, no spoilers; can you read who and what they feel without sound; is the gag there).
 
+## The measured reference look (2026-11-28, from 20 top cartoon Shorts measured in mromidev/claude-animated-shorts)
+Numbers to hit (tools/colorcheck.py prints them for every still; tools/stills.sh runs it):
+- **Light** (mean luminance) 0.35–0.55 — not washed out; **contrast** (std) 0.21–0.29; **deep darks** (2nd percentile)
+  ≤ 0.11 — every frame has some near-black (shadowed doorways, tree trunks, silhouettes, outlines, night corners);
+  **saturation** 0.38–0.65 — rich but not neon. Our first nature demo failed this (neon flat green, no darks): fix it
+  with darker foreground shapes, shadow under trees, a warm key + blue/purple shadows, and practical light pools.
+- **Light tells the story:** noon → sunset → night-blue for the explanation; warm lamp/window/fire pools that also tint
+  the characters; interiors and night scenes are where this style looks richest.
+- **Transitions are usually camera moves, not hard cuts:** the top channel holds ~80 % of frames and moves in
+  ease-out bursts (fast start, settles in ~8–10 f); it carries you between subjects by following an object (a ball,
+  a stream of water, a coin), a whip pan with motion blur, or a fly-through (window, porthole). Use those for at least
+  half of our shot changes; hard cuts for impacts and punchlines.
+- **Voice pace** 3.5–4.1 words/s with almost no pauses (ours: ~3.6 — good); the video ends on the last word.
+
 ## Comic reaction icons + measuring references (2026-11-28)
 - **K.emote(f, f0, kind, who, { dur, size })** pops a comic icon above a character's head ON the reaction word:
   'bang' (!), 'q' (?), 'qbang' (?!), 'heart', 'zzz', 'bulb' (idea), 'anger' (red vein), 'stars' (dizzy), 'note',

@@ -345,3 +345,11 @@ Taken: comic reaction icons over heads (K.emote, from /stick-figure); a measurin
 voices, ~80 credits per 5 s shot); the other skills make 5–7 s silent 2D clips, charts, maps or whiteboard/
 motion-graphics explainers — a different, simpler format than our narrated 3D story Shorts.
 
+### Second batch of links (2026-11-28 night)
+awesome-claude-video-skills (already studied), GitHub topics explainer-video and ai-video (lists of motion-graphics
+and AI-generator tools — nothing for our 3D story style), iart-ai/data-animation-skills (charts/infographics/slides
+— not our format), mromidev/claude-animated-shorts (the earlier version of the cartoon-3d-short skill, with a style
+bible measured on 20 top cartoon Shorts). Taken: the measured colour numbers (tools/colorcheck.py in stills.sh),
+"transitions are mostly camera moves" and "light tells the story" (LOOK.md "The measured reference look"); slightly
+calmer golden/day presets (lower exposure and saturation, more contrast) and less neon grass.
+

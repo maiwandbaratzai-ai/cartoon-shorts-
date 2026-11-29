@@ -20,7 +20,7 @@ export function initNature(K) {
    *  Rolling ground with colour variation (lighter/darker grass, dirt patches). Returns { mesh, h(x,z) } — use h() to put things ON it. */
   N.terrain = (o = {}) => {
     const w = o.w ?? 120, d = o.d ?? 120, seg = o.seg ?? 160, H = o.hills ?? 2.2, sc = o.scale ?? 0.045, s = o.seed ?? 1, y0 = o.y ?? 0;
-    const cols = (o.colors || ['#6fae45', '#5a9a3a', '#8a7a4a']).map(C), keep = o.keep || [];
+    const cols = (o.colors || ['#5f9440', '#4c8034', '#7a6a44']).map(C), keep = o.keep || [];
     const flatW = (x, z) => { let m = 1; for (const [a, b, c, e] of keep) { const dx = Math.max(a - x, 0, x - b), dz = Math.max(c - z, 0, z - e); m = Math.min(m, Math.min(1, Math.hypot(dx, dz) / 6)); } return m; };
     const h = (x, z) => y0 + H * flatW(x, z) * (fbm(x * sc, z * sc, s) - 0.35) * 2;
     const g = new THREE.PlaneGeometry(w, d, seg, seg); g.rotateX(-Math.PI / 2); g.translate(o.x ?? 0, 0, o.z ?? 0);
@@ -67,8 +67,8 @@ export function initNature(K) {
   const blade = (() => { const g = new THREE.BufferGeometry(); const v = []; for (let i = 0; i < 5; i++) { const a = i * 1.26, r = 0.05; v.push(-0.012 + Math.cos(a) * r * 0.3, 0, Math.sin(a) * r * 0.3, 0.012 + Math.cos(a) * r * 0.3, 0, Math.sin(a) * r * 0.3, Math.cos(a) * r, 0.22 + 0.06 * (i % 2), Math.sin(a) * r); }
     g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); g.computeVertexNormals(); return g; })();
   const KINDS = {
-    grass: () => [blade, new THREE.MeshStandardMaterial({ color: '#5aa43a', roughness: 0.8, side: THREE.DoubleSide })],
-    grass2: () => [blade, new THREE.MeshStandardMaterial({ color: '#7ab84a', roughness: 0.8, side: THREE.DoubleSide })],
+    grass: () => [blade, new THREE.MeshStandardMaterial({ color: '#4f8a34', roughness: 0.8, side: THREE.DoubleSide })],
+    grass2: () => [blade, new THREE.MeshStandardMaterial({ color: '#6f9a42', roughness: 0.8, side: THREE.DoubleSide })],
     dry: () => [blade, new THREE.MeshStandardMaterial({ color: '#c8a85a', roughness: 0.8, side: THREE.DoubleSide })],
     flower: () => [new THREE.SphereGeometry(0.045, 8, 6).translate(0, 0.18, 0), new THREE.MeshStandardMaterial({ color: '#f2c12e', roughness: 0.5 })],
     flowerR: () => [new THREE.SphereGeometry(0.045, 8, 6).translate(0, 0.16, 0), new THREE.MeshStandardMaterial({ color: '#e0482a', roughness: 0.5 })],
