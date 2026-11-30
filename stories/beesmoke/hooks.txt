@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Ferdinand bet a cheese wheel he could rob a beehive in socks. — O3 S2 V3 = 8/9
+Forty thousand bees chased Ferdinand into the duck pond, again. — O2 S2 V3 = 7/9
+Ferdinand dressed as a sunflower to steal honey. Two hundred bees moved in. — O2 S1 V3 = 6/9 (13 words)
+A man in a suit of armor clanked into a pond, full of bees. — O2 S2 V2 = 6/9
+Tiny Lulu walks into forty thousand bees with a puff of smoke. — O3 S2 V2 = 7/9
+Ferdinand lost a whole wheel of cheese to a puff of smoke. — O3 S1 V1 = 5/9
+The bees went inside his armor. — O2 S2 V2 = 6/9
+A bear watched three men fail to rob one beehive. — O2 S1 V2 = 5/9
+Ferdinand tiptoed toward forty thousand bees in his socks. — O2 S2 V3 = 7/9
+Why does a beekeeper's hive calm down when she lights a fire? — O3 S1 V1 = 5/9

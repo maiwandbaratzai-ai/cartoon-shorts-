@@ -1,0 +1,14 @@
+L0 visual: a grown man tiptoeing toward a beehive in his socks, betting a whole cheese wheel
+L1 deadpan: forty thousand bees, and they hated visitors
+L2 character: "Smoke is for sausages!" — Ferdinand's catchphrase; Lulu just smiles
+L3 character: Bruno the bear only wants one spoonful of honey
+L4 specific: the socks lasted four seconds; the bees chase him into the duck pond
+L5 misdirection: dressed as a giant sunflower — two hundred bees "moved in"
+L6 escalation: a suit of armor, and the bees got inside it
+L7 comparison: he clanked into the pond like a dropped saucepan
+L8 failed-fix: Bruno tries too; up a tree, still no spoonful
+L10 visual: one puff of smoke and every bee dives headfirst into the honey
+L11 explanation: smoke smells like a forest fire; the bees think they have to move house
+L12 comparison: they pack a lunch and stuff themselves, too full to sting
+L13 callback: "Smoke is for sausages," he gargled, from the pond
+L14 callback: Bruno gets his spoonful, then borrows the smoker

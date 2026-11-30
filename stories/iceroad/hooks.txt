@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Junie drove over the frozen lake so slowly, a duck overtook her. — O3 S1 V3 = 7/9
+Junie hauled forty tons of presents across the ice at duck speed. — O2 S2 V2 = 6/9
+The ice behind Tony's truck started to breathe. — O3 S2 V2 = 7/9 (saved for line 5)
+Junie crossed twelve miles of ice slower than a jogging grandma. — O3 S1 V2 = 6/9
+A frozen lake swallowed the fastest truck in town. — O2 S3 V1 = 6/9
+Everyone honked at Junie. She drove even slower. — O3 S1 V2 = 6/9
+A cup of cocoa sat on the ice and refused to ripple. — O2 S0 V2 = 4/9
+Junie was the slowest trucker on the lake, on purpose. — O3 S1 V1 = 5/9
+Forty tons of Christmas presents crawled across the ice at four miles an hour. — O2 S2 V2 = 6/9 (13 words)
+A whole lake burst like a fountain behind Turbo Tony. — O2 S3 V2 = 7/9 (spends the payoff)
