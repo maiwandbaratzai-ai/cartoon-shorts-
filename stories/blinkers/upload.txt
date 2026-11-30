@@ -1,0 +1,15 @@
+Platform: TikTok
+Type: story
+Title: The Horse That Saw Too Much
+Description: The complaints window "fixed" Duchess the horse twice — and sent a wedding carriage, a bride and a five-tier cake galloping through the flower market. #horse #howthingswork #funny #animation
+Hashtags: #horse #howthingswork #funny #animation
+Pinned comment: Would YOU trust Nigel to fix anything? 🐴🎂
+TikTok caption question: Which "fix" was worse — no blinkers or the mirror?
+Hook: A wedding carriage galloped through the flower market with nobody steering.
+Topic score: 8/9
+Hook score: 9/9
+Script score: 25/30
+Jokes: 14
+Engine: The Complaint Desk
+Detail: min 890 / wide 960
+Guidelines: pass

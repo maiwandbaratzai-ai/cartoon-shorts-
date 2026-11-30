@@ -1,0 +1,14 @@
+L0 visual: a runaway wedding carriage galloping through a flower market, cake on board, nobody steering
+L1 rule-of-three: five tiers of cake, one bride, and the mayor chasing it in his slippers
+L3 character: complaint one — "Your poor horse can't see the sights!"
+L4 character: Duchess only wants one sugar cube
+L5 failed-fix: Nigel snips off the blinkers — "Fixed it!" — she looks left, right, then behind her
+L6 comparison: she launches like a champagne cork
+L8 failed-fix: a big rear-view mirror "so she can see trouble coming" — "Fixed it!"
+L9 rule-of-three: she sees a pigeon, a tuba player, and herself
+L10 escalation: tulips, roses and one florist fly past the bride
+L13 explanation: a horse's eyes sit on the sides of its head; it sees almost all the way around
+L14 deadpan: anything behind might be a wolf; it runs first and thinks later
+L16 misdirection: the carriage stopped at the fountain; the cake didn't
+L17 callback: Nigel sews the blinkers back — "Fixed it." (third time, now true)
+L18 callback: Duchess gets her sugar — the whole top tier, on her head

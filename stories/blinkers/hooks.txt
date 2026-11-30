@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* A wedding carriage galloped through the flower market with nobody steering. — O3 S3 V3 = 9/9
+Duchess the horse ran off with a five-tier wedding cake. — O2 S2 V2 = 6/9
+Nigel snipped off two tiny leather flaps. The wedding was ruined. — O3 S2 V1 = 6/9
+A horse saw a red balloon and launched like a champagne cork. — O2 S1 V3 = 6/9
+The mayor chased his daughter's wedding cake in his slippers. — O2 S2 V2 = 6/9
+One mirror turned a calm horse into a rocket. — O3 S1 V1 = 5/9
+A horse looked behind her once and destroyed a flower market. — O3 S2 V1 = 6/9
+The complaints window fixed everything. That was the problem. — O3 S1 V0 = 4/9
+Tulips, roses and one florist flew past a bride. — O2 S1 V3 = 6/9
+Why did a horse with a mirror crash a wedding? — O3 S2 V1 = 6/9

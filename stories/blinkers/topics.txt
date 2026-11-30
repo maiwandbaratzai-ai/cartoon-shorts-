@@ -1,0 +1,11 @@
+# Topic lab 2026-11-30 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 5 The Complaint Desk tonight (64 s TikTok)
+* Why carriage horses wear blinkers (eyes on the sides of the head see almost all the way around; anything moving behind could be a predator, so a horse runs first and thinks later; blinkers show only the road ahead) — S2 $3 X3 = 8/9
+Why horses sleep standing up (locking legs, ready to flee) — S3 $1 X1 = 5/9
+Why cows lie down before rain (myth) — S1 $0 X1 = 2/9
+Why racehorses wear earmuffs (crowd noise) — S2 $2 X2 = 6/9
+Why sheepdogs crouch low (predator stance) — S2 $1 X1 = 4/9
+Why zebras have stripes (flies can't land) — S3 $1 X2 = 6/9
+Why goats climb dams (salt) — S3 $1 X2 = 6/9
+Why horses get shoes (hoof wear on roads) — S1 $2 X1 = 4/9
+Why donkeys guard sheep (they hate foxes) — S3 $2 X2 = 7/9
+Why owls turn their heads so far (eyes can't move) — S2 $1 X1 = 4/9
