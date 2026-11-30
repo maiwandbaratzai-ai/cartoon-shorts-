@@ -71,6 +71,16 @@ function buildItems(K, hand) {
     const hd = new THREE.Mesh(new THREE.BoxGeometry(0.035, 0.08, 0.025), K.mat('wood', '#8a5a34')); hd.position.y = 0.0; m.add(hd); add('file', m); }   // metal file
   { const m = grp(); const h = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.9, 8), M('#c8c8cc', { roughness: 0.3 })); h.position.y = 0.3; m.add(h);
     const hd = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.05, 0.04), M('#4a4c54', { roughness: 0.3 })); hd.position.set(0.03, 0.75, 0); m.add(hd); add('club', m); }   // golf club
+  { const m = grp(); const h = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.02, 1.7, 8), M('#6a4428', { roughness: 0.4 })); h.position.y = 0.75; m.add(h);   // fishing rod (2026-11-30)
+    const gr = new THREE.Mesh(new THREE.CylinderGeometry(0.024, 0.024, 0.22, 10), M('#2a2420')); gr.position.y = 0.05; m.add(gr);
+    const rl = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.04, 16), M('#c8ccd2', { roughness: 0.25 })); rl.rotation.z = Math.PI / 2; rl.position.set(0.04, 0.16, 0); m.add(rl);
+    for (let k = 0; k < 4; k++) { const ri = new THREE.Mesh(new THREE.TorusGeometry(0.014, 0.003, 6, 10), M('#c8ccd2')); ri.position.set(0.012, 0.4 + k * 0.33, 0); m.add(ri); }
+    add('rod', m); }
+  { const m = grp(); const b = new THREE.Mesh(new THREE.BoxGeometry(0.17, 0.08, 0.004), M('#f2c230')); b.position.set(0, 0.06, 0.02); m.add(b);   // fair ticket (2026-11-30)
+    const s = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.012, 0.005), M('#c0392b')); s.position.set(0, 0.06, 0.023); m.add(s); add('ticket', m); }
+  { const m = grp(); const b = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.04, 16), M('#7a2e34', { roughness: 0.4 })); b.position.y = 0.0; m.add(b);   // ink stamp (2026-11-30)
+    const h = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 10), K.mat('wood', '#8a5a34')); h.position.y = 0.09; m.add(h);
+    const st = new THREE.Mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.06, 8), K.mat('wood', '#8a5a34')); st.position.y = 0.04; m.add(st); add('stamp', m); }
   return g;
 }
 
@@ -200,7 +210,7 @@ export function stick(K, o, opts = {}) {
   }
   const w = new THREE.Vector3();
   const api = {
-    root, head, body,
+    root, head, body, hands: { L: arm.L.hand, R: arm.R.hand },
     /** A = T.act(...) result; pos = { x, y, z, yaw (radians; 0 faces +z), seat (sit height) } */
     set(A, pos = {}) {
       const P = A.opts, mode = P.mode || 'stand', ph = (P.phase || 0) * Math.PI * 2;

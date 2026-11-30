@@ -1,0 +1,11 @@
+L0 visual: a monkey shoving one fair ticket back out through the fence bars, over and over, to a queue of strangers
+L1 deadpan: each trip earned Rocco a nickel; the fair got nothing
+L3 rule-of-three: a gold watch, a top hat, and a fudge statue of himself
+L4 character: Banjo the monkey runs the scam all night and only wants one Ferris wheel ride
+L5 visual: Aunt Gilda casting the ticket over the fence with a fishing rod, like she's fishing for trout
+L6 comparison: forty people per Ferris wheel seat; it groans like a tired giant
+L7 deadpan: "one ticket sold, nine hundred inside" — "Round and round," said Rocco
+L9 misdirection: a new guard with an ink pad (we expect him to check tickets harder)
+L11 explanation: she just points — every paying hand inside glows; a ticket can travel, a hand can't
+L12 failed-fix: Rocco stepped outside to count his nickels and now has no stamp: locked out of his own scam
+L14 callback: Banjo finally gets his ride — round and round, nine hundred times

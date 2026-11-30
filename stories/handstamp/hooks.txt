@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Rocco's monkey passed one fair ticket through the fence, nine hundred times. — O3 S2 V3 = 8/9
+Nine hundred people got into the fair on one ticket. — O3 S2 V1 = 6/9
+Every night, a monkey ran one ticket back out of the fair. — O3 S2 V2 = 7/9
+Rocco paid for one ticket and bought a fudge statue of himself. — O3 S1 V2 = 6/9
+Aunt Gilda fished a fair ticket over the fence with a rod. — O2 S1 V3 = 6/9
+Forty people squeezed into one Ferris wheel seat. Nobody had paid. — O2 S3 V2 = 7/9
+The fair sold one ticket. The Ferris wheel groaned under nine hundred. — O2 S3 V1 = 6/9
+A monkey made Rocco rich with one yellow ticket. — O3 S1 V1 = 5/9
+Rocco got rich every night without ever buying a second ticket. — O2 S2 V0 = 4/9
+One old lady ended a ticket scam without saying a word. — O3 S1 V0 = 4/9

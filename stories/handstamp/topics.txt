@@ -1,0 +1,11 @@
+# Topic lab 2026-11-30 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 11 The Loophole tonight
+* Why fairs stamp your hand at the gate (a ticket can be passed back out through the fence and used again by someone else; a stamp on the paying person's own hand can't be handed over, and the glowing ink proves who really paid) — S2 $3 X3 = 8/9
+Why theatre ushers tear your ticket in half (stubs are counted, so the door can't resell them) — S2 $2 X1 = 5/9
+Why shopping carts ask for a coin (carts kept vanishing) — S2 $2 X2 = 6/9
+Why taxis have meters (drivers made up prices) — S2 $2 X2 = 6/9
+Why mail gets a postmark (stamps were peeled off and reused) — S2 $2 X1 = 5/9
+Why shop scales face the customer (thumb on the scale) — S2 $2 X1 = 5/9
+Why bus fare boxes can't be opened by the driver — S1 $2 X1 = 4/9
+Why hotel keys hang on giant heavy fobs (guests walked off with them) — S2 $1 X1 = 4/9
+Why museum tickets have a sticker you wear — S1 $1 X1 = 3/9
+Why concert wristbands can't slide off — S2 $2 X1 = 5/9
