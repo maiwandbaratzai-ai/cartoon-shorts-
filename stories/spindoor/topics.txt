@@ -1,0 +1,11 @@
+# Topic lab 2026-11-30 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 2 Remove It and See tonight
+* Why skyscrapers have spinning doors (in winter a tall warm building is a giant chimney: warm air rushes up the shafts and sucks cold air in at the bottom; ordinary doors get pulled shut or let a gale through; a revolving door is never open all the way) — S3 $2 X3 = 8/9
+Why elevators have a counterweight — S2 $2 X1 = 5/9
+Why tall buildings have sprinklers on every floor — S1 $3 X1 = 5/9 (fire, avoid)
+Why skyscraper windows don't open — S2 $2 X2 = 6/9
+Why escalators have brushes on the sides — S2 $2 X1 = 5/9
+Why lifts have mirrors (waiting feels shorter) — S2 $0 X1 = 3/9
+Why airplane toilets lock from outside — S1 $1 X1 = 3/9
+Why stadium roofs have holes — S2 $1 X2 = 5/9
+Why hotel corridors have fire doors that close themselves — S2 $3 X1 = 6/9 (fire, avoid)
+Why big stores blow hot air over the door — S2 $1 X1 = 4/9

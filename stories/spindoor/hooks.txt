@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Mr. Vance removed one spinning door, and his lobby got a hurricane. — O3 S2 V3 = 8/9
+A wig flew across Vance Tower's lobby, followed by a Christmas tree. — O2 S1 V3 = 6/9
+Doorman Ray pulled on a door until his feet left the ground. — O3 S1 V3 = 7/9
+Mr. Vance's new doors would not open, then would not close. — O3 S1 V1 = 5/9
+The elevators in Vance Tower started whistling. — O3 S1 V1 = 5/9
+One missing door turned a sixty-floor tower into a wind tunnel. — O2 S2 V2 = 6/9
+A pigeon wanted inside. The building blew her back out. — O2 S1 V2 = 5/9
+Mr. Vance slid down his own hallway on his own memos. — O2 S1 V3 = 6/9
+The fanciest lobby in town became a hurricane in four seconds. — O2 S2 V2 = 6/9
+Why did the whole tower breathe when the door opened? — O3 S1 V1 = 5/9

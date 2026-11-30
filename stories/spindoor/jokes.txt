@@ -1,0 +1,13 @@
+L0 visual: a fancy skyscraper lobby with a hurricane blowing through it
+L2 character: "Doors open. They don't spin!" — Vance's catchphrase as he bolts in two shiny doors
+L3 character: Coco the pigeon only wants inside, where it's warm
+L4 visual: Doorman Ray pulls on the door until his feet leave the ground, like a flag
+L5 comparison: wind roars through the lobby like a freight train
+L6 rule-of-three: papers flew, a wig flew, the Christmas tree walked off on its own
+L7 deadpan: "Doors open!" yells Vance, sliding down the hall on his own memos
+L8 misdirection: then the elevators start whistling (the building is breathing)
+L10 explanation: in winter a tall warm building is a giant chimney
+L11 comparison: it sucks cold air in at the bottom like a straw
+L12 explanation: a spinning door is never open all the way; the wind has nowhere to rush
+L13 callback: "Doors open. They also spin," he mumbles, bolting it back
+L14 callback: Coco finally gets inside — and rides it straight onto Vance's head
