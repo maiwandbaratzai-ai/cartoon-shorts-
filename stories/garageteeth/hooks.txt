@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Duke left Grand Garage backwards every night, waving at the ticket booth. — O3 S2 V3 = 8/9
+Duke parked for free for forty nights in a row. — O2 S2 V0 = 4/9
+Sixty cars drove out of one garage backwards, honking. — O3 S1 V3 = 7/9
+A bulldog in a tuxedo rode out of the garage backwards. — O2 S1 V3 = 6/9
+Duke never paid for parking, and bought a hot tub with it. — O2 S2 V1 = 5/9
+The parking booth man watched Duke reverse past him forty times. — O3 S1 V2 = 6/9
+Four tires popped at once, and the garage owner kept knitting. — O2 S2 V3 = 7/9
+Duke's car went in forwards and came out backwards, every night. — O3 S1 V2 = 6/9
+One yellow strip ended Duke's free parking forever. — O2 S2 V1 = 5/9
+Cousin Sal sold free parking in a garage that wasn't his. — O2 S2 V1 = 5/9
