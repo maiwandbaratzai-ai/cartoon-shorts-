@@ -1,0 +1,17 @@
+L0 visual: a race driver grating the tread off his tires with a kitchen cheese grater, rubber curls flying
+L1 specific: first prize is a solid-gold steering wheel
+L2 character: Truffle the team pig only wants a mud bath
+L3 comparison: polishing the tires like bowling balls; catchphrase "Smooth is fast!"
+L4 comparison: he corners like a cat on carpet (the upgrade works at first)
+L5 character: wins by six seconds and kisses his own tires
+L6 rule-of-three: his spare tires, his bicycle, and his grandma's shopping cart
+L7 comparison: clouds roll in like a bad mood
+L8 deadpan: Vince taps the brakes. Nothing happens.
+L9 comparison: the car surfs on a sheet of water like a hockey puck
+L10 escalation: steers left, goes straight, through the pit lane, through a car wash
+L11 comparison: skips across the parking lot like a stone
+L13 explanation: every groove is a tiny drain squeezing the water out sideways
+L14 comparison: no grooves and the tire floats like a surfboard
+L15 misdirection: old Maud putters past in her grooved minivan and wins the gold wheel
+L16 callback: "Smooth is fast!" he gurgles, sinking into the mud pond
+L17 callback: Truffle belly-flops in — finally, his mud bath

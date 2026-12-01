@@ -1,0 +1,11 @@
+# Topic lab 2026-12-01 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 1 The Upgrade tonight
+* Why car tires have deep grooves (each groove is a drain that squeezes rain out from under the tire; a smooth tire grips better on dry roads but rides up on a film of water in the rain — no steering, no brakes) — S3 $3 X3 = 9/9
+Why race cars have a fin on top — S1 $2 X2 = 5/9
+Why trucks have mud flaps — S1 $2 X1 = 4/9
+Why bicycles have spokes, not solid wheels — S2 $1 X1 = 4/9
+Why roads are rough instead of glass-smooth — S2 $2 X2 = 6/9
+Why windshields are curved — S1 $2 X1 = 4/9
+Why cars have crumple zones that crush on purpose — S3 $3 X2 = 8/9 (crashes with people — skip)
+Why train brakes squeal with sand — S1 $2 X2 = 5/9 (done before)
+Why snow tires have tiny slits — S2 $2 X2 = 6/9
+Why race tracks tilt in the corners — S2 $2 X2 = 6/9

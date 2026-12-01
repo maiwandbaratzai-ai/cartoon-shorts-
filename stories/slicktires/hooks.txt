@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Vince Velvet shaved every groove off his tires with a cheese grater. — O3 S2 V3 = 8/9
+A race car surfed through a car wash at a hundred miles an hour. — O2 S3 V3 = 8/9
+Vince polished his tires until they shone like bowling balls. — O3 S1 V2 = 6/9
+The fastest car in the race couldn't stop in the rain. — O2 S3 V1 = 6/9
+An old minivan beat a race car for a gold steering wheel. — O3 S2 V1 = 6/9
+A pig watched his driver grate the tires off a race car. — O3 S1 V3 = 7/9
+Vince won by six seconds, then ended the race in a mud pond. — O2 S2 V2 = 6/9
+Vince shaved his tires, his bicycle and his grandma's shopping cart. — O3 S1 V2 = 6/9
+The race car skipped across the parking lot like a stone. — O2 S2 V3 = 7/9
+"Smooth is fast!" said the man in the pond. — O2 S1 V1 = 4/9
