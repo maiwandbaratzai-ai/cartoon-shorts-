@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Waffles the bear wore a fake mustache to rob one trash can. — O3 S2 V3 = 8/9
+A bear, a raccoon and a squirrel tried to rob one trash can. — O3 S1 V2 = 6/9
+Every night, a bear leaves the campground wearing the trash can. — O2 S2 V3 = 7/9
+Three robbers skipped across a lake like stones, chasing pancakes. — O2 S1 V3 = 6/9
+A bear shook a trash can like a maraca. It didn't open. — O2 S1 V3 = 6/9
+Twelve cold pancakes started the worst heist in the forest. — O3 S1 V1 = 5/9
+A ranger opened what a bear couldn't, with one finger. — O2 S1 V1 = 4/9
+Waffles the bear planned a robbery on a napkin. — O2 S1 V2 = 5/9
+The campers ran in their pajamas. The bear wanted the bin. — O2 S2 V2 = 6/9
+A raccoon beat a bear at its own heist. — O2 S1 V1 = 4/9

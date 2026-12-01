@@ -1,0 +1,120 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,11,4,2,43,173,520,1
+Style: Key,Poppins,168,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,14,5,2,43,173,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WAFFLES
+Dialogue: 0,0:00:00.46,0:00:00.87,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE BEAR
+Dialogue: 0,0:00:00.87,0:00:01.63,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WORE A FAKE
+Dialogue: 0,0:00:01.63,0:00:02.02,Key,,0,0,0,,{\fs133}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MUSTACHE
+Dialogue: 0,0:00:02.02,0:00:02.53,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TO ROB ONE
+Dialogue: 0,0:00:02.53,0:00:02.88,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TRASH
+Dialogue: 0,0:00:02.88,0:00:03.31,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CAN.
+Dialogue: 0,0:00:03.31,0:00:03.79,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}INSIDE SAT
+Dialogue: 0,0:00:03.79,0:00:04.16,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TWELVE
+Dialogue: 0,0:00:04.16,0:00:04.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}COLD
+Dialogue: 0,0:00:04.46,0:00:04.85,Key,,0,0,0,,{\fs130}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PANCAKES.
+Dialogue: 0,0:00:04.85,0:00:05.65,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE CAMPERS
+Dialogue: 0,0:00:05.65,0:00:06.17,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HAD FLED
+Dialogue: 0,0:00:06.17,0:00:06.58,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN THEIR
+Dialogue: 0,0:00:06.58,0:00:07.19,Key,,0,0,0,,{\fs143}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PAJAMAS.
+Dialogue: 0,0:00:07.19,0:00:07.44,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ROCKY
+Dialogue: 0,0:00:07.44,0:00:07.95,Cap,,0,0,0,,{\fs115}{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE RACCOON
+Dialogue: 0,0:00:07.95,0:00:08.16,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DREW
+Dialogue: 0,0:00:08.16,0:00:08.55,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE PLAN
+Dialogue: 0,0:00:08.55,0:00:08.79,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ON A
+Dialogue: 0,0:00:08.79,0:00:09.41,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}NAPKIN.
+Dialogue: 0,0:00:09.41,0:00:09.86,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"PIECE OF
+Dialogue: 0,0:00:09.86,0:00:10.03,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PIE,"
+Dialogue: 0,0:00:10.03,0:00:10.65,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HE SAID.
+Dialogue: 0,0:00:10.69,0:00:11.13,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}STEP ONE:
+Dialogue: 0,0:00:11.13,0:00:11.45,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WAFFLES
+Dialogue: 0,0:00:11.45,0:00:11.76,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}BITES
+Dialogue: 0,0:00:11.76,0:00:12.11,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE LID.
+Dialogue: 0,0:00:12.11,0:00:12.66,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HIS TEETH
+Dialogue: 0,0:00:12.66,0:00:13.12,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BOUNCE OFF,
+Dialogue: 0,0:00:13.12,0:00:13.51,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LIKE A
+Dialogue: 0,0:00:13.51,0:00:14.13,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SPRING.
+Dialogue: 0,0:00:14.19,0:00:14.67,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}STEP TWO:
+Dialogue: 0,0:00:14.67,0:00:15.25,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO HE SHAKES
+Dialogue: 0,0:00:15.25,0:00:15.82,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE CAN LIKE
+Dialogue: 0,0:00:15.82,0:00:15.92,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A
+Dialogue: 0,0:00:15.92,0:00:16.29,Key,,0,0,0,,{\fs154}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MARACA.
+Dialogue: 0,0:00:16.29,0:00:16.97,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IT'S BOLTED
+Dialogue: 0,0:00:16.97,0:00:17.21,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TO A
+Dialogue: 0,0:00:17.21,0:00:17.80,Key,,0,0,0,,{\fs154}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}BOULDER.
+Dialogue: 0,0:00:17.80,0:00:18.36,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}STEP THREE:
+Dialogue: 0,0:00:18.36,0:00:18.77,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE WHOLE
+Dialogue: 0,0:00:18.77,0:00:19.22,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CREW PULLS
+Dialogue: 0,0:00:19.22,0:00:19.56,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A
+Dialogue: 0,0:00:19.56,0:00:19.77,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}ROPE.
+Dialogue: 0,0:00:19.77,0:00:19.97,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BEAR,
+Dialogue: 0,0:00:19.97,0:00:20.29,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}RACCOON,
+Dialogue: 0,0:00:20.29,0:00:20.67,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ONE TINY
+Dialogue: 0,0:00:20.67,0:00:21.35,Key,,0,0,0,,{\fs149}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SQUIRREL.
+Dialogue: 0,0:00:21.35,0:00:21.68,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BUT THE
+Dialogue: 0,0:00:21.68,0:00:21.88,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}ROPE
+Dialogue: 0,0:00:21.88,0:00:22.12,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SNAPS.
+Dialogue: 0,0:00:22.12,0:00:22.65,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ALL THREE
+Dialogue: 0,0:00:22.65,0:00:23.13,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SKIP ACROSS
+Dialogue: 0,0:00:23.13,0:00:23.77,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE LAKE LIKE
+Dialogue: 0,0:00:23.77,0:00:24.31,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}STONES.
+Dialogue: 0,0:00:24.34,0:00:24.74,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"PIECE OF
+Dialogue: 0,0:00:24.74,0:00:24.93,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PIE,"
+Dialogue: 0,0:00:24.93,0:00:25.19,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ROCKY
+Dialogue: 0,0:00:25.19,0:00:25.54,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GURGLES
+Dialogue: 0,0:00:25.54,0:00:25.77,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FROM
+Dialogue: 0,0:00:25.77,0:00:26.47,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE WATER.
+Dialogue: 0,0:00:26.47,0:00:26.69,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN
+Dialogue: 0,0:00:26.69,0:00:27.11,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SOMETHING
+Dialogue: 0,0:00:27.11,0:00:27.38,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WEIRD
+Dialogue: 0,0:00:27.38,0:00:27.89,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HAPPENS.
+Dialogue: 0,0:00:27.89,0:00:28.19,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}RANGER
+Dialogue: 0,0:00:28.19,0:00:28.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DORIS
+Dialogue: 0,0:00:28.46,0:00:28.94,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}STROLLS UP
+Dialogue: 0,0:00:28.94,0:00:29.59,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AND OPENS IT
+Dialogue: 0,0:00:29.59,0:00:29.99,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WITH ONE
+Dialogue: 0,0:00:29.99,0:00:30.63,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FINGER.
+Dialogue: 0,0:00:30.63,0:00:30.82,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HOW?
+Dialogue: 0,0:00:30.82,0:00:31.33,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE HANDLE
+Dialogue: 0,0:00:31.33,0:00:31.93,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HIDES INSIDE
+Dialogue: 0,0:00:31.93,0:00:32.03,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A
+Dialogue: 0,0:00:32.03,0:00:32.27,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SLOT,
+Dialogue: 0,0:00:32.27,0:00:32.54,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ONE
+Dialogue: 0,0:00:32.54,0:00:32.92,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FINGER
+Dialogue: 0,0:00:32.92,0:00:33.42,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WIDE.
+Dialogue: 0,0:00:33.49,0:00:34.04,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A BEAR'S PAW
+Dialogue: 0,0:00:34.04,0:00:34.26,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IS A
+Dialogue: 0,0:00:34.26,0:00:34.54,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FRYING
+Dialogue: 0,0:00:34.54,0:00:34.70,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PAN.
+Dialogue: 0,0:00:34.70,0:00:35.20,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE LOCK
+Dialogue: 0,0:00:35.20,0:00:35.70,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WANTS A
+Dialogue: 0,0:00:35.70,0:00:36.13,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}KEY.
+Dialogue: 0,0:00:36.35,0:00:36.76,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO WAFFLES
+Dialogue: 0,0:00:36.76,0:00:36.98,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LOOKS
+Dialogue: 0,0:00:36.98,0:00:37.47,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AT HIS PAW.
+Dialogue: 0,0:00:37.47,0:00:37.88,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN HE
+Dialogue: 0,0:00:37.88,0:00:38.10,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LOOKS
+Dialogue: 0,0:00:38.10,0:00:38.80,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AT ROCKY.
+Dialogue: 0,0:00:38.82,0:00:39.07,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ROCKY
+Dialogue: 0,0:00:39.07,0:00:39.40,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WIGGLES
+Dialogue: 0,0:00:39.40,0:00:39.62,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FIVE
+Dialogue: 0,0:00:39.62,0:00:40.24,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TINY FINGERS.
+Dialogue: 0,0:00:40.24,0:00:40.97,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CLICK.
+Dialogue: 0,0:00:40.97,0:00:41.51,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ROCKY EATS
+Dialogue: 0,0:00:41.51,0:00:41.71,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ALL
+Dialogue: 0,0:00:41.71,0:00:42.11,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TWELVE
+Dialogue: 0,0:00:42.11,0:00:42.54,Key,,0,0,0,,{\fs130}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PANCAKES.
+Dialogue: 0,0:00:42.54,0:00:43.18,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"PIECE OF
+Dialogue: 0,0:00:43.18,0:00:43.55,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PIE."
+Dialogue: 0,0:00:43.55,0:00:43.88,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WAFFLES
+Dialogue: 0,0:00:43.88,0:00:44.20,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GETS THE
+Dialogue: 0,0:00:44.20,0:00:44.80,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}NAPKIN.
