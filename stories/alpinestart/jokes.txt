@@ -1,0 +1,13 @@
+L0 visual: a famous explorer in a pith helmet zooming down a mountain on a silver tea tray, teacup still in hand
+L1 escalation: the snow bridge vanished with his piano on it
+L2 character: woken at 2 a.m., his reply is "Mountains don't have alarm clocks"
+L4 character: Pudding the goat only wants Barnaby's croissant
+L5 comparison: snow as hard as a sidewalk
+L6 rule-of-three: eggs, a bubble bath, and a nap
+L7 escalation: his boots sink to the knee, then to the hip
+L8 comparison: the mountain turns into mashed potatoes; rocks the size of fridges
+L9 explanation: the cold glues a mountain together at night, the sun unglues it by lunch
+L10 callback: he repeats "Mountains don't have alarm clocks" while stepping onto the bridge (dramatic irony)
+L11 comparison: the bridge folds like wet cardboard
+L12 callback: Pip waves from the top; Pudding finally gets the croissant
+L13 callback: he sits down on his tea tray — the loop back to the slide

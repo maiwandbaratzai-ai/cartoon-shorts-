@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Sir Barnaby slid down a whole mountain on a tea tray. — O3 S2 V3 = 8/9
+Sir Barnaby started his climb at noon, after a bubble bath. — O2 S1 V1 = 4/9
+A snow bridge swallowed Sir Barnaby's piano at lunchtime. — O3 S2 V2 = 7/9
+The intern climbed the mountain in the dark and won. — O2 S1 V1 = 4/9
+Rocks the size of fridges chased a man in a top hat. — O3 S3 V2 = 8/9
+A goat ate Sir Barnaby's croissant on top of the mountain. — O2 S1 V2 = 5/9
+Sir Barnaby's boots sank to the hip in a sunny meadow of snow. — O2 S2 V2 = 6/9
+The famous climber's alarm clock was thrown off a mountain. — O2 S1 V2 = 5/9
+Pip woke her boss at 2 a.m. He fired the alarm clock. — O2 S1 V1 = 4/9
+At noon, the whole mountain turned into mashed potatoes. — O3 S2 V2 = 7/9

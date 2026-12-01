@@ -1,0 +1,11 @@
+# Topic lab 2026-12-01 (S = surprise, $ = stakes, X = spectacle, 0-3 each) — engine 7 The Overconfident Expert tonight
+* Why mountain climbers start in the middle of the night (the night cold freezes snow bridges and glues loose rocks in place; the afternoon sun softens the snow to mush, collapses snow bridges and lets rocks fall) — S3 $3 X3 = 9/9
+Why climbers rope themselves together — S1 $3 X2 = 6/9
+Why ski slopes are groomed at night — S2 $1 X1 = 4/9
+Why mountain huts have doors on the roof (snow) — S2 $2 X2 = 6/9
+Why avalanche dogs are St. Bernards — S1 $2 X1 = 4/9
+Why snow goggles have tiny slits — S2 $2 X1 = 5/9
+Why mountain roads zig-zag — S1 $2 X2 = 5/9
+Why ice axes have a spike on the bottom — S1 $2 X1 = 4/9
+Why mountaineers breathe faster up high — S1 $2 X0 = 3/9 (health — skip)
+Why pine trees on mountains are cone-shaped — S2 $1 X2 = 5/9
