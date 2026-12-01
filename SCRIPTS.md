@@ -16,6 +16,19 @@ Average views per new video fell from ~1,500 (true-story week) to ~900. The numb
 | "Chester the beaver put the doorknob by the hinge. Nobody got in." | 23% (worst on both channels) |
 All-time best: "The Sheep Who Hid From Haircuts for 6 Years" — 4,441 views, 66% stayed.
 
+**0. EVERYDAY OBJECTS WIN (Maiwand's weekly report, Nov 23–30, 2026-12-01).** The best videos of the week were
+about things every viewer saw THIS WEEK: Coins on the Edge (1,790 views, 79% viewed), Train Tracks on Rocks (82%),
+Every Tire Is Black (1,141 views), Golf Balls Have Dimples (87%). The worst were things nobody has ever touched:
+Treasure Ship With a Bucket of Worms (copper ship bottoms — 165 views, 36%) and Doorknobs (34%, a question nobody
+asks). So the topic must be BOTH an everyday thing AND have a surprising, high-stakes answer. Score every topic on a
+4th scale, **F = Familiar** (0 never seen, 1 seen in films, 2 seen this month, 3 seen or used this week) — the pick
+needs F2+, ideally F3 (write it on the * line, e.g. `S3 $3 X2 F3 = 8/9`; tools/script_check.py fails without it).
+Old ships, castles, factories and specialist machines are out unless the hero object is everyday (coins, tires,
+shoes, phones, food, roads, cars, doors that are not doorknobs, money, traffic lights, supermarkets, planes you ride).
+**Titles name the everyday object** in the first 3 words ("Coins on the Edge", "Every Tire Is Black", "Why Golf
+Balls Have Dimples", "Why Parking Garages Have Teeth"), plus the surprise when it fits. A story title must still name
+the object ("He Shaved His Race Tires With a Cheese Grater" ✓, "Treasure Ship With a Bucket of Worms" ✗).
+
 **1. The topic decides most of it.** Doorknobs, kites, road crowns, crackers, barrels, snowshoes = questions nobody
 asks. Winners have a SURPRISING answer + STAKES (money, crime, danger, disaster) + SPECTACLE (golf dimples make the
 ball fly twice as far; square plane windows tore planes apart; people shaved gold off coins).
@@ -37,7 +50,7 @@ a formula by the third video. Line 2 raises the stakes or deepens the mystery; n
 the hook card and in the title, not in a stock sentence.
 
 **4. Titles:** our all-time winners are story titles about a character's absurd feat ("The Sheep Who Hid From
-Haircuts for 6 Years", "Two Pigs Escaped the Butcher", "Their pants exploded"), not textbook questions. At least half
+Haircuts for 6 Years", "Two Pigs Escaped the Butcher", "Their pants exploded"), not textbook questions. (Updated 2026-12-01: every title names the everyday object — point 0.) At least half
 the videos each night use a story title ("The Brothers Who Shaved the King's Gold"), the rest a "Why" title with a
 surprise in it ("Why Golf Balls With Holes Fly Twice as Far"). Never a plain "Why X Are Y".
 

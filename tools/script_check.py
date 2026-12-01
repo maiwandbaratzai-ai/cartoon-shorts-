@@ -104,6 +104,10 @@ for nm, need in (('topics.txt', 10), ('hooks.txt', 10)):
     if not star: F(f'{nm}: mark the chosen one with *'); continue
     sc = re.findall(r'(\d)\s*/\s*9|\b([0-9])\s*$', star[0]); tot = re.search(r'(\d+)\s*/\s*9', star[0])
     if tot and int(tot.group(1)) < 7: F(f'{nm}: the pick scores {tot.group(1)}/9 (need 7+)')
+    if nm == 'topics.txt':   # EVERYDAY OBJECT rule (Maiwand's weekly report 2026-12-01, SCRIPTS.md §0000 point 0)
+        fm = re.search(r'\bF\s*([0-3])\b', star[0])
+        if not fm: F('topics.txt: score the pick on F = Familiar (0-3: have viewers seen or used this thing THIS WEEK?) — write "F3" on the * line')
+        elif int(fm.group(1)) < 2: F(f'topics.txt: the pick is not an everyday thing (F{fm.group(1)}); winners are coins, tires, golf balls, train tracks — pick something viewers see every week')
     if nm == 'hooks.txt':
         norm = lambda z: re.sub(r'[^a-z0-9 ]', '', z.lower()).split()
         if norm(lines[0])[:6] != norm(re.sub(r'^\*\s*|\s*[\(\[]?\d+\s*/\s*9.*$', '', star[0]))[:6]: F('line 1 is not the starred hook from hooks.txt')

@@ -353,3 +353,10 @@ bible measured on 20 top cartoon Shorts). Taken: the measured colour numbers (to
 "transitions are mostly camera moves" and "light tells the story" (LOOK.md "The measured reference look"); slightly
 calmer golden/day presets (lower exposure and saturation, more contrast) and less neon grass.
 
+### Weekly report Nov 23–30 (Maiwand, 2026-12-01)
+Stick History 18 Shorts / 14,860 views (−1,950 vs last week), Stick Stories 14 / 9,414 (+1,600). Month verdict:
+the stick-story era did ~73x the views of the old fruit era, but ~96K views a month is far from 10M per 90 days.
+Winners were everyday objects (coins 79%, train track rocks 82%, black tires 1,141 views, golf dimples 87%); losers
+were things nobody touches (copper ship bottoms 36%, doorknobs 34%). New rule: SCRIPTS.md §0000 point 0 — F2+
+Familiar score, titles name the everyday object in the first 3 words.
+
