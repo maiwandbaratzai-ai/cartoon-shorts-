@@ -1,0 +1,13 @@
+L0 visual: the smallest biplane on the field faces the storm while every other plane faces the other way; her goggles flap
+L1 specific: the short runway ends in a pumpkin patch (planted danger)
+L2 character: Boss Dottie's quotable insult "You're taking off backwards!"
+L3 character: Clementine the goose covers her eyes but dreams of flying once
+L4 comparison: Rex roars off downwind like a cannonball
+L5 rule-of-three: he won Monday, he won Tuesday, and the crowd sings "Wrong-Way Tilly!"
+L7 visual: every duck on the pond swivels to face the gale before taking off
+L8 misdirection: Dottie misreads the proof — "Even the ducks are leaving."
+L9 comparison: the wind groans like a hungry whale
+L11 escalation: faster, faster, still on the ground
+L12 explanation: facing the gale, her wings get sixty miles an hour of air for free
+L13 callback: she lifts off like a kite; the goose finally flies beside her
+L14 comparison: Rex hits the pumpkin patch like a bowling ball, pumpkins everywhere

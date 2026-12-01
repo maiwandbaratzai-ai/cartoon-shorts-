@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Tilly, the youngest pilot, pointed her plane straight into a sixty-mile gale. — O3 S2 V3 = 8/9
+Every plane faced the pumpkin patch. Tilly's faced the storm. — O3 S2 V2 = 7/9
+The youngest pilot took off backwards, and the crowd booed. — O2 S1 V2 = 5/9
+A champion plane hit a pumpkin patch like a bowling ball. — O2 S2 V3 = 7/9
+Tilly lifted off in thirty feet. The champion needed the whole field. — O2 S2 V2 = 6/9
+"Wrong-Way Tilly" flew her biplane straight at the storm. — O3 S2 V2 = 7/9
+A goose who had never flown climbed into a biplane. — O2 S1 V2 = 5/9
+The windsock pointed at Tilly's nose. She grinned. — O2 S1 V2 = 5/9
+Every duck on the pond turned to face the storm. — O3 S1 V2 = 6/9
+Tilly's plane flew like a kite on the windiest day ever. — O2 S1 V2 = 5/9
