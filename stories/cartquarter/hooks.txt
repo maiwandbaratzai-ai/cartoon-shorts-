@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Gino pushed 40 shopping carts home every night. His hen rode first. — O3 S2 V3 = 8/9
+Forty shopping carts rolled down Main Street at midnight in one long train. — O2 S1 V3 = 6/9
+A hen sat in the kiddie seat of a stolen shopping cart. — O2 S1 V2 = 5/9
+Bean's Market had three hundred carts on Monday and four on Friday. — O3 S2 V1 = 6/9
+Gino bought a velvet hat with shopping carts. — O2 S2 V0 = 4/9
+Two hundred shopping carts slithered through town like a metal snake. — O2 S1 V3 = 6/9
+Gino sold the store's own carts back to its guard. — O2 S2 V1 = 5/9
+Forty carts stayed put, and Gino flew into a snowbank. — O2 S1 V3 = 6/9
+One quarter ruined Gino's whole business. — O2 S2 V0 = 4/9
+Gino stole forty carts a night, and nobody stopped him. — O2 S2 V2 = 6/9

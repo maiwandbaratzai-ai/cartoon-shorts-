@@ -1,0 +1,13 @@
+L0 visual: a long train of forty shopping carts rolling home at night with a hen riding in the front one
+L1 specific: he sells the carts across town as wheelbarrows, ten dollars each
+L3 rule-of-three: "Free wheels!" — gold chain, velvet hat, rolling hot tub
+L4 character: Nugget the hen only wants the kiddie seat — Gino sits in it himself
+L5 comparison: cousin Paulie tows two hundred carts at once, like a metal snake
+L6 escalation: by Friday Bean's Market has four carts left
+L7 failed-fix: Mrs. Bean hires a guard; Gino sells the guard a cart
+L8 deadpan: "Why worry? Carts can't say no."
+L9 visual: every cart is holding hands with the next one
+L11 misdirection: forty carts stayed; Gino didn't — he flies backwards into the snow
+L12 visual: a quiet granny slides in one quarter — click — and rolls away
+L13 callback: Gino has gold, velvet, and zero quarters
+L16 callback: Nugget finally gets the kiddie seat — in the granny's cart

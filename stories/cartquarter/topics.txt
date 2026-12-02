@@ -1,0 +1,11 @@
+# Topic lab 2026-12-02 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 11 The Loophole
+* Why shopping carts ask for a quarter (a coin deposit: the cart is chained to the next until you put a coin in, and you only get it back by returning the cart — so nobody walks off with them) — S2 $3 X3 F3 = 8/9
+Why receipts are printed on shiny paper — S1 $1 X0 F3 = 2/9
+Why price tags end in .99 (the cashier had to open the till) — S3 $2 X1 F3 = 6/9
+Why grocery store milk is at the back — S2 $1 X1 F3 = 4/9
+Why gas pumps stop by themselves (overflowing tanks) — S2 $3 X2 F3 = 7/9 (fire-adjacent, skipped)
+Why supermarket doors open automatically — S1 $1 X1 F3 = 3/9
+Why store mannequins have no faces — S1 $0 X1 F2 = 2/9
+Why banknotes have a shiny strip (copies) — S2 $3 X1 F3 = 6/9
+Why self-checkouts weigh your bag — S2 $2 X1 F3 = 5/9
+Why bakeries give you a paper ticket number — S1 $1 X1 F2 = 3/9
