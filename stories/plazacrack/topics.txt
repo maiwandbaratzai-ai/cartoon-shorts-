@@ -1,0 +1,11 @@
+# Topic lab 2026-12-02 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 7 The Overconfident Expert
+* Why sidewalks have lines cut in them (concrete always shrinks as it dries and cools, so it will crack; the grooves are planned weak spots that tell the crack where to go, so it hides inside a straight line) — S3 $2 X3 F3 = 8/9
+Why bricks have holes — S2 $1 X1 F2 = 4/9
+Why bridges ice before roads — S2 $3 X2 F2 = 7/9 (driving-safety advice, skipped)
+Why stairs all have the same height — S1 $2 X1 F3 = 4/9
+Why manhole covers are heavy — S1 $1 X1 F2 = 3/9 (round lids already made)
+Why streetlights turn orange — S1 $1 X1 F3 = 3/9
+Why roads have tar squiggles — S2 $1 X1 F3 = 5/9
+Why park benches have armrests in the middle — S1 $1 X1 F3 = 3/9
+Why fire hydrants are painted bright — S1 $2 X1 F3 = 4/9
+Why sidewalk curbs are slanted at corners — S1 $1 X1 F3 = 3/9

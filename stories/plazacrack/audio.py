@@ -1,0 +1,45 @@
+# Author: Maiwand (github.com/maiwandbaratzai-ai) — cartoon-shorts
+import sys, os; KIT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, KIT + '/tools')
+from audiolib import *
+TM = init(os.path.dirname(os.path.abspath(__file__)))
+D = TM['frames'] / 30
+F = lambda fr: fr / 30
+def crackle(d):   # concrete splitting: dry snaps in a fast run
+    out = np.zeros(int(d * SR), np.float32)
+    for k in range(int(d * 18)): s = snap() * (0.4 + 0.6 * rng.random()); place_at = int(k / 18 * SR); out[place_at:place_at + len(s)] += s[:len(out) - place_at] * 0.6
+    return out
+bed(0, F(180), 'tension', 0.9, 124)
+bed(F(190), F(500), 'quirky', 0.9, 118)
+bed(F(505), F(715), 'quirky', 1.0, 126)
+bed(F(721), F(815), 'march', 1.15, 136)
+bed(F(826), F(1035), 'quirky', 0.85, 112)
+bed(F(1045), D, 'quirky', 1.0, 122)
+# ambience: plaza birds, a fountain trickle
+place(sfx, water(D) * 0.12, 0, 0.6)
+for k in range(8): place(sfx, tweet() * 0.3, 0.6 + k * 5.1, 0.25)
+place(sfx, crackle(3.2), 0.0, 0.6); place(sfx, rumble(3.0) * 0.4, 0.0, 0.4)
+place(sfx, crash(0.9), WS(0, 'statue') - 0.1, 0.7); place(sfx, sub(0.5, 46), WS(0, 'statue') - 0.1, 0.6); place(sfx, stomp(1.0), WS(0, 'statue') - 0.1, 0.5)
+gag(clink(4), WS(1, 'million'), 0.5); gag(scratch(), WS(1, 'four'), 0.4)
+place(sfx, whoosh(0.6), F(180), 0.4)
+place(sfx, gloop(1.5) * 0.5, WS(2, 'poured'), 0.4); gag(slide(True, 0.5), WS(2, 'ice'), 0.4)
+gag(stamp(), WS(3, 'parking'), 0.45)
+gag(boing(300, 0.4), WS(4, 'pizza'), 0.4); gag(bonk(400), WS(4, 'umbrella'), 0.45)
+place(sfx, footsteps(1.0, 8, 1400) * 0.4, WS(5, 'turnip'), 0.3); gag(squeak(), WS(5, 'basement'), 0.45)
+place(sfx, whoosh(0.4), F(498), 0.3); place(sfx, creak(1.0, 90), WS(6, 'shrank'), 0.5); gag(slide(False, 0.6), WS(6, 'dryer'), 0.4)
+place(sfx, whoosh(0.4), F(584), 0.3); place(sfx, snap(), WS(7, 'crack'), 0.7); gag(scratch(), WS(7, 'shoe'), 0.4)
+place(sfx, gloop(0.6), WS(8, 'toothpaste'), 0.6); place(sfx, snap(), WS(8, 'then') - 0.1, 0.5); place(sfx, gloop(0.5), WS(8, 'frosting'), 0.55)
+place(sfx, crackle(3.0), WS(9, 'ran'), 0.7); place(sfx, riser(0.6), WS(9, 'ran') - 0.6, 0.3)
+place(sfx, splash(1.0), WS(9, 'fountain'), 0.6); place(sfx, crash(0.6), WS(9, 'cake'), 0.5); gag(splat(), WS(9, 'cake') + 0.15, 0.45)
+place(sfx, crash(1.0), WS(9, 'statue') - 0.07, 0.75); place(sfx, sub(0.6, 44), WS(9, 'statue') - 0.07, 0.7); place(sfx, boom(1.2) * 0.4, WS(9, 'statue') - 0.07, 0.4)
+place(music, np.zeros(1, np.float32), WS(9, 'statue'), 0)
+place(sfx, whoosh(0.6), F(812), 0.35)
+place(sfx, rumble(3.0) * 0.25, WS(10, 'rolled'), 0.3); gag(ting(), WS(10, 'six'), 0.4)
+place(sfx, whoosh(0.6), F(937), 0.35); place(sfx, snap(), WS(11, 'cracked'), 0.4); gag(bell(1320), WS(11, 'inside'), 0.4)
+place(sfx, riser(1.0), WS(12, 'concrete') - 1.0, 0.4); place(sfx, drop(), WS(12, 'concrete'), 0.55); place(sfx, hum(2.4) * 0.25, WS(12, 'concrete'), 0.3); gag(ting(), WS(12, 'where'), 0.4)
+place(sfx, snap(), WS(13, 'snaps'), 0.8); gag(chew(0.4), WS(13, 'grooves') + 0.1, 0.4)
+place(sfx, rumble(1.5) * 0.3, WS(14, 'lines'), 0.3); gag(boing(180, 0.4), WS(14, 'grout'), 0.4)
+for k in range(3): place(sfx, footsteps(0.3, 10, 1500) * 0.5, WS(15, 'moved') + k * 0.25, 0.3)
+gag(slide(False, 0.4), WS(15, 'crack') - 0.1, 0.45)
+place(sfx, thunk(130, 0.25, 0.6), F(TM['frames'] - 4), 0.65); place(sfx, sub(0.3, 60), F(TM['frames'] - 4), 0.4)
+button(D - 0.05, 'quirky', 0.9)
+mixdown()

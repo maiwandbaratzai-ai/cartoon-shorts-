@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* A crack raced across Maestro Grout's new plaza, splitting his own statue. — O3 S2 V3 = 8/9
+Maestro Grout's million-dollar plaza lasted four hours. — O3 S3 V0 = 6/9
+A crack ran through the fountain, the cake table and a statue. — O2 S2 V3 = 7/9
+Grout filled a crack with toothpaste. It did not help. — O2 S1 V2 = 5/9
+An intern tried to fix a plaza with a pizza cutter. — O3 S1 V2 = 6/9
+The smoothest plaza in town cracked under the mayor's shoe. — O2 S2 V2 = 6/9
+A rabbit got a basement because of a famous man's plaza. — O2 S1 V1 = 4/9
+Grout banned lines from his plaza. The plaza made its own. — O3 S1 V2 = 6/9
+The ribbon was cut, and so was the plaza. — O2 S2 V1 = 5/9
+A statue of Maestro Grout split in half on opening day. — O2 S2 V3 = 7/9

@@ -1,0 +1,127 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,11,4,2,43,173,520,1
+Style: Key,Poppins,168,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,14,5,2,43,173,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.23,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A
+Dialogue: 0,0:00:00.23,0:00:00.60,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CRACK
+Dialogue: 0,0:00:00.60,0:00:00.91,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}RACED
+Dialogue: 0,0:00:00.91,0:00:01.27,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ACROSS
+Dialogue: 0,0:00:01.27,0:00:01.67,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MAESTRO
+Dialogue: 0,0:00:01.67,0:00:02.24,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GROUT'S NEW
+Dialogue: 0,0:00:02.24,0:00:02.55,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PLAZA,
+Dialogue: 0,0:00:02.55,0:00:03.19,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SPLITTING
+Dialogue: 0,0:00:03.19,0:00:03.62,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HIS OWN
+Dialogue: 0,0:00:03.62,0:00:04.23,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}STATUE.
+Dialogue: 0,0:00:04.23,0:00:04.62,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IT COST A
+Dialogue: 0,0:00:04.62,0:00:04.91,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MILLION
+Dialogue: 0,0:00:04.91,0:00:05.20,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DOLLARS.
+Dialogue: 0,0:00:05.20,0:00:05.63,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IT WAS
+Dialogue: 0,0:00:05.63,0:00:05.82,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FOUR
+Dialogue: 0,0:00:05.82,0:00:06.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HOURS OLD.
+Dialogue: 0,0:00:06.50,0:00:06.75,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THAT
+Dialogue: 0,0:00:06.75,0:00:07.12,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MORNING,
+Dialogue: 0,0:00:07.12,0:00:07.49,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GROUT
+Dialogue: 0,0:00:07.49,0:00:08.02,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}POURED ONE
+Dialogue: 0,0:00:08.02,0:00:08.29,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GIANT
+Dialogue: 0,0:00:08.29,0:00:08.54,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SLAB,
+Dialogue: 0,0:00:08.54,0:00:09.03,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SMOOTH AS
+Dialogue: 0,0:00:09.03,0:00:09.18,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AN
+Dialogue: 0,0:00:09.18,0:00:09.38,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}ICE
+Dialogue: 0,0:00:09.38,0:00:09.88,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}RINK.
+Dialogue: 0,0:00:09.98,0:00:10.24,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}"LINES
+Dialogue: 0,0:00:10.24,0:00:10.42,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ARE
+Dialogue: 0,0:00:10.42,0:00:11.00,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FOR PARKING
+Dialogue: 0,0:00:11.00,0:00:11.36,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LOTS!" HE
+Dialogue: 0,0:00:11.36,0:00:11.85,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SAID.
+Dialogue: 0,0:00:11.88,0:00:12.41,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}INTERN IVY
+Dialogue: 0,0:00:12.41,0:00:12.93,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HELD UP A
+Dialogue: 0,0:00:12.93,0:00:13.22,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PIZZA
+Dialogue: 0,0:00:13.22,0:00:13.56,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CUTTER.
+Dialogue: 0,0:00:13.56,0:00:14.25,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HE HANDED
+Dialogue: 0,0:00:14.25,0:00:14.66,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HER HIS
+Dialogue: 0,0:00:14.66,0:00:15.35,Key,,0,0,0,,{\fs137}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}UMBRELLA.
+Dialogue: 0,0:00:15.36,0:00:15.67,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TURNIP
+Dialogue: 0,0:00:15.67,0:00:16.07,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE RABBIT
+Dialogue: 0,0:00:16.07,0:00:16.40,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WANTED A
+Dialogue: 0,0:00:16.40,0:00:16.96,Key,,0,0,0,,{\fs132}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}BASEMENT.
+Dialogue: 0,0:00:16.96,0:00:17.29,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BY NOON,
+Dialogue: 0,0:00:17.29,0:00:17.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:17.46,0:00:17.66,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SLAB
+Dialogue: 0,0:00:17.66,0:00:17.94,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SHRANK
+Dialogue: 0,0:00:17.94,0:00:18.41,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN THE SUN,
+Dialogue: 0,0:00:18.41,0:00:18.80,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LIKE A
+Dialogue: 0,0:00:18.80,0:00:19.12,Key,,0,0,0,,{\fs157}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SWEATER
+Dialogue: 0,0:00:19.12,0:00:19.84,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN A DRYER.
+Dialogue: 0,0:00:19.84,0:00:20.11,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN A
+Dialogue: 0,0:00:20.11,0:00:20.30,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TINY
+Dialogue: 0,0:00:20.30,0:00:20.53,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CRACK
+Dialogue: 0,0:00:20.53,0:00:20.79,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OPENED
+Dialogue: 0,0:00:20.79,0:00:21.01,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}UNDER
+Dialogue: 0,0:00:21.01,0:00:21.42,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE MAYOR'S
+Dialogue: 0,0:00:21.42,0:00:21.87,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SHOE.
+Dialogue: 0,0:00:21.87,0:00:22.38,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GROUT FILLED
+Dialogue: 0,0:00:22.38,0:00:22.78,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IT WITH
+Dialogue: 0,0:00:22.78,0:00:23.28,Key,,0,0,0,,{\fs109}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TOOTHPASTE.
+Dialogue: 0,0:00:23.28,0:00:23.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN
+Dialogue: 0,0:00:23.46,0:00:24.02,Key,,0,0,0,,{\fs141}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FROSTING.
+Dialogue: 0,0:00:24.02,0:00:24.49,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN IT RAN
+Dialogue: 0,0:00:24.49,0:00:24.69,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LIKE
+Dialogue: 0,0:00:24.69,0:00:25.06,Key,,0,0,0,,{\fs131}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}LIGHTNING:
+Dialogue: 0,0:00:25.06,0:00:25.65,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THROUGH THE
+Dialogue: 0,0:00:25.65,0:00:25.99,Key,,0,0,0,,{\fs137}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FOUNTAIN,
+Dialogue: 0,0:00:25.99,0:00:26.44,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE CAKE
+Dialogue: 0,0:00:26.44,0:00:26.67,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TABLE,
+Dialogue: 0,0:00:26.67,0:00:26.83,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:26.83,0:00:27.36,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}STATUE.
+Dialogue: 0,0:00:27.55,0:00:27.90,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO IVY
+Dialogue: 0,0:00:27.90,0:00:28.43,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ROLLED HER
+Dialogue: 0,0:00:28.43,0:00:28.72,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PIZZA
+Dialogue: 0,0:00:28.72,0:00:29.06,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CUTTER
+Dialogue: 0,0:00:29.06,0:00:29.39,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ACROSS
+Dialogue: 0,0:00:29.39,0:00:29.88,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE OTHER
+Dialogue: 0,0:00:29.88,0:00:30.44,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HALF.
+Dialogue: 0,0:00:30.44,0:00:30.73,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}LINES
+Dialogue: 0,0:00:30.73,0:00:31.02,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}EVERY
+Dialogue: 0,0:00:31.02,0:00:31.22,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SIX
+Dialogue: 0,0:00:31.22,0:00:31.77,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FEET.
+Dialogue: 0,0:00:31.77,0:00:32.00,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NEXT
+Dialogue: 0,0:00:32.00,0:00:32.35,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MORNING?
+Dialogue: 0,0:00:32.35,0:00:33.02,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IT CRACKED
+Dialogue: 0,0:00:33.02,0:00:33.30,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TOO.
+Dialogue: 0,0:00:33.30,0:00:33.72,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BUT ONLY
+Dialogue: 0,0:00:33.72,0:00:34.03,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}INSIDE
+Dialogue: 0,0:00:34.03,0:00:34.22,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HER
+Dialogue: 0,0:00:34.22,0:00:34.75,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}LINES.
+Dialogue: 0,0:00:34.75,0:00:35.11,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CONCRETE
+Dialogue: 0,0:00:35.11,0:00:35.40,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ALWAYS
+Dialogue: 0,0:00:35.40,0:00:35.72,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SHRINKS
+Dialogue: 0,0:00:35.72,0:00:36.37,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AND CRACKS.
+Dialogue: 0,0:00:36.37,0:00:36.62,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}LINES
+Dialogue: 0,0:00:36.62,0:00:36.97,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TELL IT
+Dialogue: 0,0:00:36.97,0:00:37.48,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}WHERE.
+Dialogue: 0,0:00:37.48,0:00:37.78,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LIKE A
+Dialogue: 0,0:00:37.78,0:00:38.18,Key,,0,0,0,,{\fs121}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CHOCOLATE
+Dialogue: 0,0:00:38.18,0:00:38.35,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BAR:
+Dialogue: 0,0:00:38.35,0:00:38.74,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IT SNAPS
+Dialogue: 0,0:00:38.74,0:00:39.04,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ON THE
+Dialogue: 0,0:00:39.04,0:00:39.62,Key,,0,0,0,,{\fs144}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}GROOVES.
+Dialogue: 0,0:00:39.62,0:00:39.88,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}"LINES
+Dialogue: 0,0:00:39.88,0:00:40.26,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ARE FOR
+Dialogue: 0,0:00:40.26,0:00:40.57,Key,,0,0,0,,{\fs165}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PLAZAS,"
+Dialogue: 0,0:00:40.57,0:00:41.33,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SAID GROUT.
+Dialogue: 0,0:00:41.33,0:00:41.66,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TURNIP
+Dialogue: 0,0:00:41.66,0:00:41.96,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FINALLY
+Dialogue: 0,0:00:41.96,0:00:42.18,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MOVED
+Dialogue: 0,0:00:42.18,0:00:42.54,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}INTO HIS
+Dialogue: 0,0:00:42.54,0:00:42.94,Key,,0,0,0,,{\fs132}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}BASEMENT:
+Dialogue: 0,0:00:42.94,0:00:43.28,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:43.28,0:00:43.77,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CRACK.
