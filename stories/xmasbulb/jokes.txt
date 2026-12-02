@@ -1,0 +1,12 @@
+L0 visual: one tiny mouse bite, and a whole house of Christmas lights snaps dark at once
+L1 specific: the light judges come at eight; first prize is a golden reindeer
+L2 escalation: the dumbest first try — one giant bulb on the roof, bright as a lighthouse
+L3 character: Nutmeg thinks the giant bulb is a glowing cheese and rolls it home down the roof
+L5 rule-of-three: bites one, pop, all four hundred die
+L6 comparison: the power runs through the bulbs like a conga line — one falls, all stop
+L7 failed-fix: each bulb gets its own wire ("Perfect.")
+L8 comparison: the house looks like glowing spaghetti and you are stuck in it
+L9 escalation: Nutmeg brings five cousins
+L11 explanation: the power hops the tiny bridge; the conga keeps dancing
+L12 deadpan: six mice bite, pop pop pop, still glowing
+L14 callback: Nutmeg finally gets his glowing cheese — the golden reindeer's nose

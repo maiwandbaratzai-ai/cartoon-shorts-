@@ -1,0 +1,11 @@
+# Topic lab 2026-12-02 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 9 The Ladder
+* Why one dead Christmas bulb no longer kills the whole string (each bulb hides a tiny bridge wire, so the power hops past a broken one; without it the bulbs are one chain and one break darkens all) — S3 $2 X3 F3 = 8/9
+Why Christmas trees come wrapped in a net (they fit through doors) — S1 $1 X1 F2 = 3/9
+Why gift tape is see-through — S0 $0 X0 F3 = 0/9
+Why candles have a dent on top — S1 $1 X1 F2 = 3/9
+Why extension cords have three prongs (grounding: a shock goes to the ground pin) — S2 $3 X2 F3 = 7/9 (health-adjacent, skipped)
+Why fridge doors have rubber seals — S1 $2 X1 F3 = 4/9
+Why outdoor lights are on timers — S0 $1 X1 F2 = 2/9
+Why ornaments are made of thin glass — S1 $1 X1 F2 = 3/9
+Why tinsel is shiny strips (it used to be real silver and went black) — S3 $2 X1 F2 = 6/9
+Why chimneys get swept before Christmas (soot fires) — S2 $3 X3 F1 = 8/9 (not familiar enough)

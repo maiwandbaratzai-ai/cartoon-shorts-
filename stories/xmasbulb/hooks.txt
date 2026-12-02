@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Nutmeg the mouse bit one bulb, and your whole house went dark. — O3 S2 V3 = 8/9
+Four hundred Christmas lights died because of one mouse tooth. — O3 S2 V2 = 7/9
+You hung one giant bulb on your roof, and a mouse stole it. — O2 S1 V3 = 6/9
+Your house is wrapped in four hundred wires like spaghetti. — O2 S1 V3 = 6/9
+Six mice bit your Christmas lights, and they kept glowing. — O2 S1 V3 = 6/9
+The judges arrive at eight, and your house is pitch black. — O2 S3 V1 = 6/9
+One tiny bulb broke. Four hundred others quit in protest. — O3 S1 V2 = 6/9
+A mouse rolled a giant glowing bulb down your roof. — O2 S1 V3 = 6/9
+Your Christmas lights do a conga line, and a mouse trips it. — O2 S1 V2 = 5/9
+You lost the golden reindeer because of one bite. — O2 S2 V0 = 4/9
