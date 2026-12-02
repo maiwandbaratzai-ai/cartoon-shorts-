@@ -1,0 +1,11 @@
+# Topic lab 2026-12-02 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 10 The Weird Choice That Was Right
+* Why car fronts are built to crumple (a stiff car stops in an instant, so everything inside keeps going and slams forward; a nose that folds stops the car slowly, like landing on a pillow) — S3 $3 X3 F3 = 9/9
+Why car windshields crack but don't shatter — S2 $3 X2 F3 = 7/9 (glass injuries, skipped)
+Why tire valves have caps — S1 $1 X0 F3 = 2/9
+Why cars have side mirrors that say "closer than they appear" — S2 $2 X1 F3 = 5/9
+Why trucks have mud flaps — S1 $2 X2 F3 = 5/9
+Why steering wheels are round — S1 $1 X1 F3 = 3/9
+Why car seats have headrests (neck snap in a rear crash) — S2 $3 X2 F3 = 7/9 (injury focus, skipped)
+Why some cars have a fuel door on the left — S1 $0 X0 F3 = 1/9
+Why traffic cones are orange — S1 $1 X1 F3 = 3/9
+Why car horns are so loud — S1 $1 X1 F3 = 3/9

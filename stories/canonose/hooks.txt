@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Nora glued three hundred soda cans onto the nose of her car. — O3 S2 V3 = 8/9
+Nora crashed her car on purpose, and the crowd cheered. — O2 S2 V2 = 6/9
+A car made of soda cans beat a car made of steel. — O2 S2 V2 = 6/9
+Six eggs rode into a wall at sixty. Not one cracked. — O3 S2 V2 = 7/9
+Rex's car didn't get a scratch. His eggs became an omelette. — O2 S2 V2 = 6/9
+The youngest builder in Bumpton made her car crumple like a juice box. — O2 S2 V2 = 6/9
+Big Boss Barb called Nora's car a recycling bin. — O2 S1 V1 = 4/9
+A hen buckled her eggs into two race cars. — O2 S1 V2 = 5/9
+Nora dropped an egg on a pillow to win a car contest. — O3 S1 V2 = 6/9
+The crash wall Big Bertha groaned like a hungry giant. — O1 S2 V2 = 5/9
