@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each)
+* Crunchley's delivered ten thousand bags of chips, and every chip was dust. — O3 S2 V3 = 8/9
+Two hundred fans opened their chips at once. Poof. Dust. — O2 S2 V3 = 7/9
+Barry stuffed every chip bag to the top, and the town lost its party. — O2 S2 V1 = 5/9
+A chip bag so hard, Mr. Ruiz uses it as a doorstop. — O2 S1 V2 = 5/9
+Barry fixed every complaint, and ten thousand bags turned to dust. — O3 S2 V1 = 6/9
+A dog sat on a bag of chips, and saved the Big Game. — O2 S2 V2 = 6/9
+Mrs. Pickett said her chips were half air. Barry listened. — O2 S1 V1 = 4/9
+The chip truck bounced down Pothole Hill like a popcorn machine. — O1 S1 V3 = 5/9
+Crunchley's chips were so full they turned into bricks. — O2 S1 V2 = 5/9
+Ten thousand bags of chips. Not one whole chip. — O3 S2 V1 = 6/9

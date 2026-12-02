@@ -1,0 +1,12 @@
+L0 visual: a fan rips open a bag and gets a face full of chip dust — ten thousand bags of it
+L2 character: Mrs. Pickett slams down a bag, furious that half of it is air
+L3 failed-fix: "Fixed and fried!" — Barry stuffs every bag to the very top
+L4 character: Crumbs the factory dog wants one unbroken chip. One.
+L6 escalation: Barry squeezes out every bubble; each bag becomes a brick
+L7 deadpan: Mr. Ruiz uses his chip bag as a doorstop
+L8 comparison: the truck bounces down Pothole Hill like a popcorn machine
+L10 rule-of-three: two hundred fans, poof, two hundred dusty faces
+L11 visual: the dog sits on an old puffy bag
+L12 comparison: it bounces like a pillow and every chip inside is whole
+L13 explanation: the air is a pillow; no pillow and chips crush each other
+L15 callback: Crumbs finally gets his one whole chip

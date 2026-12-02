@@ -1,0 +1,11 @@
+# Topic lab 2026-12-02 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 5 The Complaint Desk
+* Why chip bags are half air (the puffed-up bag is a pillow: the gas cushions the chips so they don't grind each other to crumbs in the truck, and keeps them fresh) — S3 $2 X3 F3 = 8/9
+Why cereal comes in a bag inside a box — S1 $1 X1 F3 = 3/9
+Why bread bags have colored clips (the color tells the store which day it was baked) — S3 $1 X1 F3 = 5/9
+Why soda cans have a dimple on top — S1 $1 X1 F3 = 3/9
+Why pizza boxes have a little table inside — S2 $1 X1 F3 = 5/9
+Why ketchup bottles have a narrow neck — S1 $0 X1 F3 = 2/9
+Why egg cartons have bumps — S1 $1 X2 F3 = 4/9
+Why candy bars have ridges on the bottom — S2 $1 X1 F2 = 4/9
+Why milk cartons have a gable top — S1 $0 X0 F3 = 1/9
+Why popcorn bags are lined — S1 $2 X2 F2 = 5/9
