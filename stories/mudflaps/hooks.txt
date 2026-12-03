@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: someone doing something insane for an unknown reason
+* Mr. Gloss sawed the flaps off forty trucks, then kissed the tires. — O3 S2 V3 = 8/9
+Forty gravel trucks turned into slingshots on the way to a car show. — O2 S3 V2 = 7/9
+Three hundred new cars drove behind forty gravel trucks. Bad idea. — O2 S2 V2 = 6/9
+A golden car came out of the highway looking like a golf ball. — O3 S2 V2 = 7/9
+The wedding limo got a free sunroof on Highway Nine. — O2 S2 V2 = 6/9
+Mr. Gloss thinks rubber flaps are ugly. — O1 S0 V1 = 2/9
+Every windshield on the highway went ping, ping, ping. — O2 S2 V2 = 6/9
+A sheepdog wanted to play fetch, and forty trucks said yes. — O2 S1 V2 = 5/9
+Mr. Gloss wanted shiny tires. He got three hundred angry drivers. — O2 S2 V1 = 5/9
+The ice cream truck lost every sprinkle at fifty miles an hour. — O2 S1 V2 = 5/9

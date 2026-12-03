@@ -1,0 +1,11 @@
+# Topic lab 2026-12-03 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 2 Remove It and See
+* Why trucks wear rubber flaps behind their wheels (mud flaps: the tire treads pick up stones and fling them backward at the cars behind; the flap catches them) — S2 $3 X3 F3 = 8/9
+Why traffic lights wear little hats (sun glare lights the dark lamps) — S2 $3 X2 F3 = 7/9 (Channel B tonight)
+Why highways have rumble strips on the edge — S1 $3 X2 F3 = 6/9
+Why road lines glow in headlights (glass beads) — S3 $3 X2 F3 = 8/9 (TikTok tonight)
+Why stop signs have eight sides — S2 $2 X1 F3 = 5/9
+Why gas pumps click off by themselves — S2 $3 X2 F3 = 7/9 (fire-adjacent, skipped)
+Why car windshields crack but don't shatter — S2 $3 X2 F3 = 7/9 (injury-adjacent, skipped)
+Why trucks have so many wheels — S1 $2 X2 F3 = 5/9
+Why bridges have little drains — S1 $1 X1 F2 = 3/9
+Why highway signs are green — S1 $0 X0 F3 = 1/9

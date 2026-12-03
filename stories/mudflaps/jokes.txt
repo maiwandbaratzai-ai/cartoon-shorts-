@@ -1,0 +1,11 @@
+L0 visual: Mr. Gloss saws the rubber flaps off a gravel truck and kisses the shiny tire
+L2 character: catchphrase "Flaps are for pancakes!" — and he drives behind in a golden car just to admire the shine
+L3 character: Gravel the sheepdog only wants someone to play fetch
+L5 comparison: ping, ping, ping — like popcorn on the windshields
+L6 comparison: forty trucks firing pebbles like angry slingshots
+L7 rule-of-three: the ice cream truck loses its sprinkles, the wedding limo gets a sunroof
+L8 failed-fix: Gloss ties a tarp over every load; the pinging goes on
+L11 explanation: the spinning tire flicks the pebble backward like a pea off a spoon
+L13 callback: Gloss's golden car comes out dimpled like a golf ball
+L14 callback: "Flaps are for pancakes," he whispers, bolting them back on
+L15 callback: Gravel finally gets his fetch — forty thousand balls
