@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: an impossible-looking act for an unknown reason
+* Bolt the robot took every traffic light's hat. He wore one. — O3 S2 V3 = 8/9
+Red, yellow and green all lit up at once on Main Street. — O3 S3 V2 = 8/9 (spends the twist, skipped)
+Forty traffic lights went bald on a Tuesday afternoon. — O2 S1 V2 = 5/9
+A pigeon got evicted from a traffic light by a robot. — O2 S1 V2 = 5/9
+One bus stopped and went at the same time. — O2 S2 V1 = 5/9
+Bolt the robot polished forty traffic lights before rush hour. — O1 S1 V2 = 4/9
+The sun set behind Main Street, and every light said go. — O2 S3 V2 = 7/9
+A tuba player drove around a robot twice. — O2 S1 V2 = 5/9
+Bolt's first day: make Main Street shinier. — O1 S1 V1 = 3/9
+Every traffic light in town lost its hat in ten minutes. — O2 S2 V2 = 6/9

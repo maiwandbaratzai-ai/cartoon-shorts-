@@ -1,0 +1,11 @@
+# Topic lab 2026-12-03 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 4 Fish Out of Water
+* Why traffic lights wear little hats (visors: a low sun shining into the lenses makes the dark lamps look lit, so red, yellow and green seem on at once; the hood keeps the sun out) — S3 $3 X2 F3 = 8/9
+Why traffic lights put red on top — S2 $2 X1 F3 = 5/9
+Why crosswalk signals count down — S1 $2 X1 F3 = 4/9
+Why stop signs have eight sides — S2 $2 X1 F3 = 5/9
+Why street lamps are orange — S2 $1 X1 F3 = 4/9
+Why highway exits have crash barrels full of sand — S2 $3 X2 F2 = 7/9
+Why bus windows have a red emergency handle — S1 $2 X1 F2 = 4/9
+Why railroad crossings ring bells — S1 $3 X2 F2 = 6/9
+Why parking meters have a red flag — S1 $2 X1 F2 = 4/9
+Why manhole steam rises from city streets — S2 $1 X2 F2 = 5/9

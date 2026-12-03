@@ -1,0 +1,11 @@
+L0 visual: Bolt the robot has taken every traffic light's hat and is wearing one on his own head
+L2 specific: his first-day job card says "Make Main Street shinier."
+L3 character: catchphrase "Shiny means safe!" as he polishes forty bare lights
+L4 character: Gus the pigeon lived in the red light's hat; now he lives on Bolt's head
+L5 deadpan: at first the lights glow like candy and drivers honk thank you
+L8 rule-of-three: half the drivers stop, half go, one bus does both
+L9 failed-fix: Bolt stands in the crossing and flashes his own eyes red and green
+L10 deadpan: a tuba player drives around him. Twice.
+L12 comparison: the low sun shines into the glass like a flashlight into a mirror
+L15 callback: "Shady means safe," he beeps — the catchphrase flipped
+L16 callback: Gus moves back home into the hat; rent is one breadcrumb
