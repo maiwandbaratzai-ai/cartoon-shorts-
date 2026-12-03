@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: a secret crime in progress
+* Dex stole forty pairs of shoes a night. His dog wore four. — O3 S2 V3 = 8/9
+Forty shoe shops woke up with empty windows. — O2 S2 V1 = 5/9
+A dachshund ran down Main Street in four stolen sneakers. — O2 S2 V3 = 7/9
+Dex walked home in two left shoes, in circles. — O2 S1 V3 = 6/9
+Every buyer came back hopping on one foot. — O3 S1 V2 = 6/9
+Dex had a closet like a bowling alley, and none of it was his. — O2 S2 V1 = 5/9
+Two hundred pairs of shoes vanished in one night. — O2 S2 V1 = 5/9
+The sheriff put bells on every door. Dex wore socks. — O2 S1 V2 = 5/9
+Dex grabbed both shoes from every window and ran. — O2 S2 V3 = 7/9
+A shoe thief bought a car shaped like a shoe. — O2 S1 V2 = 5/9

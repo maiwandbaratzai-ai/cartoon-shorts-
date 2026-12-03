@@ -1,0 +1,11 @@
+# Topic lab 2026-12-03 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 11 The Loophole
+* Why shoe stores put only one shoe of each pair on display (the other shoe stays in the back, so a thief who grabs the display gets one useless shoe) — S3 $3 X2 F3 = 8/9
+Why fruit wears little stickers (the cashier's price code) — S2 $2 X1 F3 = 5/9
+Why post offices print wavy lines over your stamp (so it can't be peeled off and reused) — S3 $2 X1 F2 = 6/9
+Why bowling shoes are so ugly (nobody steals them) — S3 $2 X1 F2 = 6/9
+Why hotel hangers don't come off the rail — S2 $2 X1 F2 = 5/9
+Why gas stations make you pay first — S1 $3 X2 F3 = 6/9
+Why buses take exact fare only — S2 $2 X1 F2 = 5/9
+Why price tags end in .99 — S2 $2 X1 F3 = 6/9 (half myth, skipped)
+Why fire hydrants have five-sided nuts — S3 $3 X3 F3 = 9/9 (a kid could copy the trick: skipped, COMMUNITY.md)
+Why receipts say "your meal is free if you don't get one" — S2 $2 X1 F2 = 5/9

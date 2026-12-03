@@ -1,0 +1,12 @@
+L0 visual: Dex runs off with forty pairs of shoes while his dachshund wears four sneakers
+L2 rule-of-three: "Grab and go!" — gold sneakers, a shoe-shaped car, a bowling-alley closet
+L3 character: Bonbon only wants one slipper to chew; Dex says no
+L4 rule-of-three: the boot shop, the ballet shop, the clown shop — honk, honk
+L5 escalation: cousin Ricky backs up a truck — two hundred pairs a night
+L6 escalation: Dex wears a new pair every hour, even boots in the bath
+L7 failed-fix: the sheriff hangs bells on every door; Dex tiptoes in socks
+L8 deadpan: "Shops can't hide shoes, right?"
+L10 visual: every buyer comes back hopping
+L12 misdirection: the right shoes were in the back the whole time
+L13 visual: Dex walks home in two left shoes, in circles
+L15 callback: Bonbon finally gets shoes to chew — forty, all left
