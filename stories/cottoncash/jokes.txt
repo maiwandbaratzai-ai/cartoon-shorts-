@@ -1,0 +1,12 @@
+L0 visual: Grandma pulls a dripping green glop of two hundred dollars out of the washer — your money is oatmeal
+L1 character: Tater the pig is eating your oatmeal savings with a spoon
+L2 character: Grandma's catchphrase "Into the suds!" — she has never checked a pocket in her life
+L3 misdirection: "This is a coin. Perfect." — it is a chocolate coin
+L4 callback: "Into the suds!" — you now own hot chocolate pants
+L6 comparison: the stone money makes the washer bang like a drum and walk out the back door
+L9 callback: wash day comes and it's oatmeal again (back to the hook)
+L11 comparison: a napkin in the wash turns to snow, a T-shirt just comes out clean
+L12 explanation: real money is woven like a tiny T-shirt
+L13 deadpan: the cotton dollar comes out cleaner than you
+L15 callback: Tater the money-eating pig has been chewing the cotton dollar since Tuesday
+L7 escalation: Grandma chases the runaway washer down the road in her slippers

@@ -1,0 +1,42 @@
+# Author: Maiwand (github.com/maiwandbaratzai-ai) — cartoon-shorts
+import sys, os; KIT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, KIT + '/tools')
+from audiolib import *
+TM = init(os.path.dirname(os.path.abspath(__file__)))
+D = TM['frames'] / 30
+F = lambda fr: fr / 30
+def washer(d, fast=False):   # a washing machine churning: low hum + sloshing
+    n = int(d * SR); t = np.arange(n) / SR; x = lp_fast(noise(d), 500) * 0.4 * (0.6 + 0.4 * np.sin(2 * np.pi * (2.2 if fast else 1.1) * t)); return (x * env(n, 0.05, 0.3)).astype(np.float32)
+bed(0, F(495), 'quirky', 0.95, 118)
+bed(F(495), F(670), 'march', 1.1, 132)
+bed(F(670), F(1015), 'quirky', 0.9, 120)
+bed(F(1030), D, 'quirky', 1.05, 126)
+# ambience: laundry room hum + ticking clock; night crickets-ish wind outside
+place(sfx, hum(F(584)) * 0.07, 0, 0.3); place(sfx, hum(D - F(670)) * 0.07, F(670), 0.3)
+place(sfx, lp_fast(noise(F(86)), 700) * 0.1, F(584), 0.6)
+for k in range(12): place(sfx, tweet() * 0.15, F(590) + k * 0.22, 0.12)
+place(sfx, washer(2.6), 0, 0.5); gag(gloop(1.2), WS(0, 'oatmeal'), 0.6); place(sfx, splat(), F(40), 0.4)
+gag(oink(), WS(1, 'tater'), 0.6); gag(chew(1.4), WS(1, 'eating'), 0.55); gag(clink(1), WS(1, 'spoon'), 0.45)
+place(sfx, swish(), F(150), 0.35); place(sfx, whoosh(0.4), WS(2, 'suds') - 0.15, 0.45); place(sfx, washer(1.8, True), WS(2, 'suds'), 0.45); gag(scratch(), WS(2, 'pockets'), 0.4)
+gag(clink(3), WS(3, 'chocolate'), 0.45); gag(ting(), WS(3, 'coin'), 0.5); gag(bell(1568), WS(3, 'perfect'), 0.35)
+place(sfx, whoosh(0.4), WS(4, 'suds') - 0.15, 0.45); place(sfx, washer(1.6, True), WS(4, 'suds'), 0.45); gag(slide(False, 0.5), WS(4, 'pants'), 0.5); gag(gloop(0.8), WS(4, 'pants') + 0.1, 0.4)
+place(sfx, rumble(1.2) * 0.6, WS(5, 'stone') - 0.3, 0.5); gag(stomp(1.0), WS(5, 'much'), 0.5)
+for w in ['bangs', 'drum']:
+    place(sfx, thunk(70, 0.35), WS(6, w), 0.8); place(sfx, sub(0.4, 48), WS(6, w), 0.6)
+place(sfx, thunk(70, 0.35), WS(6, 'drum') + 0.27, 0.7); place(sfx, sub(0.3, 50), WS(6, 'drum') + 0.27, 0.5)
+for k in range(5): place(sfx, stomp(0.9), WS(6, 'walks') + k * 0.3, 0.5)
+gag(oink(), WS(6, 'walks') + 0.2, 0.5); place(sfx, creak(0.6, 160), WS(6, 'door'), 0.45)
+place(sfx, whoosh(0.6), F(578), 0.45)
+for k in range(9): place(sfx, stomp(0.8), F(590) + k * 0.3, 0.45)
+place(sfx, footsteps(2.5, 7, 700) * 0.4, WS(7, 'chases'), 0.4); gag(boing(300, 0.4), WS(7, 'slippers'), 0.5); gag(oink(), WS(7, 'slippers') + 0.5, 0.45)
+place(sfx, whoosh(0.6), F(664), 0.4)
+gag(flip(), WS(8, 'print'), 0.5); gag(ting(), WS(8, 'dollar'), 0.5)
+place(sfx, washer(1.4, True), WS(9, 'wash'), 0.45); gag(gloop(1.0), WS(9, 'oatmeal'), 0.6); gag(slide(False, 0.5), WS(9, 'again'), 0.4)
+place(music, np.zeros(1, np.float32), WS(10, 'weird'), 0); gag(scratch(), WS(10, 'weird') - 0.1, 0.5); gag(bell(1046), WS(10, 'fine'), 0.4)
+gag(pop(), WS(11, 'napkin'), 0.5); place(sfx, leaves(1.2) * 0.5, WS(11, 'snow'), 0.4); gag(ting(), WS(11, 'clean'), 0.45)
+place(sfx, riser(1.2), WS(12, 'weave') - 1.2, 0.45); place(sfx, drop(), WS(12, 'cotton'), 0.55); place(sfx, hum(2.0) * 0.4, WS(12, 'cotton'), 0.3)
+place(sfx, whoosh(0.4), WS(13, 'suds') - 0.15, 0.45); place(sfx, washer(1.2, True), WS(13, 'suds'), 0.4); gag(bell(1568), WS(13, 'cleaner'), 0.45); gag(bonk(300), WS(13, 'you'), 0.45)
+gag(stamp(), WS(14, 'bill'), 0.55); gag(bell(1318), WS(14, 'bill') + 0.2, 0.35)
+gag(oink(), WS(15, 'tater'), 0.6); gag(chew(1.5), WS(15, 'chewing'), 0.6)
+place(sfx, thunk(110, 0.25, 0.6), F(TM['frames'] - 6), 0.6); gag(oink(), F(TM['frames'] - 8), 0.5)
+button(D - 0.05, 'quirky', 0.9)
+mixdown()

@@ -1,0 +1,116 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,11,4,2,43,173,520,1
+Style: Key,Poppins,168,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,14,5,2,43,173,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.47,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GRANDMA
+Dialogue: 0,0:00:00.47,0:00:00.79,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WASHED
+Dialogue: 0,0:00:00.79,0:00:01.27,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOUR TWO
+Dialogue: 0,0:00:01.27,0:00:01.63,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HUNDRED
+Dialogue: 0,0:00:01.63,0:00:01.99,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DOLLARS
+Dialogue: 0,0:00:01.99,0:00:02.22,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}INTO
+Dialogue: 0,0:00:02.22,0:00:02.83,Key,,0,0,0,,{\fs147}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}OATMEAL.
+Dialogue: 0,0:00:02.83,0:00:03.07,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TATER
+Dialogue: 0,0:00:03.07,0:00:03.40,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE PIG
+Dialogue: 0,0:00:03.40,0:00:03.85,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IS ALREADY
+Dialogue: 0,0:00:03.85,0:00:04.26,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}EATING IT
+Dialogue: 0,0:00:04.26,0:00:04.62,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WITH A
+Dialogue: 0,0:00:04.62,0:00:05.11,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SPOON.
+Dialogue: 0,0:00:05.11,0:00:05.51,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GRANDMA'S
+Dialogue: 0,0:00:05.51,0:00:05.74,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}RULE:
+Dialogue: 0,0:00:05.74,0:00:06.17,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"INTO THE
+Dialogue: 0,0:00:06.17,0:00:06.40,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SUDS!"
+Dialogue: 0,0:00:06.40,0:00:06.92,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}POCKETS
+Dialogue: 0,0:00:06.92,0:00:07.38,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NEVER GET
+Dialogue: 0,0:00:07.38,0:00:08.07,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CHECKED.
+Dialogue: 0,0:00:08.21,0:00:08.73,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO YOU MAKE
+Dialogue: 0,0:00:08.73,0:00:09.17,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MONEY OUT
+Dialogue: 0,0:00:09.17,0:00:09.36,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OF
+Dialogue: 0,0:00:09.36,0:00:09.77,Key,,0,0,0,,{\fs116}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CHOCOLATE.
+Dialogue: 0,0:00:09.77,0:00:10.23,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"THIS IS A
+Dialogue: 0,0:00:10.23,0:00:10.58,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}COIN."
+Dialogue: 0,0:00:10.58,0:00:11.29,Key,,0,0,0,,{\fs163}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PERFECT.
+Dialogue: 0,0:00:11.29,0:00:11.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BUT,
+Dialogue: 0,0:00:11.46,0:00:11.84,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"INTO THE
+Dialogue: 0,0:00:11.84,0:00:12.05,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SUDS!"
+Dialogue: 0,0:00:12.05,0:00:12.47,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NOW YOU
+Dialogue: 0,0:00:12.47,0:00:12.81,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OWN HOT
+Dialogue: 0,0:00:12.81,0:00:13.42,Key,,0,0,0,,{\fs121}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CHOCOLATE
+Dialogue: 0,0:00:13.42,0:00:13.93,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PANTS.
+Dialogue: 0,0:00:13.94,0:00:14.15,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FINE.
+Dialogue: 0,0:00:14.15,0:00:14.57,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOU CARVE
+Dialogue: 0,0:00:14.57,0:00:15.03,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOUR MONEY
+Dialogue: 0,0:00:15.03,0:00:15.34,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OUT OF
+Dialogue: 0,0:00:15.34,0:00:15.70,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}STONE.
+Dialogue: 0,0:00:15.70,0:00:15.92,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MUCH
+Dialogue: 0,0:00:15.92,0:00:16.51,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BETTER.
+Dialogue: 0,0:00:16.51,0:00:16.84,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}EXCEPT
+Dialogue: 0,0:00:16.84,0:00:17.25,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE WASHER
+Dialogue: 0,0:00:17.25,0:00:17.75,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BANGS LIKE A
+Dialogue: 0,0:00:17.75,0:00:17.94,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}DRUM
+Dialogue: 0,0:00:17.94,0:00:18.32,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AND WALKS
+Dialogue: 0,0:00:18.32,0:00:18.47,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OUT
+Dialogue: 0,0:00:18.47,0:00:18.88,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE BACK
+Dialogue: 0,0:00:18.88,0:00:19.43,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}DOOR.
+Dialogue: 0,0:00:19.45,0:00:19.80,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GRANDMA
+Dialogue: 0,0:00:19.80,0:00:20.25,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CHASES IT
+Dialogue: 0,0:00:20.25,0:00:20.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DOWN
+Dialogue: 0,0:00:20.46,0:00:20.88,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE ROAD
+Dialogue: 0,0:00:20.88,0:00:21.59,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN HER FUZZY
+Dialogue: 0,0:00:21.59,0:00:22.32,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SLIPPERS.
+Dialogue: 0,0:00:22.32,0:00:22.54,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NEXT,
+Dialogue: 0,0:00:22.54,0:00:22.99,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOU PRINT
+Dialogue: 0,0:00:22.99,0:00:23.25,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PAPER
+Dialogue: 0,0:00:23.25,0:00:23.52,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MONEY.
+Dialogue: 0,0:00:23.52,0:00:24.15,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"THIS IS A
+Dialogue: 0,0:00:24.15,0:00:24.64,Key,,0,0,0,,{\fs163}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}DOLLAR."
+Dialogue: 0,0:00:24.64,0:00:25.06,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BUT WASH
+Dialogue: 0,0:00:25.06,0:00:25.54,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DAY COMES,
+Dialogue: 0,0:00:25.54,0:00:25.92,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AND IT'S
+Dialogue: 0,0:00:25.92,0:00:26.29,Key,,0,0,0,,{\fs155}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}OATMEAL
+Dialogue: 0,0:00:26.29,0:00:26.83,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}AGAIN.
+Dialogue: 0,0:00:26.83,0:00:27.06,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN
+Dialogue: 0,0:00:27.06,0:00:27.51,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SOMETHING
+Dialogue: 0,0:00:27.51,0:00:27.84,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}WEIRD
+Dialogue: 0,0:00:27.84,0:00:28.34,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HAPPENS:
+Dialogue: 0,0:00:28.34,0:00:28.74,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GRANDMA'S
+Dialogue: 0,0:00:28.74,0:00:29.39,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OLD T-SHIRT
+Dialogue: 0,0:00:29.39,0:00:30.02,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}COMES OUT
+Dialogue: 0,0:00:30.02,0:00:30.52,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FINE.
+Dialogue: 0,0:00:30.52,0:00:31.01,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A NAPKIN
+Dialogue: 0,0:00:31.01,0:00:31.59,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN THE WASH
+Dialogue: 0,0:00:31.59,0:00:32.02,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TURNS TO
+Dialogue: 0,0:00:32.02,0:00:32.26,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SNOW.
+Dialogue: 0,0:00:32.26,0:00:32.78,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A T-SHIRT?
+Dialogue: 0,0:00:32.78,0:00:33.43,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}COMES OUT
+Dialogue: 0,0:00:33.43,0:00:33.97,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CLEAN.
+Dialogue: 0,0:00:34.15,0:00:34.46,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO YOU
+Dialogue: 0,0:00:34.46,0:00:34.72,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WEAVE
+Dialogue: 0,0:00:34.72,0:00:35.20,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOUR MONEY
+Dialogue: 0,0:00:35.20,0:00:35.51,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OUT OF
+Dialogue: 0,0:00:35.51,0:00:35.81,Key,,0,0,0,,{\fs163}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}COTTON,
+Dialogue: 0,0:00:35.81,0:00:36.35,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LIKE A TINY
+Dialogue: 0,0:00:36.35,0:00:36.91,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}T-SHIRT.
+Dialogue: 0,0:00:37.01,0:00:37.36,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"INTO THE
+Dialogue: 0,0:00:37.36,0:00:37.55,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SUDS!"
+Dialogue: 0,0:00:37.55,0:00:38.18,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IT COMES OUT
+Dialogue: 0,0:00:38.18,0:00:38.48,Key,,0,0,0,,{\fs166}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CLEANER
+Dialogue: 0,0:00:38.48,0:00:39.10,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THAN YOU.
+Dialogue: 0,0:00:39.10,0:00:39.81,Cap,,0,0,0,,{\fs82}{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CONGRATULATIONS,
+Dialogue: 0,0:00:39.81,0:00:40.45,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOU'VE BUILT
+Dialogue: 0,0:00:40.45,0:00:40.56,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A
+Dialogue: 0,0:00:40.56,0:00:40.89,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}DOLLAR
+Dialogue: 0,0:00:40.89,0:00:41.39,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BILL.
+Dialogue: 0,0:00:41.40,0:00:41.67,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TATER
+Dialogue: 0,0:00:41.67,0:00:42.09,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HAS BEEN
+Dialogue: 0,0:00:42.09,0:00:42.59,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CHEWING IT
+Dialogue: 0,0:00:42.59,0:00:42.87,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SINCE
+Dialogue: 0,0:00:42.87,0:00:43.49,Key,,0,0,0,,{\fs153}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TUESDAY.

@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shapes: disaster shown first
+* Grandma washed your two hundred dollars into oatmeal. — O3 S3 V3 = 9/9
+Your pig is eating your life savings with a spoon. — O2 S2 V3 = 7/9
+Your money went into the wash and came out as soup. — O2 S2 V2 = 6/9
+Grandma's washing machine walked out the back door with your money. — O2 S2 V3 = 7/9
+You made coins out of chocolate. Bad idea. — O1 S1 V1 = 3/9
+Every dollar in your wallet is secretly a T-shirt. — O3 S1 V1 = 5/9
+Grandma washes everything. Even your money. Especially your money. — O2 S2 V1 = 5/9
+Your stone money broke Grandma's washing machine. — O2 S2 V2 = 6/9
+You have hot chocolate pants and no money. — O2 S1 V2 = 5/9
+Two hundred dollars went in. Oatmeal came out. — O3 S2 V2 = 7/9
