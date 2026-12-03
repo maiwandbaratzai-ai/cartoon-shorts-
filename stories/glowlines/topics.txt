@@ -1,0 +1,11 @@
+# Topic lab 2026-12-03 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 6 The Heist
+* Why road lines glow in your headlights (the paint is sprinkled with millions of tiny glass beads: light goes in, bounces off the back and returns straight to the driver) — S3 $3 X2 F3 = 8/9
+Why stop signs shine at night (the same glass-bead trick, in the sign sheeting) — S2 $2 X1 F3 = 5/9
+Why bike reflectors look like little pyramids — S2 $2 X1 F2 = 5/9
+Why highway lights are orange — S2 $1 X1 F3 = 4/9
+Why some roads have little raised bumps between lanes — S1 $2 X1 F3 = 4/9
+Why lane lines are dashed, not solid — S1 $2 X1 F3 = 4/9
+Why tunnels have different lights at the entrance (eyes adjust) — S3 $3 X2 F2 = 8/9 (F2, saved)
+Why your car's headlights tilt down — S1 $2 X1 F3 = 4/9
+Why road lines disappear in heavy rain — S2 $3 X2 F2 = 7/9
+Why reflective vests have silver stripes — S1 $2 X1 F2 = 4/9

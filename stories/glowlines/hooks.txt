@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: a secret crime in progress
+* Carla's gang robbed a road-paint truck for forty sacks of diamonds. — O3 S3 V3 = 9/9
+A monkey lookout wanted one stolen diamond for a ring. — O2 S2 V2 = 6/9
+The getaway van drove home with its headlights off. Bad idea. — O2 S2 V2 = 6/9
+Forty sacks of "diamonds" left a glowing trail to the hideout. — O2 S3 V2 = 7/9 (spends the twist, skipped)
+The town's road-paint truck carried a fortune every night. — O3 S2 V1 = 6/9
+Carla's van ate a mailbox, a cornfield and a birthday cake. — O2 S1 V3 = 6/9
+Sheriff Dot found the robbers by switching on her headlights. — O2 S2 V1 = 5/9
+Twelve miles of stolen diamonds trickled out of one sack. — O2 S2 V2 = 6/9
+Every night, a truck sprinkled sparkly stuff on Highway Six. — O3 S1 V2 = 6/9
+The Sparkle Gang's plan: nobody sees the dark. — O2 S1 V1 = 4/9

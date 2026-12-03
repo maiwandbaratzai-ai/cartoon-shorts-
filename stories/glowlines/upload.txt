@@ -1,0 +1,15 @@
+Platform: TikTok
+Type: story
+Title: Road Line Glitter: The Worst Diamond Heist
+Description: Carla's gang robs the road-paint depot for forty sacks of "diamonds" and makes its getaway with the headlights off — but one sack has a hole, and Sheriff Dot only needs her headlights. 
+Hashtags: #roadtrip #howthingswork #animation #heist #storytime
+Caption question: Did you know road lines are full of tiny glass balls? Yes or no 👇
+Pinned comment: What would YOU have stolen from the paint depot instead? 🐒✨
+Hook: Carla's gang robbed a road-paint truck for forty sacks of diamonds.
+Topic score: 8/9 F3
+Hook score: 9/9
+Script score: 25/30
+Jokes: 14
+Engine: The Heist
+Detail: min 1476 / wide 1495
+Guidelines: pass

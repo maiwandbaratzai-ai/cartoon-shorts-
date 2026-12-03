@@ -1,0 +1,14 @@
+L0 visual: Carla's gang hauls forty sacks of "diamonds" off a road-paint truck at night
+L1 character: Bongo the monkey lookout only wants one diamond, for a ring
+L3 character: Carla calls the sparkle on the road "littering money!"
+L4 rule-of-three: Twitch cuts the fence, Carla grabs the sacks, Bongo eats a sandwich
+L6 character: the getaway plan — headlights off, catchphrase "Nobody sees the dark!"
+L7 deadpan: it worked for nine seconds
+L8 rule-of-three: the van eats a mailbox, a cornfield, and somebody's birthday cake
+L9 failed-fix: headlights on — the brand-new plain lines are still invisible
+L10 misdirection: meanwhile, one sack has a hole
+L11 comparison: the "diamonds" trickle out for twelve miles like a leaky salt shaker
+L13 visual: a glowing trail lights up all the way to the hideout in the sheriff's headlights
+L16 comparison: the glass beads shine back like a cat's eyes in your flashlight
+L18 callback: "Nobody sees the dark," Carla sighs from the back of the sheriff's car
+L19 callback: Bongo gets his ring — one glass bead — and has never been happier
