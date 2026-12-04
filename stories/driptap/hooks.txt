@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: someone doing something insane for an unknown reason
+* Wren left all nine taps dripping. Her duck brought an umbrella. — O3 S2 V3 = 8/9
+Wren opened every tap in her house on the coldest night. — O3 S2 V2 = 7/9
+On the coldest night in fifty years, Duke's ceiling became a fountain. — O2 S3 V2 = 7/9 (spends the payoff)
+Nine taps dripped all night, and Wren slept like a baby. — O2 S1 V2 = 5/9
+Wren's landlord taped her taps shut. She peeled the tape off. — O2 S2 V2 = 6/9
+A duck held an umbrella over a kitchen sink all night. — O2 S1 V3 = 6/9
+Wren paid for water she never drank, nine taps at a time. — O2 S2 V1 = 5/9
+Duke's living room turned into an ice rink overnight. — O2 S2 V3 = 7/9 (spends the ending)
+The whole street called her Drippy Wren. — O1 S1 V1 = 3/9
+Wren's soda bottle fired its cap into her landlord's hat. — O2 S1 V3 = 6/9

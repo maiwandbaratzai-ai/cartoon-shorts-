@@ -1,0 +1,13 @@
+L0 visual: nine taps dripping and her duck holding an umbrella over the sink
+L1 deadpan: so cold the snowman knocks on the window and asks to come inside
+L2 character: Grubb's catchphrase "You're watering the sink!" as he counts drops into a bucket
+L3 failed-fix: he tapes every tap shut; Wren peels the tape off — drip
+L4 specific: Duke cranks his taps shut with a wrench as big as he is
+L5 deadpan: his water bill is zero dollars and he frames it on the wall
+L6 character: the whole street calls her Drippy Wren; Puddles the duck just wants a pond
+L8 misdirection: the open bottle grows a harmless ice candle, the capped one shoots Grubb's hat off
+L9 callback: "You're watering the porch!" — Grubb misreads the proof completely
+L10 comparison: Duke's walls groan like a walrus with a tummy ache
+L11 escalation: at 3 a.m. his kitchen ceiling sprays like a shaken soda
+L12 explanation: a shut pipe has nowhere to grow; a dripping tap leaves it a door
+L15 callback: Puddles finally has his pond (Duke's frozen living room) and Grubb slides in on his back

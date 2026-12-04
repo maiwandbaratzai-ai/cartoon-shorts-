@@ -1,0 +1,11 @@
+# Topic lab 2026-12-04 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 10 The Weird Choice That Was Right
+* Why people leave the kitchen tap dripping on freezing nights (water grows when it freezes; ice plugs a shut pipe and the trapped water has nowhere to go, so the pipe splits; an open tap gives it a way out and keeps it moving) — S3 $3 X3 F3 = 9/9
+Why fire hydrants have five-sided nuts — S3 $3 X3 F3 = 9/9 (saved for the Loophole video)
+Why gas pump hoses snap off when you drive away — S3 $3 X3 F3 = 9/9 (saved for the Complaint Desk video)
+Why sink pipes have a U-bend — S3 $2 X2 F2 = 7/9 (saved for the Upgrade video)
+Why delivery boxes have wavy paper inside — S2 $2 X3 F3 = 7/9 (saved for the Overconfident Expert video)
+Why ice skates have a groove under the blade — S3 $2 X2 F2 = 7/9 (too close to the shaved tires of 12-01)
+Why mittens are warmer than gloves — S2 $1 X1 F3 = 4/9
+Why snow shovels are curved — S1 $1 X1 F2 = 3/9
+Why car batteries die on cold mornings — S2 $2 X1 F2 = 5/9
+Why ATMs give your card back before the cash — S3 $3 X1 F3 = 7/9 (low spectacle)
