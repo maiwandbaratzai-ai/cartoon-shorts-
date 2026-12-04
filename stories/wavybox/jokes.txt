@@ -1,0 +1,13 @@
+L0 visual: a tower of Lord Flatley's glossy boxes folds and ten thousand presents come out flat as pancakes
+L1 deadpan: the trucks leave at dawn — and every pancake has a name tag
+L2 character: "Flat is fancy!" — he irons every box smooth, inside and out
+L3 misdirection: Kiko brings her wavy paper; he uses it as a fan
+L4 character: Biscuit the warehouse cat only wants to sit in the biggest box
+L5 comparison: his boxes shine like piano keys
+L7 comparison: the bottom box bulges like a muffin, then sits down like a tired camel
+L8 escalation: the whole tower folds; teddy bears squeeze out flat as cookies
+L9 failed-fix: Flatley's fix, thicker paper, only folds louder
+L10 escalation: Kiko's forty wavy boxes hold a forklift parked on top
+L11 explanation: each little wave is a tiny arch, like a bridge inside the paper
+L14 callback: "Flat is floppy," Flatley whispers — his catchphrase flipped
+L15 callback: Biscuit finally gets the biggest box — Flatley's — and it folds flat under him

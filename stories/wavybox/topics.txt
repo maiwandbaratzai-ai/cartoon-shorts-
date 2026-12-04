@@ -1,0 +1,11 @@
+# Topic lab 2026-12-04 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 7 The Overconfident Expert
+* Why delivery boxes have wavy paper inside (the waves are a row of tiny arches glued between two flat sheets; pushed down, each arch hands the weight to its neighbours, so a light box holds a tall stack; a flat sheet just folds) — S2 $3 X3 F3 = 8/9 (stakes: a whole Christmas of presents squashed)
+Why egg cartons have bumps — S1 $1 X1 F3 = 3/9
+Why tape has a pull tab — S0 $0 X0 F3 = 0/9
+Why packing peanuts are shaped like an S — S2 $1 X1 F2 = 4/9
+Why bubble wrap has bubbles — S1 $1 X1 F3 = 3/9
+Why paper bags have flat bottoms — S2 $1 X1 F3 = 5/9
+Why pizza boxes have holes in the lid — S2 $1 X1 F3 = 5/9
+Why cereal boxes are tall and thin — S2 $1 X1 F3 = 5/9
+Why mailboxes have a little flag — S1 $1 X0 F2 = 2/9
+Why boxes have a "this side up" arrow — S1 $2 X2 F3 = 6/9

@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: the disaster shown first
+* Lord Flatley's famous boxes turned ten thousand presents into pancakes. — O3 S3 V3 = 9/9
+A forklift parked on top of Kiko's paper boxes. Nothing happened. — O3 S1 V2 = 6/9
+Forty boxes high, the bottom one sat down like a tired camel. — O2 S2 V2 = 6/9
+Every teddy bear in the warehouse came out flat as a cookie. — O2 S2 V2 = 6/9
+Lord Flatley ironed ten thousand boxes smooth. Christmas nearly cancelled. — O2 S3 V1 = 6/9
+The intern's wavy paper held a forklift. The famous boxes held nothing. — O2 S2 V1 = 5/9 (answers itself)
+A cat finally got the biggest box. It folded flat. — O2 S1 V2 = 5/9
+Kiko folded paper into tiny waves. Her boss used it as a fan. — O2 S1 V2 = 5/9
+Ten thousand presents, one night, and a box that couldn't stand up. — O2 S3 V1 = 6/9
+The Christmas trucks were loaded with pancakes. — O3 S2 V1 = 6/9
