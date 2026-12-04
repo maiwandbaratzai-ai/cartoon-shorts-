@@ -1,0 +1,12 @@
+L0 visual: a gas pump bounces down the street behind Mr. Pinch's car with a cat asleep on top
+L1 deadpan: the pump is full of gas and Mr. Pinch is too busy with his donut to notice
+L3 deadpan: Mrs. Oakley drives off with the nozzle in and her hose snaps right off
+L4 failed-fix: Marvin chains every hose to every pump — catchphrase "Consider it welded!"
+L5 character: Diesel the cat only wants to nap on warm Pump Four
+L6 comparison: the pump comes along behind the car like a dog on a leash
+L7 deadpan: complaint two: "A gas pump followed me home!"
+L8 escalation: forty bolts on every pump, and the catchphrase again
+L10 comparison: the hose stretches like bubblegum and slingshots the ice cream truck into the car wash
+L12 comparison: the little ring snaps in half and both halves slam shut like a clam
+L13 rule-of-three: you lose a hose. Not a pump. Not a truck.
+L14 callback: Diesel sleeps on Pump Four, Mr. Pinch forgets the nozzle AGAIN — snap, the ring does its job and the pump stays put

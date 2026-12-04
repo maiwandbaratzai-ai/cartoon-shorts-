@@ -1,0 +1,36 @@
+# Author: Maiwand (github.com/maiwandbaratzai-ai) — cartoon-shorts
+import sys, os; KIT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, KIT + '/tools')
+from audiolib import *
+TM = init(os.path.dirname(os.path.abspath(__file__)))
+D = TM['frames'] / 30
+F = lambda fr: fr / 30
+def bump(): return (thunk(140, 0.12, 0.4) * 0.8).astype(np.float32)
+def stretchy(d=1.2):
+    n = int(d * SR); t = np.arange(n) / SR; f = 120 + 500 * (t / d) ** 2; return (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.3 * env(n, 0.05, 0.1)).astype(np.float32)
+bed(0, F(900), 'quirky', 1.0, 128)
+bed(F(900), F(1166), 'tension', 0.95, 120)
+bed(F(1172), D, 'quirky', 1.0, 124)
+# ambience: night traffic hum, the canopy lights buzzing, a car wash in the distance
+place(sfx, hum(D) * 0.07, 0, 0.3); place(sfx, lp_fast(noise(D), 600) * 0.05, 0, 0.4)
+place(sfx, engine(6.2, 40) * 0.5, 0, 0.3)
+for k in range(14): place(sfx, bump(), 0.1 + k * 0.42, 0.35)
+gag(scrape(1.0), WS(0, 'chased'), 0.4); gag(meow(), WS(0, 'cat'), 0.5)
+gag(water(0.8), WS(1, 'sloshed'), 0.5); gag(chew(0.9), WS(1, 'busy'), 0.45)
+place(sfx, whoosh(0.5), F(182), 0.3); gag(bell(1046), WS(2, 'window'), 0.4)
+gag(flip(), WS(3, 'complaint'), 0.4); place(sfx, engine(1.5, 46) * 0.5, WS(3, 'drove'), 0.35); gag(pop(), WS(3, 'snapped'), 0.7); place(sfx, sub(0.3, 60), WS(3, 'snapped'), 0.4)
+gag(stomp(0.5), WS(4, 'broken'), 0.5); gag(clink(3), WS(4, 'chained'), 0.6); gag(stamp(), WS(4, 'welded'), 0.5)
+gag(meow(), WS(5, 'nap'), 0.45); gag(snore(1.0), WS(5, 'four'), 0.4)
+place(sfx, engine(2.0, 44) * 0.5, WS(6, 'drove'), 0.35); gag(crash(0.8), WS(6, 'pump'), 0.6); place(sfx, boom(0.8) * 0.5, WS(6, 'pump'), 0.4); place(sfx, sub(0.5, 48), WS(6, 'pump'), 0.6); gag(bark(), WS(6, 'leash'), 0.35)
+gag(flip(), WS(7, 'complaint'), 0.4); gag(boing(200, 0.5), WS(7, 'home'), 0.45)
+for k in range(8): place(sfx, clink(1) * 0.6, WS(8, 'bolted') + k * 0.14, 0.35)
+countup(WS(8, 'forty') - 0.3, WS(8, 'forty') + 0.4, 0.5); gag(stamp(), WS(8, 'welded'), 0.5)
+gag(scratch(), WS(9, 'worse'), 0.45); gag(bell(1568), WS(9, 'ice'), 0.35); gag(bell(1318), WS(9, 'ice') + 0.15, 0.35); place(sfx, engine(1.6, 50) * 0.5, WS(9, 'drove'), 0.35)
+gag(stretchy(1.3), WS(10, 'stretched'), 0.6); gag(slide(False, 0.4), WS(10, 'slingshot'), 0.5)
+place(music, np.zeros(1, np.float32), WS(10, 'slingshot') - 0.2, 0); gag(crash(1.2), WS(10, 'wash'), 0.8); place(sfx, sub(0.6, 45), WS(10, 'wash'), 0.6); place(sfx, splash(1.2) * 0.6, WS(10, 'wash') + 0.1, 0.4)
+place(sfx, riser(1.2), WS(11, 'granny') - 1.0, 0.35); place(sfx, drop(), WS(11, 'granny'), 0.45); gag(ting(), WS(11, 'ring'), 0.5)
+place(sfx, whoosh(0.5), F(1166), 0.3); gag(snap(), WS(12, 'snaps'), 0.6); place(music, np.zeros(1, np.float32), WS(12, 'slam') - 0.25, 0); gag(thunk(160, 0.2, 0.6), WS(12, 'slam'), 0.6); gag(thunk(150, 0.2, 0.6), WS(12, 'slam') + 0.12, 0.5)
+place(sfx, whoosh(0.5) * 0.8, F(1267), 0.3); gag(pop(), WS(13, 'lose'), 0.5); gag(ting(), WS(13, 'not'), 0.4); gag(bell(1318), WS(13, 'truck'), 0.4)
+gag(snore(1.2), WS(14, 'slept'), 0.45); place(sfx, engine(1.5, 46) * 0.5, WS(14, 'drove'), 0.35)
+gag(snap(), WS(14, 'snap'), 0.8); place(sfx, thunk(130, 0.25, 0.7), WS(14, 'snap'), 0.6); place(sfx, sub(0.4, 50), WS(14, 'snap'), 0.5)
+button(D - 0.05, 'quirky', 0.9)
+mixdown()

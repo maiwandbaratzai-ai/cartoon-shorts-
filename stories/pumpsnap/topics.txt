@@ -1,0 +1,11 @@
+# Topic lab 2026-12-04 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 5 The Complaint Desk
+* Why gas pump hoses have a joint that snaps off (a breakaway coupling: if a driver forgets the nozzle and drives away, the hose snaps there on purpose and both halves seal shut, so the pump isn't ripped out and nothing spills) — S3 $3 X3 F3 = 9/9
+Why gas pump nozzles click off by themselves — S2 $2 X1 F3 = 5/9
+Why gas stations have a car wash next door — S0 $1 X1 F2 = 2/9
+Why gas pumps have a rubber boot on the nozzle — S2 $2 X1 F3 = 5/9
+Why gas station roofs are so high — S2 $1 X1 F3 = 4/9
+Why there's a little arrow next to the fuel gauge — S2 $1 X0 F3 = 3/9
+Why gas prices end in nine-tenths of a cent — S2 $2 X1 F3 = 6/9
+Why tire air machines hiss — S1 $1 X1 F2 = 3/9
+Why gas stations have big posts around the pumps — S2 $3 X2 F3 = 7/9 (close cousin, less surprising)
+Why windshield squeegees are at every pump — S0 $1 X1 F3 = 2/9

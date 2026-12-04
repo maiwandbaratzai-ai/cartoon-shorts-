@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: the disaster shown first
+* A gas pump chased Mr. Pinch's car. A cat rode it. — O3 S3 V3 = 9/9
+Mr. Pinch drove home with a gas pump on a leash. — O3 S2 V2 = 7/9
+Marvin chained every gas hose on. Then the pumps went for a walk. — O2 S2 V2 = 6/9
+An ice cream truck got slingshot into a car wash. — O2 S2 V3 = 7/9 (spends the climax)
+Forty bolts held the pump. The hose did not agree. — O2 S2 V1 = 5/9
+A gas station clerk welded every hose to every pump. — O1 S1 V1 = 3/9
+Pump Four left the gas station at forty miles an hour. — O3 S2 V1 = 6/9
+A cat napped on a gas pump all the way to Main Street. — O2 S1 V2 = 5/9
+Mrs. Oakley's hose snapped off, and she was furious. — O1 S1 V2 = 4/9
+Granny Pearl fixed a gas station with one silver ring. — O2 S1 V1 = 4/9

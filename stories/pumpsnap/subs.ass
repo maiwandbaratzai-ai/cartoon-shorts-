@@ -1,0 +1,145 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,116,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,11,4,2,43,173,520,1
+Style: Key,Poppins,168,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,14,5,2,43,173,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.24,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A
+Dialogue: 0,0:00:00.24,0:00:00.52,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}GAS
+Dialogue: 0,0:00:00.52,0:00:00.79,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PUMP
+Dialogue: 0,0:00:00.79,0:00:01.33,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CHASED MR.
+Dialogue: 0,0:00:01.33,0:00:01.93,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PINCH'S CAR.
+Dialogue: 0,0:00:01.93,0:00:02.05,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A
+Dialogue: 0,0:00:02.05,0:00:02.36,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CAT
+Dialogue: 0,0:00:02.36,0:00:03.07,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}RODE IT.
+Dialogue: 0,0:00:03.07,0:00:03.33,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FORTY
+Dialogue: 0,0:00:03.33,0:00:03.69,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GALLONS
+Dialogue: 0,0:00:03.69,0:00:04.04,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SLOSHED
+Dialogue: 0,0:00:04.04,0:00:04.35,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}INSIDE.
+Dialogue: 0,0:00:04.35,0:00:04.68,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MR.
+Dialogue: 0,0:00:04.68,0:00:04.95,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PINCH
+Dialogue: 0,0:00:04.95,0:00:05.51,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WAS BUSY
+Dialogue: 0,0:00:05.51,0:00:05.84,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WITH A
+Dialogue: 0,0:00:05.84,0:00:06.37,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}DONUT.
+Dialogue: 0,0:00:06.37,0:00:06.55,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}ONE
+Dialogue: 0,0:00:06.55,0:00:06.79,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HOUR
+Dialogue: 0,0:00:06.79,0:00:07.25,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}EARLIER:
+Dialogue: 0,0:00:07.25,0:00:07.62,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MARVIN'S
+Dialogue: 0,0:00:07.62,0:00:08.06,Key,,0,0,0,,{\fs126}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}COMPLAINT
+Dialogue: 0,0:00:08.06,0:00:08.48,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WINDOW
+Dialogue: 0,0:00:08.48,0:00:09.32,Cap,,0,0,0,,{\fs107}{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AT GULP-N-GO.
+Dialogue: 0,0:00:09.35,0:00:09.74,Key,,0,0,0,,{\fs126}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}COMPLAINT
+Dialogue: 0,0:00:09.74,0:00:09.91,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}ONE:
+Dialogue: 0,0:00:09.91,0:00:10.08,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MRS.
+Dialogue: 0,0:00:10.08,0:00:10.42,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OAKLEY
+Dialogue: 0,0:00:10.42,0:00:10.83,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DROVE OFF
+Dialogue: 0,0:00:10.83,0:00:11.04,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WITH
+Dialogue: 0,0:00:11.04,0:00:11.49,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE NOZZLE
+Dialogue: 0,0:00:11.49,0:00:11.62,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN.
+Dialogue: 0,0:00:11.62,0:00:11.93,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HER
+Dialogue: 0,0:00:11.93,0:00:12.14,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}HOSE
+Dialogue: 0,0:00:12.14,0:00:12.54,Key,,0,0,0,,{\fs161}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SNAPPED
+Dialogue: 0,0:00:12.54,0:00:12.97,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OFF.
+Dialogue: 0,0:00:13.06,0:00:13.61,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"YOUR HOSES
+Dialogue: 0,0:00:13.61,0:00:13.81,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ARE
+Dialogue: 0,0:00:13.81,0:00:14.22,Key,,0,0,0,,{\fs152}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}BROKEN!"
+Dialogue: 0,0:00:14.22,0:00:14.38,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO
+Dialogue: 0,0:00:14.38,0:00:14.73,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MARVIN
+Dialogue: 0,0:00:14.73,0:00:15.12,Key,,0,0,0,,{\fs163}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CHAINED
+Dialogue: 0,0:00:15.12,0:00:15.42,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}EVERY
+Dialogue: 0,0:00:15.42,0:00:15.67,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}HOSE
+Dialogue: 0,0:00:15.67,0:00:15.83,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ON.
+Dialogue: 0,0:00:15.83,0:00:16.69,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"CONSIDER IT
+Dialogue: 0,0:00:16.69,0:00:17.30,Key,,0,0,0,,{\fs153}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}WELDED!"
+Dialogue: 0,0:00:17.30,0:00:17.59,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}DIESEL
+Dialogue: 0,0:00:17.59,0:00:17.77,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:17.77,0:00:18.04,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CAT
+Dialogue: 0,0:00:18.04,0:00:18.25,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ONLY
+Dialogue: 0,0:00:18.25,0:00:18.55,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WANTED
+Dialogue: 0,0:00:18.55,0:00:18.94,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}TO NAP
+Dialogue: 0,0:00:18.94,0:00:19.29,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ON WARM
+Dialogue: 0,0:00:19.29,0:00:19.57,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PUMP
+Dialogue: 0,0:00:19.57,0:00:20.05,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FOUR.
+Dialogue: 0,0:00:20.06,0:00:20.48,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN MR.
+Dialogue: 0,0:00:20.48,0:00:21.01,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PINCH DROVE
+Dialogue: 0,0:00:21.01,0:00:21.19,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OFF,
+Dialogue: 0,0:00:21.19,0:00:21.74,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NOZZLE IN.
+Dialogue: 0,0:00:21.74,0:00:21.93,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:21.93,0:00:22.36,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PUMP
+Dialogue: 0,0:00:22.36,0:00:22.82,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FOLLOWED
+Dialogue: 0,0:00:22.82,0:00:23.33,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LIKE A DOG
+Dialogue: 0,0:00:23.33,0:00:23.57,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ON A
+Dialogue: 0,0:00:23.57,0:00:24.10,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}LEASH.
+Dialogue: 0,0:00:24.12,0:00:24.53,Key,,0,0,0,,{\fs126}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}COMPLAINT
+Dialogue: 0,0:00:24.53,0:00:24.71,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TWO:
+Dialogue: 0,0:00:24.71,0:00:24.81,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"A
+Dialogue: 0,0:00:24.81,0:00:24.99,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}GAS
+Dialogue: 0,0:00:24.99,0:00:25.21,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PUMP
+Dialogue: 0,0:00:25.21,0:00:25.59,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FOLLOWED
+Dialogue: 0,0:00:25.59,0:00:26.12,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ME HOME!"
+Dialogue: 0,0:00:26.12,0:00:26.26,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SO
+Dialogue: 0,0:00:26.26,0:00:26.58,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MARVIN
+Dialogue: 0,0:00:26.58,0:00:26.90,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BOLTED
+Dialogue: 0,0:00:26.90,0:00:27.18,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}EVERY
+Dialogue: 0,0:00:27.18,0:00:27.41,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PUMP
+Dialogue: 0,0:00:27.41,0:00:27.73,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DOWN.
+Dialogue: 0,0:00:27.73,0:00:28.12,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FORTY
+Dialogue: 0,0:00:28.12,0:00:28.63,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}BOLTS EACH.
+Dialogue: 0,0:00:28.63,0:00:29.45,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}"CONSIDER IT
+Dialogue: 0,0:00:29.45,0:00:29.99,Key,,0,0,0,,{\fs153}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}WELDED!"
+Dialogue: 0,0:00:29.99,0:00:30.55,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN IT GETS
+Dialogue: 0,0:00:30.55,0:00:30.90,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}WORSE.
+Dialogue: 0,0:00:30.90,0:00:31.28,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AN ICE
+Dialogue: 0,0:00:31.28,0:00:31.53,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}CREAM
+Dialogue: 0,0:00:31.53,0:00:31.90,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TRUCK
+Dialogue: 0,0:00:31.90,0:00:32.43,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}DROVE OFF,
+Dialogue: 0,0:00:32.43,0:00:33.10,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NOZZLE IN.
+Dialogue: 0,0:00:33.10,0:00:33.25,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:33.25,0:00:33.45,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}HOSE
+Dialogue: 0,0:00:33.45,0:00:33.82,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}STRETCHED
+Dialogue: 0,0:00:33.82,0:00:34.08,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}LIKE
+Dialogue: 0,0:00:34.08,0:00:34.45,Key,,0,0,0,,{\fs118}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}BUBBLEGUM.
+Dialogue: 0,0:00:34.45,0:00:34.75,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THE
+Dialogue: 0,0:00:34.75,0:00:35.04,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TRUCK
+Dialogue: 0,0:00:35.04,0:00:35.41,Key,,0,0,0,,{\fs133}{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}SLINGSHOT
+Dialogue: 0,0:00:35.41,0:00:35.92,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}INTO THE CAR
+Dialogue: 0,0:00:35.92,0:00:36.38,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}WASH.
+Dialogue: 0,0:00:36.71,0:00:36.91,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}THEN
+Dialogue: 0,0:00:36.91,0:00:37.19,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}GRANNY
+Dialogue: 0,0:00:37.19,0:00:37.44,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PEARL
+Dialogue: 0,0:00:37.44,0:00:37.72,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HANDED
+Dialogue: 0,0:00:37.72,0:00:38.00,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}MARVIN
+Dialogue: 0,0:00:38.00,0:00:38.38,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}A LITTLE
+Dialogue: 0,0:00:38.38,0:00:38.66,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SILVER
+Dialogue: 0,0:00:38.66,0:00:39.13,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}RING.
+Dialogue: 0,0:00:39.16,0:00:39.57,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IT SNAPS
+Dialogue: 0,0:00:39.57,0:00:39.94,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}IN HALF
+Dialogue: 0,0:00:39.94,0:00:40.44,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}ON PURPOSE,
+Dialogue: 0,0:00:40.44,0:00:40.86,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}AND BOTH
+Dialogue: 0,0:00:40.86,0:00:41.40,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}HALVES SLAM
+Dialogue: 0,0:00:41.40,0:00:41.96,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SHUT LIKE A
+Dialogue: 0,0:00:41.96,0:00:42.43,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}CLAM.
+Dialogue: 0,0:00:42.43,0:00:42.68,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}FORGET
+Dialogue: 0,0:00:42.68,0:00:43.12,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOUR NOZZLE,
+Dialogue: 0,0:00:43.12,0:00:43.55,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}YOU LOSE A
+Dialogue: 0,0:00:43.55,0:00:43.74,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}HOSE.
+Dialogue: 0,0:00:43.74,0:00:43.98,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NOT A
+Dialogue: 0,0:00:43.98,0:00:44.22,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PUMP.
+Dialogue: 0,0:00:44.22,0:00:44.59,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NOT A
+Dialogue: 0,0:00:44.59,0:00:45.08,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}TRUCK.
+Dialogue: 0,0:00:45.22,0:00:45.58,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}DIESEL
+Dialogue: 0,0:00:45.58,0:00:46.13,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SLEPT ON
+Dialogue: 0,0:00:46.13,0:00:46.53,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}PUMP
+Dialogue: 0,0:00:46.53,0:00:46.80,Key,,0,0,0,,{\fscx70\fscy70\t(0,110,\fscx112\fscy112)\t(110,190,\fscx100\fscy100)}FOUR.
+Dialogue: 0,0:00:46.80,0:00:47.05,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}MR.
+Dialogue: 0,0:00:47.05,0:00:47.67,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}PINCH DROVE
+Dialogue: 0,0:00:47.67,0:00:47.98,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}OFF,
+Dialogue: 0,0:00:47.98,0:00:48.62,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}NOZZLE IN.
+Dialogue: 0,0:00:48.62,0:00:49.15,Cap,,0,0,0,,{\fscx86\fscy86\t(0,80,\fscx100\fscy100)}SNAP.
