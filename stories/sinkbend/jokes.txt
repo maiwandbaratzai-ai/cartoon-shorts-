@@ -1,0 +1,12 @@
+L0 visual: Mr. Posh yanks a sink pipe straight and the roses in the vase faint over the rim
+L1 specific: the world's fussiest critic — one sniff can close a hotel
+L2 comparison: "Straight is great!" — he yanks the silly bends out like noodles
+L3 character: Bubbles the hotel pig only wants one bubble bath in the honeymoon suite
+L5 rule-of-three: the wallpaper peels, the cake leans away, the goldfish holds its breath
+L6 failed-fix: Posh pours forty bottles of perfume down the drains
+L7 comparison: now it smells like roses dipped in a garbage truck
+L8 escalation: a sewer mouse climbs out of sink twelve and orders room service
+L9 callback: "Straight is great," he squeaks, holding his nose
+L12 explanation: the puddle in the bend is a cork made of water
+L14 deadpan: she sniffs. Five stars.
+L15 callback: Bubbles finally gets his bubble bath and the mouse gets the bill

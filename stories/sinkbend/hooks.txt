@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: someone doing something insane for an unknown reason
+* Mr. Posh straightened all 300 sink pipes. By night, the roses fainted. — O3 S2 V3 = 8/9
+Mr. Posh yanked the bends out of 300 sink pipes like noodles. — O3 S1 V3 = 7/9
+A sewer mouse climbed out of sink twelve and ordered room service. — O2 S2 V2 = 6/9
+The Grand Swan smelled like roses dipped in a garbage truck. — O2 S2 V1 = 5/9
+Every rose in the Grand Swan Hotel fainted at midnight. — O3 S1 V2 = 6/9
+Mr. Posh poured forty bottles of perfume down his sinks. — O2 S1 V2 = 5/9
+The wedding cake leaned away from the sink. — O2 S1 V2 = 5/9
+One sniff from the critic could close the Grand Swan forever. — O2 S3 V1 = 6/9
+A pig wanted one bubble bath. The hotel almost closed. — O2 S2 V1 = 5/9
+Mr. Posh bent 300 pipes back before breakfast. — O1 S1 V1 = 3/9

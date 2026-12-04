@@ -1,0 +1,11 @@
+# Topic lab 2026-12-04 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 1 The Upgrade
+* Why the pipe under every sink has a U-bend (the bend always holds a little water; that puddle plugs the pipe so the sewer's smell can't climb back up into the room) — S3 $2 X2 F3 = 7/9 (F3: everyone sees it under the kitchen sink)
+Why bathroom sinks have a little hole near the top — S2 $2 X2 F3 = 7/9
+Why toilet seats have a gap in the front — S1 $0 X1 F3 = 2/9
+Why shower curtains blow inward — S2 $0 X1 F3 = 3/9
+Why hotel soap is so tiny — S1 $1 X0 F2 = 2/9
+Why bathtub drains have a little lever — S1 $1 X1 F2 = 3/9
+Why mirrors fog up but not the hotel ones — S2 $1 X1 F2 = 4/9
+Why bathroom fans are loud — S1 $1 X1 F3 = 3/9
+Why tiles have grout lines — S1 $1 X1 F3 = 3/9
+Why taps say C and H in the same places — S1 $1 X1 F3 = 3/9
