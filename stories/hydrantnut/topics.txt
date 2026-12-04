@@ -1,0 +1,11 @@
+# Topic lab 2026-12-04 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 11 The Loophole
+* Why fire hydrants have five-sided nuts (a wrench grips two parallel flat sides; a pentagon has none, so an ordinary or adjustable wrench slips — only the fire department's matching wrench opens it, which stops people draining the street's water pressure that firefighters need) — S3 $3 X3 F3 = 9/9
+Why fire hydrants are painted different colours — S2 $2 X1 F3 = 6/9
+Why fire hydrants stay dry inside in winter — S2 $2 X1 F3 = 6/9
+Why fire hydrant caps are chained on — S1 $1 X1 F3 = 4/9
+Why fire trucks carry their own ladders and water — S1 $2 X2 F2 = 5/9
+Why sprinklers burst when a room gets hot — S2 $3 X2 F2 = 7/9
+Why manhole covers have holes — S1 $1 X1 F3 = 4/9
+Why storm drains have fish painted next to them — S2 $1 X1 F2 = 4/9
+Why water towers are so tall — S2 $2 X2 F2 = 6/9
+Why parking next to a hydrant gets towed — S1 $2 X2 F3 = 6/9

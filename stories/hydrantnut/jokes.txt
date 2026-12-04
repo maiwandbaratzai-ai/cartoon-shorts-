@@ -1,0 +1,13 @@
+L0 visual: Sal cranks a fire hydrant open into a geyser and sells the splash to the neighbours
+L1 character: Peanut the elephant holds the cash but never gets a splash himself
+L3 rule-of-three: gold sunglasses, a velvet pool float, and a hot tub shaped like his own face
+L4 character: catchphrase "Splash for cash!"
+L5 rule-of-three: Elm Street gets a fountain, the bakery gets soup, the library gets a waterfall
+L6 escalation: cousin Benny opens twelve hydrants at once
+L7 escalation: they sell towels, tickets, and the same puddle twice
+L8 failed-fix: Fire Chief Ruth writes forty tickets; Sal folds them into paper boats
+L9 callback: "Splash for cash," Sal shrugs — he can't lose
+L10 deadpan: the bakery oven smokes and the fire hose gives one sad dribble
+L13 visual: Sal's wrench spins and spins on the new hydrant
+L14 deadpan: Chief Ruth doesn't say a word. She points. Five sides.
+L17 callback: Peanut finally gets his splash — from the fire truck, with Sal in it

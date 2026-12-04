@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: a secret crime in progress (Loophole hook may be 15-18 words)
+* Every hot night, Slick Sal cracked open a hydrant and sold splashes. — O3 S2 V3 = 8/9
+Slick Sal sold the town's fire hydrants, one splash at a time. — O3 S2 V2 = 7/9
+An elephant held the cash while Sal sold the splash. — O2 S1 V3 = 6/9
+The library got a waterfall. Sal got a hot tub shaped like his face. — O2 S1 V2 = 5/9
+Twelve fire hydrants gushed on Elm Street, and one man got rich. — O3 S2 V2 = 7/9
+Sal's wrench spun and spun on the new hydrant. — O2 S1 V2 = 5/9 (spends the twist)
+Fire Chief Ruth wrote forty tickets. Sal made paper boats. — O2 S1 V2 = 5/9
+A dollar a splash, forty people in line, every night all summer. — O2 S1 V2 = 5/9
+The fire hose gave one sad dribble. — O3 S3 V1 = 7/9 (spends the stakes)
+Sal opened every fire hydrant in town with one wrench. — O2 S2 V2 = 6/9
