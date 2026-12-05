@@ -1,0 +1,11 @@
+# Topic lab 2026-12-05 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 10 The Weird Choice That Was Right
+* Why power lines are hung saggy on purpose (metal wire shrinks in the cold: a wire strung tight in summer has no slack left on a freezing night and snaps; the droop is room to shrink) — S3 $3 X3 F3 = 9/9 (F3: everyone walks or drives under them every day)
+Why power lines hum — S2 $1 X1 F3 = 4/9
+Why birds can sit on power lines — S2 $1 X1 F3 = 4/9
+Why utility poles have metal staples and tags — S1 $1 X0 F3 = 2/9
+Why big power lines have little balls on them (markers for planes) — S2 $2 X2 F2 = 6/9
+Why power lines have twisted "dog bones" dangling (vibration dampers) — S2 $2 X2 F2 = 6/9
+Why streetlights turn on by themselves — S1 $1 X1 F3 = 3/9
+Why power poles are made of wood — S1 $1 X1 F3 = 3/9
+Why transformers on poles buzz — S1 $1 X1 F3 = 3/9
+Why power lines are on top and phone lines below — S1 $1 X0 F2 = 2/9

@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: someone doing something insane for an unknown reason
+* Lottie's power lines sagged like jump ropes. Her hen swung on them. — O3 S1 V3 = 7/9
+Lottie hung forty miles of power line droopy, on purpose. — O3 S2 V2 = 7/9
+Big Buck's power lines snapped like guitar strings on Christmas Eve. — O2 S3 V2 = 7/9
+The youngest lineworker in Cactus Flats hung every wire loose. — O2 S1 V1 = 4/9
+Boss Marlene called Lottie's power lines a hammock for crows. — O2 S1 V2 = 5/9
+In August, Lottie's wire touched a cactus. By December, it floated. — O3 S1 V2 = 6/9
+Half of Cactus Flats went dark. One droopy street stayed lit. — O3 S3 V1 = 7/9
+Lottie's power lines drooped so low, her hen used them as swings. — O3 S1 V3 = 7/9
+Buck's wires hummed like a violin with a headache. — O2 S2 V1 = 5/9
+Everyone laughed at Droopy Lottie. Until Christmas Eve. — O3 S2 V0 = 5/9
