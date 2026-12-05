@@ -1,0 +1,11 @@
+# Topic lab 2026-12-05 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 9 The Ladder
+* Why jeans have tiny metal dots on the pockets (they are copper rivets: pocket corners are where the stitches tear under a heavy load, so a rivet pins each corner shut — invented for miners stuffing their pockets with gold) — S3 $3 X2 F3 = 8/9 (F3: most viewers are wearing jeans right now)
+Why jeans have a tiny pocket inside the pocket — S2 $1 X1 F3 = 4/9
+Why jeans are blue — S2 $1 X1 F3 = 4/9
+Why jeans have a leather patch on the back — S1 $1 X1 F3 = 3/9
+Why zippers have little numbers — S1 $0 X0 F3 = 1/9
+Why shoelaces have plastic tips — S1 $1 X1 F3 = 3/9
+Why belts have extra holes — S0 $0 X0 F3 = 0/9
+Why hoodies have two strings — S0 $0 X0 F3 = 0/9
+Why backpacks have a pig-snout patch (lash tab for an ice axe) — S2 $1 X1 F3 = 5/9
+Why socks have a gold toe stripe — S1 $1 X0 F2 = 2/9

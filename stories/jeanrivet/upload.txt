@@ -1,0 +1,14 @@
+Platform: YouTube Shorts — Channel A
+Type: story
+Title: Why Jeans Have Tiny Metal Dots
+Description: You're a gold miner, your pants are made from a tent, and Biscuit the mule wants the sugar cube in your pocket. Every fix fails until the last one: tiny copper nails.
+Hashtags: #shorts #jeans #howthingswork #goldrush #animation
+Pinned comment: Check your jeans right now — how many little metal dots do you have? 👖🐴
+Hook: Forty gold nuggets bounced downhill. Your mule thinks they're sugar cubes.
+Topic score: 8/9 F3
+Hook score: 9/9
+Script score: 25/30
+Jokes: 12
+Engine: The Ladder
+Detail: min 1158 / wide 1242
+Guidelines: pass

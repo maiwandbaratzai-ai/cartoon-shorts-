@@ -1,0 +1,12 @@
+L0 misdirection: forty gold nuggets bounce downhill and the mule chases them thinking they're sugar cubes
+L2 specific: mining pants sewn from an old tent
+L3 visual: Biscuit sniffs the pocket for sugar — Chomp. Rip.
+L4 deadpan: sew it twice. "Perfect." (false relief right before the next failure)
+L5 comparison: ten pounds of gold rip the corners like wet paper
+L6 deadpan: "This is a patch." "Much better."
+L7 visual: Biscuit bites the patch off and wears it as a hat
+L8 escalation: a nugget the size of a potato
+L9 escalation: the whole pant leg comes off — now you're mining in shorts
+L11 explanation: corners are where pockets tear; the nail pins each one shut
+L12 rule-of-three: he pulls, pulls harder, sits down — it holds
+L14 callback: Biscuit finally gets his sugar cube and spits out a nugget

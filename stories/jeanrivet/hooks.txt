@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: the disaster shown first
+* Forty gold nuggets bounced downhill. Your mule thinks they're sugar cubes. — O3 S3 V3 = 9/9
+Your pocket just ripped, and a year of gold rolled toward the river. — O2 S3 V3 = 8/9
+Your mule bit your pocket off and wore it as a hat. — O2 S1 V3 = 6/9
+A nugget the size of a potato just tore your pants in half. — O2 S2 V2 = 6/9
+You are mining gold in shorts, because of a mule. — O3 S1 V2 = 6/9
+Every pocket in Gulch City tore at the corners. — O2 S2 V1 = 5/9
+Biscuit the mule pulled. He sat down. The pocket held. — O2 S1 V2 = 5/9
+You hammered nails into your own pants. On purpose. — O3 S1 V2 = 6/9
+Your pants are made from a tent, and they still ripped. — O2 S1 V2 = 5/9
+Ten pounds of gold, one pocket, one hungry mule. — O2 S2 V1 = 5/9
