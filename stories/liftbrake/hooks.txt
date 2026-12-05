@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: someone doing something insane for an unknown reason
+* The Velvet Gang sawed through an elevator cable while riding the elevator. — O3 S3 V3 = 9/9
+The Velvet Gang dropped a stolen safe forty floors, on purpose. — O3 S3 V2 = 8/9
+Boss Velma's whole plan was one word: gravity. — O3 S2 V0 = 5/9
+Three robbers, one safe, one elevator, zero cables. — O2 S3 V1 = 6/9
+Noodle the dachshund pressed every button in the Grand Pinnacle Hotel. — O1 S0 V2 = 3/9
+The elevator stopped between floors twelve and thirteen. Nobody had pressed anything. — O3 S2 V1 = 6/9
+The cable flew up the shaft like a startled snake. — O2 S2 V3 = 7/9
+The police took the stairs to catch the elevator robbers. — O2 S2 V1 = 5/9
+A 900-pound safe rode the elevator down without a cable. — O3 S2 V2 = 7/9
+Twitch hit the elevator floor with a hammer. It didn't care. — O2 S1 V2 = 5/9

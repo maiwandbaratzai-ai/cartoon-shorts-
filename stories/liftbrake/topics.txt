@@ -1,0 +1,11 @@
+# Topic lab 2026-12-05 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 6 The Heist
+* Why an elevator can't fall even if its cable snaps (hidden safety brakes beside the guide rails: if the car moves too fast, they clamp the rails like a seatbelt that locks when you yank it) — S3 $3 X3 F3 = 9/9 (F3: most viewers ride an elevator every week)
+Why elevators have a mirror inside — S2 $0 X1 F3 = 3/9
+Why the elevator door-close button seems to do nothing — S2 $0 X0 F3 = 2/9
+Why escalator handrails move a bit faster than the steps — S2 $1 X1 F3 = 4/9
+Why hotel elevators skip floor 13 — S2 $0 X1 F2 = 3/9
+Why elevator floors have a gap you shouldn't drop keys in — S1 $1 X1 F3 = 3/9
+Why elevators have a phone inside — S1 $1 X0 F3 = 2/9
+Why elevator doors bounce back when they touch you — S2 $2 X1 F3 = 6/9
+Why elevators ding — S1 $0 X0 F3 = 1/9
+Why there's a metal plate with a weight limit — S1 $2 X1 F3 = 5/9

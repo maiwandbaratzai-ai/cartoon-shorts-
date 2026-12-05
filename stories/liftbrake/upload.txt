@@ -1,0 +1,14 @@
+Platform: YouTube Shorts — Channel B
+Type: story
+Title: Why Elevators Can't Fall
+Description: The Velvet Gang sawed through their own elevator cable with a 900-pound safe aboard. Gravity was the plan. The elevator had other ideas.
+Hashtags: #shorts #elevator #howthingswork #heist #animation
+Pinned comment: Be honest: have you ever wondered what happens if an elevator cable snaps? 🐶🛗
+Hook: The Velvet Gang sawed through an elevator cable while riding the elevator.
+Topic score: 9/9 F3
+Hook score: 9/9
+Script score: 26/30
+Jokes: 13
+Engine: The Heist
+Detail: min 20 (inserts) / wide 198
+Guidelines: pass

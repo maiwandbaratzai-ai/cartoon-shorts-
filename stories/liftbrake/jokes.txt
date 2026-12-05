@@ -1,0 +1,13 @@
+L0 visual: the gang saws through the cable of the elevator they are riding in
+L1 specific: the penthouse safe, nine hundred pounds of diamonds
+L2 rule-of-three: no stairs, no buttons, no witnesses — "Gravity does the lifting!"
+L3 character: Noodle the dachshund only wants to press one button. Any button.
+L4 comparison: the cable shoots up the shaft like a startled snake
+L5 deadpan: Velma waves goodbye to floor fourteen
+L7 failed-fix: they jump, stomp, hit the floor with a hammer — nothing
+L8 escalation: Big Moose bounces on the safe like a trampoline
+L9 misdirection: "Was the elevator holding a grudge?"
+L11 comparison: like a seatbelt that locks when you yank it
+L12 callback: "Gravity does the lifting," Velma whispers. Nobody laughs.
+L13 callback: Noodle finally presses his button — the big red ALARM
+L14 callback: the police arrive in four minutes; they take the stairs
