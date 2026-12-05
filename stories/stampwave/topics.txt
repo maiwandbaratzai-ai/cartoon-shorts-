@@ -1,0 +1,11 @@
+# Topic lab 2026-12-05 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 11 The Loophole
+* Why every stamp gets wavy black lines printed over it (the post office "cancels" each stamp the moment it is mailed, so a used stamp can never be peeled off and sent again) — S3 $3 X2 F3 = 8/9 (F3: Christmas cards and parcels are in every mailbox this week)
+Why envelopes have a little window — S1 $1 X0 F3 = 2/9
+Why mailboxes have a red flag — S1 $1 X1 F2 = 3/9
+Why stamps have zigzag edges (perforations to tear them apart) — S1 $1 X1 F3 = 3/9
+Why parcels say FRAGILE in red — S1 $2 X2 F3 = 6/9
+Why mail trucks have the steering wheel on the right — S2 $1 X1 F2 = 4/9
+Why zip codes exist — S1 $2 X1 F3 = 4/9
+Why Christmas cards come with an extra envelope flap glue strip — S1 $0 X0 F2 = 1/9
+Why letters get a barcode sprayed on the bottom (machines read the address) — S2 $1 X1 F2 = 4/9
+Why post office pens are chained to the desk — S2 $1 X1 F2 = 5/9

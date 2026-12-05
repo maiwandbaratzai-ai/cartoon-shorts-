@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: a secret crime in progress
+* Rollo mailed 900 letters with one stamp. His pigeon did the licking. — O3 S2 V3 = 8/9
+Rollo peeled the stamp off every letter he got and mailed it again. — O2 S2 V2 = 6/9
+The post office sold four stamps all month. Rollo bought a hot tub. — O3 S2 V1 = 6/9
+Every night, Rollo's pigeon licked the same stamp 900 times. — O3 S1 V3 = 7/9
+Rollo's peeling machine shot stamps around his attic like confetti. — O2 S1 V3 = 6/9
+One stamp paid for Rollo's gold slippers. And his hot tub. — O3 S2 V2 = 7/9
+A quiet old clerk ended Rollo's empire with one ka-chunk. — O3 S2 V1 = 6/9
+Rollo hadn't bought a stamp in three years. He mailed thousands. — O3 S2 V1 = 6/9
+The postmaster mailed Rollo a warning. Rollo reused its stamp. — O2 S1 V2 = 5/9
+Nine hundred Christmas cards flew out of Rollo's window on one stamp. — O3 S2 V2 = 7/9
