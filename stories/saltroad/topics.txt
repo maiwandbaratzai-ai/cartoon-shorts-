@@ -1,0 +1,11 @@
+# Topic lab 2026-12-05 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 2 Remove It and See
+* Why trucks throw salt on icy roads (salt doesn't heat anything: it dissolves into the thin wet film on the ice, and salty water stays liquid at temperatures where plain water freezes, so ice turns to grippy slush) — S3 $3 X3 F3 = 9/9 (F3: salt trucks and salty slush are on every road this week)
+Why roads freeze on bridges first — S2 $3 X2 F2 = 7/9
+Why snowplows have a yellow light — S1 $1 X1 F2 = 3/9
+Why snow squeaks under your boots when it's very cold — S2 $0 X0 F3 = 2/9
+Why icicles form on the edge of roofs — S1 $1 X1 F3 = 3/9
+Why car wipers get lifted up before a snowstorm — S2 $1 X1 F3 = 5/9
+Why snowmen get a carrot nose — S0 $0 X0 F2 = 0/9
+Why snow chains have diamonds — S1 $2 X2 F1 = 5/9
+Why black ice is invisible — S2 $3 X1 F2 = 6/9
+Why mailboxes get knocked over by plows — S1 $1 X2 F2 = 4/9

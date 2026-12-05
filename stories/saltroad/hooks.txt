@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: the disaster shown first
+* Mayor Glitter banned road salt. By noon, the bus was ice-skating. — O3 S3 V3 = 9/9
+The number nine bus slid down Main Street sideways, honking. — O2 S3 V3 = 8/9
+Grandpa Ole walked to the bakery and arrived at the fire station. — O2 S1 V2 = 5/9
+Mayor Glitter hid the town's only salt key inside a snowman. — O3 S2 V2 = 7/9
+Forty hair dryers could not beat one pinch of salt. — O3 S1 V1 = 5/9
+The mayor slid past her own office on her belly. — O2 S1 V3 = 6/9
+A pig rode the mayor's parade float into the pond. — O2 S1 V2 = 5/9
+Main Street turned to glass three hours before the Winter Parade. — O2 S3 V2 = 7/9
+The mail truck did figure eights all morning. — O2 S2 V2 = 6/9
+"Keep it sparkly!" said the mayor, and the town slid downhill. — O2 S2 V2 = 6/9

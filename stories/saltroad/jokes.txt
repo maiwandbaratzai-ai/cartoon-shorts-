@@ -1,0 +1,15 @@
+L0 visual: by noon the bus is ice-skating down Main Street
+L2 character: the mayor's catchphrase "Keep it sparkly!" at the gray slush
+L3 specific: she hides the salt-shed key inside a snowman
+L4 character: Dumpling the pig only wants one sled ride; nobody lends him a sled
+L5 misdirection: Grandpa Ole walks to the bakery and arrives at the fire station
+L6 deadpan: the mail truck does figure eights; the mailman waves, twice, each time
+L7 comparison: the bus slides sideways, honking like a nervous goose
+L8 failed-fix: sand — the wind blows it into the bakery's cinnamon rolls
+L9 escalation: forty hair dryers; the power goes out
+L10 callback: "Keep it sparkly!" sliding past her own office on her belly
+L12 explanation: salt sneaks into the thin wet skin on top of the ice
+L14 visual: two ice cubes — the salted one sweats into a puddle
+L15 callback: the town digs up the snowman to get the key
+L16 deadpan: gray, slushy, and right on time
+L17 callback: Dumpling finally gets his sled ride on the mayor's float, straight into the pond

@@ -1,0 +1,14 @@
+Platform: TikTok
+Type: story
+Title: Why Trucks Throw Salt on Icy Roads
+Description: Mayor Glitter banned road salt on Winter Parade day. By noon the bus was ice-skating. Would your town survive one day without salt? 🧂🐷
+Hashtags: #roadsalt #howthingswork #winter #animation #storytime
+Pinned comment: Would your town survive one day without salt? 🧂🐷
+Hook: Mayor Glitter banned road salt. By noon, the bus was ice-skating.
+Topic score: 9/9 F3
+Hook score: 9/9
+Script score: 25/30
+Jokes: 15
+Engine: Remove It and See
+Detail: min 168 / wide 239
+Guidelines: pass
