@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: someone doing something insane for an unknown reason
+* Wren sawed the corners off 300 brand-new stop signs. — O3 S2 V3 = 8/9
+The youngest sign painter in Muddleton ruined 300 stop signs with a saw. — O3 S2 V2 = 7/9
+Every stop sign in Wren's town lost four corners in one night. — O3 S1 V2 = 6/9
+Wren's boss called her stop signs cookies. She kept sawing. — O2 S1 V2 = 5/9
+1,200 sign corners piled up outside Wren's workshop. — O3 S1 V2 = 6/9
+A pig wanted a whistle. A painter wanted fewer corners. — O2 S0 V1 = 3/9
+Big Barry's square signs won a ribbon. Then mud season came. — O2 S2 V1 = 5/9
+On the muddiest night in Muddleton, only one corner stopped. — O3 S2 V1 = 6/9
+Wren cut 300 stop signs into a strange new shape. — O3 S1 V2 = 6/9
+A milk truck, a pizza van and a limo met in a sandwich. — O2 S3 V2 = 7/9

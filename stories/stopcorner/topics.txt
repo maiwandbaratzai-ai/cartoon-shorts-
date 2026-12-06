@@ -1,0 +1,11 @@
+# Topic lab 2026-12-06 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 10 The Weird Choice That Was Right
+* Why stop signs have eight sides (the octagon is used for STOP and nothing else, so drivers know it when mud, snow or dirt hides the word, or from the back) — S3 $3 X3 F3 = 9/9 (F3: every driver and walker passes stop signs daily)
+Why yield signs are upside-down triangles — S2 $2 X1 F3 = 5/9
+Why road signs are reflective — S1 $2 X1 F3 = 4/9 (also covered 2026-12-03)
+Why street name signs are green — S1 $0 X0 F3 = 1/9
+Why speed bumps are yellow — S1 $1 X1 F3 = 3/9
+Why school zone signs are five-sided — S2 $1 X1 F2 = 4/9
+Why crosswalk buttons don't always work — S2 $1 X1 F3 = 4/9
+Why stop lines are painted before the crosswalk — S1 $2 X1 F3 = 4/9
+Why railway crossing signs are an X — S2 $2 X2 F2 = 6/9
+Why stop signs are red — S1 $2 X1 F3 = 4/9
