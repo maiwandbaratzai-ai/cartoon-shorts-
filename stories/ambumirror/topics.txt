@@ -1,0 +1,11 @@
+# Topic lab 2026-12-06 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 5 The Complaint Desk
+* Why AMBULANCE is written backwards on the front of ambulances (drivers ahead see it in their rear-view mirror, which flips the letters; mirror-written, it reads the right way round so they pull over fast) — S3 $3 X2 F2 = 8/9 (F2: everyone has seen an ambulance this month; the backwards word is a famous puzzle)
+Why ambulance sirens change pitch as they pass — S2 $2 X1 F2 = 5/9
+Why fire trucks are red — S1 $2 X2 F2 = 5/9
+Why police cars have push bars — S1 $2 X2 F2 = 5/9
+Why emergency lights are red and blue — S2 $2 X2 F2 = 6/9
+Why you pull over to the right for sirens — S1 $3 X1 F2 = 5/9
+Why ambulances have a star with a snake on it — S2 $1 X1 F2 = 4/9
+Why school buses have a stop arm — S1 $2 X1 F3 = 4/9
+Why traffic lights turn green for ambulances — S2 $2 X1 F2 = 5/9
+Why ambulance doors open at the back — S1 $1 X1 F2 = 3/9

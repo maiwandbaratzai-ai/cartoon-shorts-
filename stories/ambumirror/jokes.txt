@@ -1,0 +1,16 @@
+L0 visual: a painter carefully letters AMBULANCE backwards on a gleaming new ambulance
+L1 escalation: eleven complainers in a line, the mayor at the end with a megaphone
+L2 character: Gordy's catchphrase "Customer's always right!" stamping every complaint
+L3 character: a dalmatian whose only dream is to ride along and howl
+L5 rule-of-three: Neat. Shiny. Correct.
+L6 specific: the baker sprained his ankle at the pie contest
+L7 misdirection: the ice cream man reads ECNALUBMA in his mirror — "Soup, probably."
+L8 deadpan: he keeps licking his cone at twelve miles an hour
+L9 failed-fix: "Too slow!" — so he doubles the letters
+L10 escalation: the tuba band's bus sees a giant ECNALUBMA and waves hello
+L11 visual: the baker waits forty minutes, eating pie on one foot
+L15 explanation: drivers see you in their mirrors; mirrors flip words, so you flip them first
+L16 callback: every complainer gets a free hand mirror
+L18 comparison: cars split like a zipper; Freckles finally howls
+L4 escalation: the dog practices howling in the shop window — two more complaints
+L17 deadpan: the mayor looks in his mirror — "Oh." — and goes home quietly

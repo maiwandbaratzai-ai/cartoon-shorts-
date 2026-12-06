@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: someone doing something insane for an unknown reason
+* Gordy painted AMBULANCE backwards on the town's brand-new ambulance. — O3 S2 V3 = 8/9
+Eleven people lined up to complain about one word on an ambulance. — O3 S1 V2 = 6/9
+The ice cream truck wouldn't move. It thought the ambulance was soup. — O2 S2 V2 = 6/9
+A baker waited forty minutes on one foot for a backwards ambulance. — O2 S2 V1 = 5/9
+Gordy's sign shop got eleven complaints before lunch. — O2 S1 V1 = 4/9
+The town's new ambulance said ECNALUBMA. Nobody moved. — O3 S2 V2 = 7/9
+Gordy fixed the ambulance's spelling. That was the mistake. — O3 S2 V1 = 6/9
+One hand mirror saved a whole town's ambulance. — O3 S1 V0 = 4/9
+A dalmatian rode an ambulance that nobody would let pass. — O2 S2 V2 = 6/9
+The mayor demanded a refund on one word. — O2 S1 V1 = 4/9
