@@ -1,0 +1,13 @@
+L0 visual: a lady in pearls gluing shiny gold buttons over the little holes in a row of bathtubs
+L1 escalation: flash-forward — an indoor rainstorm on the dinner guests
+L2 character: catchphrase "Smooth is chic!" while she buffs a button with her scarf
+L3 character: an elephant guest whose dream is a bath that never ends
+L5 comparison: the water spills over like a pot of boiling pasta
+L6 rule-of-three: the soup, then the piano (plink plonk)
+L7 failed-fix: a mop man, then a whole mop band
+L8 deadpan: Mabel rowing a boat across her own lobby, still shouting "Smooth is chic!"
+L9 misdirection: what was that hole even for?
+L10 specific: a quiet old plumber pops the button with a teaspoon
+L11 deadpan: gurgle — not one drop spills
+L12 explanation: the hole is the bathtub's emergency exit
+L13 callback: Trunkle gets his never-ending bath; Mabel gets a bucket for the last drip

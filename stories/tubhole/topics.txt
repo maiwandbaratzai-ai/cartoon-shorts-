@@ -1,0 +1,11 @@
+# Topic lab 2026-12-06 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 1 The Upgrade
+* Why bathtubs have a little second hole near the top (the overflow drain: if the tap is left running, the water escapes through it instead of spilling over the edge and flooding the floor below) — S3 $3 X3 F3 = 9/9 (F3: everyone uses a bathtub or sink this week)
+Why bathroom floors have a drain — S1 $2 X1 F2 = 4/9
+Why showers have a little lip at the door — S1 $2 X1 F3 = 4/9
+Why toilet seats have bumpers underneath — S2 $0 X0 F3 = 2/9
+Why hot taps are on the left — S2 $1 X0 F3 = 3/9
+Why bathroom mirrors fog up — S1 $0 X1 F3 = 2/9
+Why bath mats have suction cups — S1 $2 X1 F2 = 4/9
+Why toilets have a tank lid — S1 $1 X0 F3 = 2/9
+Why bathroom tiles are small — S2 $1 X1 F3 = 4/9
+Why showerheads have tiny holes — S1 $1 X1 F3 = 3/9

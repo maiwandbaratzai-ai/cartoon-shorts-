@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: someone doing something insane for an unknown reason
+* Lady Mabel glued gold buttons over 200 little bathtub holes. — O3 S2 V3 = 8/9
+By Friday, the Grand Bubble Hotel was raining on its dinner guests. — O3 S2 V2 = 7/9
+An elephant fell asleep in the bath. The lobby became a lake. — O2 S2 V2 = 6/9
+Lady Mabel rowed a boat across her own hotel lobby. — O3 S1 V2 = 6/9
+200 gold buttons sank the fanciest hotel in town. — O3 S2 V1 = 6/9
+The mayor's soup got rained on. Indoors. — O3 S1 V2 = 6/9
+A teaspoon saved the Grand Bubble Hotel. — O3 S1 V0 = 4/9
+Mabel hated one tiny hole in every bathtub. — O2 S0 V1 = 3/9
+Lady Mabel's mop band played all week. Nobody danced. — O2 S1 V1 = 4/9
+Trunkle the elephant wanted a bath that never ends. He got one. — O2 S1 V1 = 4/9
