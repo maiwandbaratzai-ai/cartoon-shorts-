@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: a ridiculous feat with a number
+* Duke the ram has headbutted 40 windshields. Today he meets yours. — O3 S2 V3 = 8/9
+A ram charged your car at full speed. The glass cracked, and stayed. — O2 S2 V3 = 7/9
+Duke thinks every windshield has a ram inside. He's beaten 40. — O3 S1 V2 = 6/9
+You built a car. A ram wants to fight it. — O2 S1 V2 = 5/9
+Your windshield got hit by a ram. You kept driving. — O2 S2 V2 = 6/9
+Forty windshields, one ram, zero wins for the glass. — O2 S1 V1 = 4/9
+Duke the ram took a running start from the top of a mountain. — O3 S2 V3 = 8/9
+A ram stole your driver's seat through the windshield hole. — O2 S1 V2 = 5/9
+Your first car has no windshield. A ram noticed. — O3 S1 V2 = 6/9
+Every car you build, Duke the ram finds the glass. — O2 S1 V2 = 5/9

@@ -1,0 +1,14 @@
+L0 specific: a ram with a 40-windshield record charging a brand-new car
+L1 character: Duke thinks every windshield has a rival ram in it and he must win
+L3 deadpan: so you skip the window — "Fresh air!"
+L4 visual: the ram hops through the hole and sits in the driver's seat, hooves on the wheel
+L5 misdirection: false relief "Perfect." right before the crash
+L6 deadpan: sharp pieces all over your seat (you eat lunch standing up)
+L7 failed-fix: twice as thick — "Much better."
+L8 escalation: Duke takes a running start from the next hill
+L9 failed-fix: hard-baked glass crumbles into a pile of pebbles
+L10 misdirection: "Perfect for side windows" — then the cliff road vanishes in a white cloud
+L12 explanation: a sandwich of glass with a sticky middle — the crack is a spiderweb that stays stuck
+L13 comparison: a spiderweb crack, every piece stuck like stickers
+L14 callback: congratulations, you've built a windshield
+L15 callback: Duke picks a fight with the hubcap's reflection instead

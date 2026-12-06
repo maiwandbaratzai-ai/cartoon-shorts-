@@ -1,0 +1,11 @@
+# Topic lab 2026-12-06 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 9 The Ladder
+* Why a car windshield cracks like a spiderweb but never falls apart (two sheets of glass glued to a clear sticky layer: the pieces stay stuck, so you can still see and nothing flies in; side windows are baked-hard glass that crumbles into blunt pebbles) — S3 $3 X3 F3 = 9/9 (F3: everyone rides in a car this week)
+Why windshield wipers park at the bottom — S1 $1 X1 F3 = 3/9
+Why car windows have black dots around the edge — S2 $0 X0 F3 = 2/9
+Why side mirrors say objects are closer than they appear — S2 $2 X1 F3 = 5/9
+Why headlights turn yellow — S1 $1 X0 F3 = 2/9
+Why cars have a gas-cap arrow on the dashboard — S1 $0 X0 F3 = 1/9
+Why windshields are slanted — S2 $1 X1 F3 = 4/9
+Why rear windows have red lines — S2 $1 X1 F3 = 4/9
+Why tinted windows are illegal on the front — S2 $2 X1 F2 = 5/9
+Why car seats have headrests — S2 $2 X2 F3 = 6/9

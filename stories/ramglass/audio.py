@@ -1,0 +1,56 @@
+# Author: Maiwand (github.com/maiwandbaratzai-ai) — cartoon-shorts
+import sys, os; KIT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, KIT + '/tools')
+from audiolib import *
+TM = init(os.path.dirname(os.path.abspath(__file__)))
+D = TM['frames'] / 30
+F = lambda fr: fr / 30
+def shatter(d=0.9, big=False):
+    n = int(d * SR); s = hp_fast(noise(d), 2500 if not big else 1500) * 0.5 * env(n, 0.002, d * 0.7); tg = ting()
+    for k in range(10):
+        o = int(k * 0.05 * SR); m = min(len(tg), n - o)
+        if m > 0: s[o:o + m] += tg[:m] * 0.2
+    return s.astype(np.float32)
+def baa(f0=260, d=0.6):
+    n = int(d * SR); t = np.arange(n) / SR; v = np.sin(2 * np.pi * f0 * t * (1 + 0.02 * np.sin(2 * np.pi * 7 * t))) + 0.5 * np.sin(4 * np.pi * f0 * t)
+    return (v * (0.6 + 0.4 * np.sin(2 * np.pi * 14 * t)) * 0.25 * env(n, 0.03, 0.2)).astype(np.float32)
+bed(0, F(990), 'quirky', 1.0, 128)
+bed(F(990), F(1094), 'tension', 0.8, 118)
+bed(F(1094), F(1112), 'tension', 1.0, 132)
+bed(F(1124), D, 'quirky', 1.0, 130)
+# mountain ambience: wind, birds
+place(sfx, leaves(D) * 0.25, 0, 0.25)
+for t in (1.0, 6.2, 12.4, 19.0, 27.3, 36.1): place(sfx, tweet(), t, 0.16)
+# hook: hooves, the skid, the glare
+place(sfx, footsteps(3.0, 8, 500) * 0.6, 0.0, 0.45); place(sfx, sub(2.8, 50) * 0.3, 0.1, 0.3)
+gag(baa(220, 0.7), WS(0, 'headbutted'), 0.5); gag(ting(), WS(0, '40'), 0.4); gag(screech(), WS(0, 'yours') - 0.15, 0.4); place(sfx, thunk(90, 0.3, 0.8), WS(0, 'yours') + 0.1, 0.4)
+gag(baa(180, 0.8), WS(1, 'another'), 0.5)
+for k in range(5): place(sfx, bonk(600) * 0.4, WS(2, 'building') + k * 0.35, 0.3)
+gag(slide(False, 0.7), WS(2, 'cliff') - 0.1, 0.45)
+gag(whoosh(0.6), WS(3, 'fresh'), 0.4)
+gag(boing(200, 0.5), WS(4, 'hops'), 0.45); gag(baa(300, 0.5), WS(4, 'seat'), 0.5)
+gag(slide(False, 0.4), WS(5, 'sheet') - 0.2, 0.35); gag(ting(), WS(5, 'perfect'), 0.45)
+gag(baa(200, 0.5), WS(6, 'reflection'), 0.45); place(sfx, footsteps(0.6, 12, 500) * 0.6, WS(6, 'crash') - 0.6, 0.4)
+gag(shatter(1.0), WS(6, 'crash'), 0.8); place(sfx, sub(0.5, 50), WS(6, 'crash'), 0.6); place(sfx, thunk(70, 0.4, 0.9), WS(6, 'crash'), 0.5)
+gag(bonk(), WS(6, 'seat'), 0.4)
+for k in range(3): place(sfx, bonk(500) * 0.5, WS(7, 'thick') + k * 0.2, 0.35)
+gag(ting(), WS(7, 'better'), 0.4)
+place(sfx, footsteps(2.0, 10, 450) * 0.6, WS(8, 'running') - 0.2, 0.45); gag(slide(True, 0.5), WS(8, 'hill'), 0.35)
+gag(shatter(1.2, True), WS(8, 'bigger') - 0.07, 0.85); place(sfx, sub(0.6, 42), WS(8, 'bigger') - 0.07, 0.7); place(sfx, boom(0.6) * 0.5, WS(8, 'bigger') - 0.07, 0.45)
+place(sfx, lp_fast(noise(2.2), 300) * 0.5, WS(9, 'bake') - 0.3, 0.35); gag(ting(), WS(9, 'hard'), 0.35)
+gag(thunk(120, 0.2, 0.6), WS(9, 'crumbles') - 0.05, 0.5)
+for k in range(14): place(sfx, clink(1) * 0.3, WS(9, 'crumbles') + k * 0.05, 0.3)
+gag(ting(), WS(10, 'side'), 0.35); place(sfx, whoosh(0.5) * 0.7, F(890), 0.3); place(sfx, engine(2.8, 44) * 0.5, F(896), 0.35)
+gag(shatter(0.8), WS(10, 'hits'), 0.7); place(sfx, sub(0.5, 45), WS(10, 'hits'), 0.5); gag(screech(), WS(10, 'hits') + 0.3, 0.5); gag(scratch(), WS(10, 'wheres'), 0.4)
+place(sfx, whoosh(0.5) * 0.7, F(984), 0.3); gag(gloop(0.6), WS(11, 'glue'), 0.45); gag(gloop(0.5), WS(11, 'sticky'), 0.45)
+place(sfx, riser(1.0), WS(11, 'layer') - 0.6, 0.45); place(sfx, drop(), WS(11, 'inside') + 0.1, 0.55)
+place(sfx, footsteps(0.8, 12, 450) * 0.7, WS(12, 'charges'), 0.45); gag(baa(240, 0.5), WS(12, 'downhill'), 0.4)
+place(music, np.zeros(1, np.float32), WS(12, 'crack') - 0.2, 0)
+gag(thunk(80, 0.5, 1.0), WS(12, 'crack'), 0.85); place(sfx, (hp_fast(noise(0.4), 3000) * 0.5 * env(int(0.4 * SR), 0.002, 0.2)).astype(np.float32), WS(12, 'crack'), 0.5); place(sfx, sub(0.6, 40), WS(12, 'crack'), 0.65)
+gag(boing(150, 0.6), WS(12, 'spiderweb'), 0.4); gag(stamp(), WS(12, 'stuck'), 0.45)
+place(sfx, whoosh(0.5) * 0.7, F(1169), 0.3); place(sfx, engine(3.2, 44) * 0.45, F(1175), 0.3)
+gag(sting(), WS(13, 'congratulations'), 0.4); gag(bell(1568), WS(13, 'windshield'), 0.35)
+gag(baa(260, 0.6), WS(14, 'duke'), 0.45)
+for t in np.arange(WS(14, 'fighting'), F(TM['frames'] - 8), 0.6): place(sfx, bonk(700) * 0.6, t, 0.4)
+gag(bonk(), F(TM['frames'] - 6), 0.7); place(sfx, thunk(80, 0.3, 1.0), F(TM['frames'] - 6), 0.6); place(sfx, sub(0.4, 45), F(TM['frames'] - 6), 0.5)
+button(D - 0.05, 'quirky', 0.9)
+mixdown()
