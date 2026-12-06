@@ -1,0 +1,14 @@
+Platform: YouTube Shorts — Channel A
+Type: story
+Title: Why ATMs Hand Your Card Back First
+Description: Every night, Monty's monkey fished forgotten cards out of the Puddleford cash machine and Monty sold them back for $20 — until one rainy night a quiet old lady used the machine.
+Hashtags: #shorts #atm #howthingswork #animation #funnystory
+Pinned comment: Be honest: have you ever walked away from a cash machine and left your card in it? 💳🐒
+Hook: Every night, Monty's monkey fished forty forgotten cards from a cash machine.
+Topic score: 8/9 F3
+Hook score: 8/9
+Script score: 25/30
+Jokes: 13
+Engine: The Loophole
+Detail: min 104 / wide 204
+Guidelines: pass

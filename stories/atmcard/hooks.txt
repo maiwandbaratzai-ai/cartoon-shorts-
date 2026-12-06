@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: a secret crime in progress
+* Every night, Monty's monkey fished forty forgotten cards from a cash machine. — O3 S2 V3 = 8/9
+Monty got rich selling people their own bank cards. — O3 S2 V1 = 6/9
+A monkey emptied the same cash machine's card slot every night. — O3 S1 V3 = 7/9
+Forty people a night walked away from the cash machine without their card. — O2 S2 V2 = 6/9
+Monty's monkey owned a chandelier. The bank paid for it. — O3 S2 V1 = 6/9
+Monty never touched the money. He waited for the cards. — O3 S2 V1 = 6/9
+Every forgotten card in Puddleford ended up in Monty's top drawer. — O2 S2 V1 = 5/9
+A quiet old lady ruined Monty's empire with one bank card. — O3 S1 V1 = 5/9
+Monty knocked on forty doors before breakfast, holding forty bank cards. — O3 S2 V2 = 7/9
+The bank lost 212 cards in a week. A monkey found them all. — O3 S2 V2 = 7/9

@@ -1,0 +1,11 @@
+# Topic lab 2026-12-06 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 11 The Loophole
+* Why cash machines give your card back BEFORE the cash (people grab the money they came for and walk off, leaving the card in the slot; card-first means you can't get the cash without taking the card) — S3 $3 X2 F3 = 8/9 (F3: everyone uses a cash machine or card reader this week, holiday shopping)
+Why ATMs beep at you when the cash comes out — S1 $1 X0 F3 = 2/9
+Why ATM keypads have a bump on the 5 — S2 $0 X0 F3 = 2/9
+Why receipts are printed on shiny paper — S1 $0 X0 F3 = 1/9
+Why credit cards have raised numbers — S2 $1 X1 F3 = 4/9
+Why cash machines swallow your card if you wait too long — S2 $2 X1 F3 = 5/9
+Why bank pens are chained to the desk — S2 $1 X1 F2 = 4/9
+Why bills come out of the ATM in twenties — S1 $2 X1 F3 = 4/9
+Why the card slot blinks green — S1 $0 X1 F3 = 2/9
+Why banks put mirrors on cash machines — S2 $2 X1 F2 = 5/9

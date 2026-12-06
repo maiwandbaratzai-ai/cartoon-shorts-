@@ -1,0 +1,13 @@
+L0 visual: a monkey on a man's shoulders reels card after card out of the cash machine slot like fishing
+L1 deadpan: he sells people their own cards back at breakfast. Twenty dollars each.
+L3 character: catchphrase "Lost something?" with a grin at every front door
+L3 rule-of-three: a motorboat, and a chandelier — for the monkey
+L4 character: all Peanut wants is a banana from a cash machine (he keeps pressing buttons)
+L5 escalation: a whole Lost Card Office with a velvet rope and a queue
+L6 deadpan: 212 lost cards in a week; Monty blames the wind
+L7 misdirection: "Nobody forgets their money, right?"
+L9 callback: "Lost something?" whispered, hand already out, monkey crouched like a goalkeeper
+L10 failed-fix: the trap springs on nothing — the card comes out first
+L11 deadpan: the old lady never says a word, just points at his empty hand
+L12 explanation: no card, no cash — the money waits behind the card
+L14 callback: Peanut quits fishing cards — the old lady pays her monkey in bananas
