@@ -1,0 +1,11 @@
+# Hook lab (O = open loop, S = stakes, V = visual in motion at frame 0, 0-3 each) — shape: the disaster shown first
+* Barnaby's 400 soda caps shot off like rockets. He called it progress. — O3 S3 V3 = 9/9
+Four hundred soda caps rained down on Gullhaven beach. — O2 S2 V3 = 7/9
+A bottle cap knocked the lifeguard clean off his chair. — O2 S2 V3 = 7/9
+Barnaby glued shut every little slit on his soda bottles. — O2 S1 V1 = 4/9
+One soda cap cleared the Ferris wheel. Barnaby clapped. — O3 S2 V2 = 7/9
+Duchess the duck wanted a crown. Barnaby's soda gave her one. — O2 S0 V1 = 3/9
+The beach had umbrellas up. It wasn't raining water. — O3 S1 V1 = 5/9
+Barnaby's new soda caps were perfect. That was the problem. — O3 S1 V0 = 4/9
+Pearl's old bottle only hissed. Barnaby's launched. — O2 S1 V2 = 5/9
+Every bottle on the boardwalk was a tiny cannon. — O2 S2 V1 = 5/9

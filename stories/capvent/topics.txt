@@ -1,0 +1,11 @@
+# Topic lab 2026-12-07 (S = surprise, $ = stakes, X = spectacle, F = familiar, 0-3 each) — engine 1 The Upgrade, Channel B
+* Why soda bottle threads have little slits cut through them (vent slots: the fizzy gas hisses out through the gaps while the threads still hold the cap, so a loosened cap can't rocket off; sealed threads turn caps into missiles) — S3 $3 X3 F3 = 9/9 (F3: everyone opens a soda bottle this week)
+Why soda bottles have a bumpy, footed bottom — S2 $1 X1 F3 = 4/9
+Why a shaken soda sprays more than a still one — S1 $1 X3 F3 = 5/9
+Why bottle caps have a ring left on the neck — S1 $2 X0 F3 = 3/9
+Why soda bottles are never filled to the top — S2 $2 X2 F3 = 6/9
+Why bottle caps have tiny ridges on the side — S1 $0 X0 F3 = 1/9
+Why sunscreen bottles have a flip cap — S1 $0 X0 F2 = 1/9
+Why beach umbrellas have a vent at the top — S2 $2 X2 F2 = 6/9
+Why ice cream cones have a paper sleeve — S1 $0 X0 F2 = 1/9
+Why soda tastes flat when warm — S1 $1 X1 F3 = 3/9
